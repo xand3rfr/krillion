@@ -103,6 +103,25 @@ export function setReveal(mode: "daily" | "archive", date: string, reveal: strin
   }
 }
 
+const SEEN_KEY = "krillion:unlimited-seen:v1";
+const CATEGORY_KEY = "krillion:unlimited-category:v1";
+
+/** Prompt ids already served in unlimited, so new dives avoid repeats. */
+export function loadSeen(): string[] {
+  return read<string[]>(SEEN_KEY) ?? [];
+}
+export function markSeen(ids: string[], reset: boolean) {
+  const seen = reset ? [] : loadSeen();
+  write(SEEN_KEY, [...new Set([...seen, ...ids])]);
+}
+
+export function loadCategory(): string {
+  return read<string>(CATEGORY_KEY) ?? "mixed";
+}
+export function saveCategory(id: string) {
+  write(CATEGORY_KEY, id);
+}
+
 export function nextUnlimitedNumber(): number {
   const n = (read<number>(UNLIMITED_KEY) ?? 0) + 1;
   write(UNLIMITED_KEY, n);

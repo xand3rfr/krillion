@@ -16,19 +16,15 @@ type Props = {
   onReplay: () => void;
 };
 
-type Standing = { betterThan: number; dist: number[] | null; sample: number };
-
 export default function Results({ mode, set, entry, stats, onReplay }: Props) {
   const score = entry.results.reduce((s, r) => s + r.score, 0);
   const [reveal, setRevealToken] = useState<string | null>(entry.reveal ?? null);
-  const [standing, setStanding] = useState<Standing | null>(null);
-  const [popularity, setPopularity] = useState<Record<string, Record<string, number>> | null>(null);
   const [open, setOpen] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [canShare, setCanShare] = useState(false);
   const [countdown, setCountdown] = useState("");
 
-  // Tell the server we finished: it checks the receipts, returns our standing and an answer-sheet token.
+  // Tell the server we finished: it checks the receipts and returns an answer-sheet token.
   useEffect(() => {
     let live = true;
     fetch("/api/complete", {
@@ -41,7 +37,6 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
         playerId: getPlayerId(),
         runId: entry.runId,
         score,
-        record: true,
         receipts: entry.results.map((r) => r.receipt).filter(Boolean),
       }),
     })
@@ -52,29 +47,12 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           setRevealToken(d.reveal);
           if (mode !== "unlimited") setReveal(mode, set.date, d.reveal);
         }
-        if (typeof d.betterThan === "number") setStanding({ betterThan: d.betterThan, dist: Array.isArray(d.dist) ? d.dist : null, sample: d.sample });
       })
       .catch(() => {});
     return () => {
       live = false;
     };
   }, [mode, set.date, set.token, entry.runId, entry.results, score]);
-
-  useEffect(() => {
-    if (mode !== "daily") return;
-    let live = true;
-    const load = () =>
-      fetch(`/api/answer-popularity?date=${encodeURIComponent(set.date)}`)
-        .then((r) => (r.ok ? r.json() : null))
-        .then((d) => live && d?.date === set.date && setPopularity(d.prompts))
-        .catch(() => {});
-    load();
-    const iv = setInterval(load, 45_000);
-    return () => {
-      live = false;
-      clearInterval(iv);
-    };
-  }, [mode, set.date]);
 
   useEffect(() => {
     const id = requestAnimationFrame(() => setCanShare(typeof navigator !== "undefined" && !!navigator.share));
@@ -104,7 +82,7 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
         : mode === "archive"
           ? buildArchiveShareText(set.dayNumber, score, tiers)
           : buildUnlimitedShareText(set.dayNumber, score, tiers);
-    return withShareLink(text, location.origin, mode === "archive" ? `/archive/${set.dayNumber}` : mode === "unlimited" ? "/unlimited/classic" : "");
+    return withShareLink(text, location.origin, mode === "archive" ? `/archive/play?day=${set.dayNumber}` : mode === "unlimited" ? "/unlimited/classic" : "");
   };
   const copy = async () => {
     try {
@@ -132,11 +110,6 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           <span className="results-score-num">{score}</span>
           <span className="results-score-depth">-{(score * 10).toLocaleString("en-US")}m</span>
         </div>
-        {standing?.dist ? (
-          <Histogram dist={standing.dist} score={score} betterThan={standing.betterThan} />
-        ) : standing ? (
-          <p className="results-better">better than {formatPercent(standing.betterThan)}% of today&apos;s players</p>
-        ) : null}
       </div>
 
       <DiveLog results={entry.results} />
@@ -197,8 +170,6 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
         </p>
         <ul className="results-list">
           {entry.results.map((r, i) => {
-            const counts = popularity?.[r.promptId];
-            const others = r.answer && counts ? Math.max(0, (counts[r.answer] ?? 0) - 1) : null;
             const isOpen = open === r.promptId;
             return (
               <li key={r.promptId} className="catch-row">
@@ -208,18 +179,13 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
                   <span className="catch-body">
                     <span className="catch-prompt">{set.prompts.find((p) => p.id === r.promptId)?.text ?? r.promptText}</span>
                     <span className="catch-answer">{r.answer ?? (r.rawAnswer ? `"${r.rawAnswer}"` : "—")}</span>
-                    {others !== null && (
-                      <span className="catch-others" aria-live="polite">
-                        <span>{others.toLocaleString()}</span> {others === 1 ? "other player" : "other players"} chose this
-                      </span>
-                    )}
                   </span>
                   <span className="catch-score" style={{ color: r.tier ? TIERS[r.tier].color : "var(--tier-miss)" }}>
                     {r.score}
                   </span>
                   <span className="catch-toggle">{isOpen ? "−" : "+"}</span>
                 </button>
-                {isOpen && <AnswerSheet mode={mode} set={set} promptId={r.promptId} mine={r.answer} reveal={reveal} counts={counts} />}
+                {isOpen && <AnswerSheet mode={mode} set={set} promptId={r.promptId} mine={r.answer} reveal={reveal} />}
               </li>
             );
           })}
@@ -245,37 +211,6 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           </button>
         )}
       </p>
-    </div>
-  );
-}
-
-function formatPercent(v: number) {
-  if (v > 0 && v < 1) return "<1";
-  if (v > 99 && v < 100) return ">99";
-  return String(Math.round(v));
-}
-
-function Histogram({ dist, score, betterThan }: { dist: number[]; score: number; betterThan: number }) {
-  const max = Math.max(1, ...dist);
-  const mine = Math.min(dist.length - 1, Math.floor((score / 700) * dist.length));
-  return (
-    <div className="histo">
-      <div className="histo-bars">
-        {dist.map((n, i) => (
-          <div key={i} className={i === mine ? "histo-bar you" : "histo-bar"} style={{ height: `${Math.max(2, (n / max) * 100)}%` }} />
-        ))}
-        <span className="histo-you" style={{ left: `${(Math.min(score, 700) / 700) * 100}%` }}>
-          YOU
-        </span>
-      </div>
-      <div className="histo-axis">
-        {[0, 100, 200, 300, 400, 500, 600, 700].map((v) => (
-          <span key={v} style={{ left: `${(v / 700) * 100}%` }}>
-            {v}
-          </span>
-        ))}
-      </div>
-      <p className="results-better">better than {formatPercent(betterThan)}% of today&apos;s players</p>
     </div>
   );
 }
@@ -324,14 +259,12 @@ function AnswerSheet({
   promptId,
   mine,
   reveal,
-  counts,
 }: {
   mode: Mode;
   set: DiveSet;
   promptId: string;
   mine: string | null;
   reveal: string | null;
-  counts?: Record<string, number>;
 }) {
   const [state, setState] = useState<{ status: "loading" | "error" | "ready"; answers?: AnswerSheetEntry[] }>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
@@ -396,7 +329,6 @@ function AnswerSheet({
               {list.map((a, i) => (
                 <span key={a.answer} className={a.answer === mine ? "sheet-mine" : undefined}>
                   {a.answer}
-                  {counts?.[a.answer] ? <sup>{counts[a.answer]}</sup> : null}
                   {i < list.length - 1 ? " · " : ""}
                 </span>
               ))}

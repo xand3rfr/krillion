@@ -6,9 +6,13 @@ import { sfx } from "@/lib/client/audio";
 import {
   clearGame,
   getPlayerId,
+  loadCategory,
   loadGame,
   loadHistory,
+  loadSeen,
+  markSeen,
   newId,
+  saveCategory,
   nextUnlimitedNumber,
   recordFinished,
   saveGame,
@@ -117,7 +121,11 @@ export default function DiveGame({ mode, archiveDay }: Props) {
           if (saved?.set && saved.phase !== "done") s = saved.set;
           else {
             saved = null;
-            const r = await fetch("/api/unlimited");
+            const r = await fetch("/api/unlimited", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ category: loadCategory(), seen: loadSeen() }),
+            });
             if (!r.ok) throw new Error("Couldn't load a dive");
             s = await r.json();
           }
@@ -514,9 +522,19 @@ export default function DiveGame({ mode, archiveDay }: Props) {
           mode={mode}
           dayNumber={set.dayNumber}
           streak={mode === "daily" && stats.gamesPlayed > 0 ? stats.currentStreak : undefined}
+          category={mode === "unlimited" ? loadCategory() : undefined}
+          onCategory={(id) => {
+            saveCategory(id);
+            clearGame("unlimited");
+            gameRef.current = null;
+            setGameState(null);
+            setSet(null);
+            setReloadKey((k) => k + 1);
+          }}
           onBegin={() => {
             sfx().play("begin");
             if (mode === "unlimited" && gameRef.current && !gameRef.current.dayNumber) {
+              markSeen(set.prompts.map((p) => p.id), !!set.recycled);
               const n = nextUnlimitedNumber();
               gameRef.current = { ...gameRef.current, dayNumber: n, set: { ...set, dayNumber: n } };
               setSet({ ...set, dayNumber: n });
