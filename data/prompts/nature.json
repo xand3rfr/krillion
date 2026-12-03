@@ -1,0 +1,12838 @@
+[
+ {
+  "id": "chemical-elements",
+  "text": "Name a chemical element",
+  "answers": [
+   {
+    "a": "Oxygen",
+    "t": "plankton"
+   },
+   {
+    "a": "Hydrogen",
+    "t": "plankton"
+   },
+   {
+    "a": "Gold",
+    "t": "plankton"
+   },
+   {
+    "a": "Carbon",
+    "t": "plankton"
+   },
+   {
+    "a": "Iron",
+    "t": "plankton"
+   },
+   {
+    "a": "Helium",
+    "t": "plankton"
+   },
+   {
+    "a": "Uranium",
+    "t": "tooclever"
+   },
+   {
+    "a": "Plutonium",
+    "t": "tooclever"
+   },
+   {
+    "a": "Ytterbium",
+    "t": "krillion"
+   },
+   {
+    "a": "Nitrogen",
+    "t": "schooler"
+   },
+   {
+    "a": "Silver",
+    "t": "schooler"
+   },
+   {
+    "a": "Copper",
+    "t": "schooler"
+   },
+   {
+    "a": "Lead",
+    "t": "schooler"
+   },
+   {
+    "a": "Zinc",
+    "t": "schooler"
+   },
+   {
+    "a": "Sodium",
+    "t": "schooler"
+   },
+   {
+    "a": "Calcium",
+    "t": "schooler"
+   },
+   {
+    "a": "Chlorine",
+    "t": "schooler"
+   },
+   {
+    "a": "Neon",
+    "t": "schooler"
+   },
+   {
+    "a": "Mercury",
+    "t": "schooler"
+   },
+   {
+    "a": "Tin",
+    "t": "schooler"
+   },
+   {
+    "a": "Platinum",
+    "t": "schooler"
+   },
+   {
+    "a": "Silicon",
+    "t": "schooler"
+   },
+   {
+    "a": "Sulfur",
+    "t": "schooler",
+    "alias": [
+     "Sulphur"
+    ]
+   },
+   {
+    "a": "Aluminium",
+    "t": "schooler",
+    "alias": [
+     "Aluminum"
+    ]
+   },
+   {
+    "a": "Potassium",
+    "t": "schooler"
+   },
+   {
+    "a": "Magnesium",
+    "t": "schooler"
+   },
+   {
+    "a": "Lithium",
+    "t": "schooler"
+   },
+   {
+    "a": "Argon",
+    "t": "schooler"
+   },
+   {
+    "a": "Titanium",
+    "t": "schooler"
+   },
+   {
+    "a": "Nickel",
+    "t": "schooler"
+   },
+   {
+    "a": "Radium",
+    "t": "schooler"
+   },
+   {
+    "a": "Fluorine",
+    "t": "schooler"
+   },
+   {
+    "a": "Boron",
+    "t": "rare"
+   },
+   {
+    "a": "Beryllium",
+    "t": "rare"
+   },
+   {
+    "a": "Phosphorus",
+    "t": "rare"
+   },
+   {
+    "a": "Cobalt",
+    "t": "rare"
+   },
+   {
+    "a": "Chromium",
+    "t": "rare"
+   },
+   {
+    "a": "Manganese",
+    "t": "rare"
+   },
+   {
+    "a": "Arsenic",
+    "t": "rare"
+   },
+   {
+    "a": "Selenium",
+    "t": "rare"
+   },
+   {
+    "a": "Bromine",
+    "t": "rare"
+   },
+   {
+    "a": "Krypton",
+    "t": "rare"
+   },
+   {
+    "a": "Xenon",
+    "t": "rare"
+   },
+   {
+    "a": "Iodine",
+    "t": "rare"
+   },
+   {
+    "a": "Tungsten",
+    "t": "rare"
+   },
+   {
+    "a": "Cadmium",
+    "t": "rare"
+   },
+   {
+    "a": "Antimony",
+    "t": "rare"
+   },
+   {
+    "a": "Bismuth",
+    "t": "rare"
+   },
+   {
+    "a": "Radon",
+    "t": "rare"
+   },
+   {
+    "a": "Polonium",
+    "t": "rare"
+   },
+   {
+    "a": "Caesium",
+    "t": "rare",
+    "alias": [
+     "Cesium"
+    ]
+   },
+   {
+    "a": "Barium",
+    "t": "rare"
+   },
+   {
+    "a": "Strontium",
+    "t": "rare"
+   },
+   {
+    "a": "Zirconium",
+    "t": "rare"
+   },
+   {
+    "a": "Vanadium",
+    "t": "rare"
+   },
+   {
+    "a": "Gallium",
+    "t": "rare"
+   },
+   {
+    "a": "Germanium",
+    "t": "rare"
+   },
+   {
+    "a": "Palladium",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodium",
+    "t": "rare"
+   },
+   {
+    "a": "Iridium",
+    "t": "rare"
+   },
+   {
+    "a": "Osmium",
+    "t": "rare"
+   },
+   {
+    "a": "Francium",
+    "t": "rare"
+   },
+   {
+    "a": "Astatine",
+    "t": "rare"
+   },
+   {
+    "a": "Thorium",
+    "t": "rare"
+   },
+   {
+    "a": "Americium",
+    "t": "rare"
+   },
+   {
+    "a": "Curium",
+    "t": "rare"
+   },
+   {
+    "a": "Neptunium",
+    "t": "rare"
+   },
+   {
+    "a": "Scandium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rubidium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yttrium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Niobium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Technetium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ruthenium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Indium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tellurium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lanthanum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cerium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Praseodymium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Neodymium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Promethium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Samarium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Europium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gadolinium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Terbium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dysprosium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Holmium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Erbium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thulium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lutetium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hafnium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tantalum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rhenium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thallium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Actinium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Protactinium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Berkelium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Californium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Einsteinium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fermium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mendelevium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nobelium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lawrencium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rutherfordium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dubnium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Seaborgium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bohrium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hassium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meitnerium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Darmstadtium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Roentgenium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Copernicium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nihonium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flerovium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moscovium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Livermorium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tennessine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oganesson",
+    "t": "deepcut"
+   },
+   {
+    "a": "Molybdenum",
+    "t": "rare"
+   }
+  ]
+ },
+ {
+  "id": "human-bones",
+  "text": "Name a bone in the human body",
+  "answers": [
+   {
+    "a": "Femur",
+    "t": "plankton",
+    "alias": [
+     "Thigh bone"
+    ]
+   },
+   {
+    "a": "Skull",
+    "t": "plankton"
+   },
+   {
+    "a": "Humerus",
+    "t": "plankton"
+   },
+   {
+    "a": "Tibia",
+    "t": "plankton",
+    "alias": [
+     "Shin bone"
+    ]
+   },
+   {
+    "a": "Rib",
+    "t": "plankton"
+   },
+   {
+    "a": "Stapes",
+    "t": "tooclever",
+    "alias": [
+     "Stirrup"
+    ]
+   },
+   {
+    "a": "Coccyx",
+    "t": "tooclever",
+    "alias": [
+     "Tailbone"
+    ]
+   },
+   {
+    "a": "Hyoid",
+    "t": "krillion"
+   },
+   {
+    "a": "Radius",
+    "t": "schooler"
+   },
+   {
+    "a": "Ulna",
+    "t": "schooler"
+   },
+   {
+    "a": "Fibula",
+    "t": "schooler"
+   },
+   {
+    "a": "Pelvis",
+    "t": "schooler"
+   },
+   {
+    "a": "Clavicle",
+    "t": "schooler",
+    "alias": [
+     "Collarbone"
+    ]
+   },
+   {
+    "a": "Scapula",
+    "t": "schooler",
+    "alias": [
+     "Shoulder blade"
+    ]
+   },
+   {
+    "a": "Sternum",
+    "t": "schooler",
+    "alias": [
+     "Breastbone"
+    ]
+   },
+   {
+    "a": "Patella",
+    "t": "schooler",
+    "alias": [
+     "Kneecap"
+    ]
+   },
+   {
+    "a": "Vertebra",
+    "t": "schooler",
+    "alias": [
+     "Vertebrae"
+    ]
+   },
+   {
+    "a": "Mandible",
+    "t": "schooler",
+    "alias": [
+     "Jawbone",
+     "Jaw"
+    ]
+   },
+   {
+    "a": "Sacrum",
+    "t": "schooler"
+   },
+   {
+    "a": "Phalanges",
+    "t": "schooler",
+    "alias": [
+     "Phalanx"
+    ]
+   },
+   {
+    "a": "Spine",
+    "t": "schooler"
+   },
+   {
+    "a": "Carpals",
+    "t": "rare"
+   },
+   {
+    "a": "Metacarpals",
+    "t": "rare"
+   },
+   {
+    "a": "Tarsals",
+    "t": "rare"
+   },
+   {
+    "a": "Metatarsals",
+    "t": "rare"
+   },
+   {
+    "a": "Talus",
+    "t": "rare"
+   },
+   {
+    "a": "Calcaneus",
+    "t": "rare",
+    "alias": [
+     "Heel bone"
+    ]
+   },
+   {
+    "a": "Scaphoid",
+    "t": "rare"
+   },
+   {
+    "a": "Lunate",
+    "t": "rare"
+   },
+   {
+    "a": "Capitate",
+    "t": "rare"
+   },
+   {
+    "a": "Trapezium",
+    "t": "rare"
+   },
+   {
+    "a": "Cuboid",
+    "t": "rare"
+   },
+   {
+    "a": "Maxilla",
+    "t": "rare"
+   },
+   {
+    "a": "Temporal bone",
+    "t": "rare"
+   },
+   {
+    "a": "Parietal bone",
+    "t": "rare"
+   },
+   {
+    "a": "Frontal bone",
+    "t": "rare"
+   },
+   {
+    "a": "Occipital bone",
+    "t": "rare"
+   },
+   {
+    "a": "Zygomatic bone",
+    "t": "rare",
+    "alias": [
+     "Cheekbone"
+    ]
+   },
+   {
+    "a": "Nasal bone",
+    "t": "rare"
+   },
+   {
+    "a": "Atlas",
+    "t": "rare"
+   },
+   {
+    "a": "Axis",
+    "t": "rare"
+   },
+   {
+    "a": "Ilium",
+    "t": "rare"
+   },
+   {
+    "a": "Ischium",
+    "t": "rare"
+   },
+   {
+    "a": "Pubis",
+    "t": "rare"
+   },
+   {
+    "a": "Malleus",
+    "t": "deepcut",
+    "alias": [
+     "Hammer"
+    ]
+   },
+   {
+    "a": "Incus",
+    "t": "deepcut",
+    "alias": [
+     "Anvil"
+    ]
+   },
+   {
+    "a": "Triquetrum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pisiform",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hamate",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trapezoid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Navicular",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lacrimal bone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Palatine bone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vomer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ethmoid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sphenoid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Inferior nasal concha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cuneiform",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sesamoid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xiphoid process",
+    "t": "deepcut"
+   },
+   {
+    "a": "Manubrium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hip bone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lumbar vertebra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cervical vertebra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thoracic vertebra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Floating rib",
+    "t": "deepcut"
+   },
+   {
+    "a": "Intermediate cuneiform",
+    "t": "deepcut"
+   },
+   {
+    "a": "Medial cuneiform",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lateral cuneiform",
+    "t": "deepcut"
+   },
+   {
+    "a": "Proximal phalanx",
+    "t": "deepcut"
+   },
+   {
+    "a": "Distal phalanx",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "flightless-birds",
+  "text": "Name a bird that cannot fly",
+  "answers": [
+   {
+    "a": "Ostrich",
+    "t": "plankton"
+   },
+   {
+    "a": "Penguin",
+    "t": "plankton"
+   },
+   {
+    "a": "Emu",
+    "t": "plankton"
+   },
+   {
+    "a": "Kiwi",
+    "t": "plankton"
+   },
+   {
+    "a": "Dodo",
+    "t": "plankton"
+   },
+   {
+    "a": "Cassowary",
+    "t": "tooclever"
+   },
+   {
+    "a": "Kakapo",
+    "t": "tooclever"
+   },
+   {
+    "a": "Takahe",
+    "t": "krillion"
+   },
+   {
+    "a": "Rhea",
+    "t": "schooler"
+   },
+   {
+    "a": "Moa",
+    "t": "schooler"
+   },
+   {
+    "a": "Weka",
+    "t": "schooler"
+   },
+   {
+    "a": "Great auk",
+    "t": "schooler"
+   },
+   {
+    "a": "Emperor penguin",
+    "t": "schooler"
+   },
+   {
+    "a": "King penguin",
+    "t": "schooler"
+   },
+   {
+    "a": "Adelie penguin",
+    "t": "schooler"
+   },
+   {
+    "a": "Gentoo penguin",
+    "t": "schooler"
+   },
+   {
+    "a": "Chinstrap penguin",
+    "t": "schooler"
+   },
+   {
+    "a": "Elephant bird",
+    "t": "schooler"
+   },
+   {
+    "a": "Flightless cormorant",
+    "t": "schooler",
+    "alias": [
+     "Galapagos cormorant"
+    ]
+   },
+   {
+    "a": "Kagu",
+    "t": "schooler"
+   },
+   {
+    "a": "Macaroni penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Rockhopper penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Little penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Galapagos penguin",
+    "t": "rare"
+   },
+   {
+    "a": "African penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Magellanic penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Humboldt penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Yellow-eyed penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Fiordland penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Snares penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Royal penguin",
+    "t": "rare"
+   },
+   {
+    "a": "Greater rhea",
+    "t": "rare"
+   },
+   {
+    "a": "Lesser rhea",
+    "t": "rare"
+   },
+   {
+    "a": "Southern cassowary",
+    "t": "rare"
+   },
+   {
+    "a": "Brown kiwi",
+    "t": "rare"
+   },
+   {
+    "a": "Great spotted kiwi",
+    "t": "rare"
+   },
+   {
+    "a": "Giant moa",
+    "t": "rare"
+   },
+   {
+    "a": "Steamer duck",
+    "t": "rare"
+   },
+   {
+    "a": "Inaccessible Island rail",
+    "t": "rare"
+   },
+   {
+    "a": "Little spotted kiwi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Okarito kiwi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rodrigues solitaire",
+    "t": "deepcut"
+   },
+   {
+    "a": "Auckland teal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Campbell teal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tristan moorhen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gough moorhen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wake Island rail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lord Howe woodhen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guam rail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Okinawa rail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atitlan grebe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Titicaca flightless grebe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aldabra rail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dwarf cassowary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Northern cassowary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dromornis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gastornis",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "solar-system-moons",
+  "text": "Name a moon in our solar system",
+  "answers": [
+   {
+    "a": "Moon",
+    "t": "plankton",
+    "alias": [
+     "Luna"
+    ]
+   },
+   {
+    "a": "Titan",
+    "t": "plankton"
+   },
+   {
+    "a": "Europa",
+    "t": "plankton"
+   },
+   {
+    "a": "Phobos",
+    "t": "plankton"
+   },
+   {
+    "a": "Io",
+    "t": "plankton"
+   },
+   {
+    "a": "Ganymede",
+    "t": "plankton"
+   },
+   {
+    "a": "Triton",
+    "t": "tooclever"
+   },
+   {
+    "a": "Enceladus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Umbriel",
+    "t": "krillion"
+   },
+   {
+    "a": "Deimos",
+    "t": "schooler"
+   },
+   {
+    "a": "Callisto",
+    "t": "schooler"
+   },
+   {
+    "a": "Charon",
+    "t": "schooler"
+   },
+   {
+    "a": "Mimas",
+    "t": "schooler"
+   },
+   {
+    "a": "Titania",
+    "t": "schooler"
+   },
+   {
+    "a": "Oberon",
+    "t": "schooler"
+   },
+   {
+    "a": "Miranda",
+    "t": "schooler"
+   },
+   {
+    "a": "Ariel",
+    "t": "schooler"
+   },
+   {
+    "a": "Rhea",
+    "t": "schooler"
+   },
+   {
+    "a": "Iapetus",
+    "t": "schooler"
+   },
+   {
+    "a": "Dione",
+    "t": "schooler"
+   },
+   {
+    "a": "Tethys",
+    "t": "schooler"
+   },
+   {
+    "a": "Hyperion",
+    "t": "schooler"
+   },
+   {
+    "a": "Amalthea",
+    "t": "schooler"
+   },
+   {
+    "a": "Nereid",
+    "t": "schooler"
+   },
+   {
+    "a": "Proteus",
+    "t": "schooler"
+   },
+   {
+    "a": "Phoebe",
+    "t": "rare"
+   },
+   {
+    "a": "Janus",
+    "t": "rare"
+   },
+   {
+    "a": "Epimetheus",
+    "t": "rare"
+   },
+   {
+    "a": "Prometheus",
+    "t": "rare"
+   },
+   {
+    "a": "Pandora",
+    "t": "rare"
+   },
+   {
+    "a": "Atlas",
+    "t": "rare"
+   },
+   {
+    "a": "Pan",
+    "t": "rare"
+   },
+   {
+    "a": "Puck",
+    "t": "rare"
+   },
+   {
+    "a": "Himalia",
+    "t": "rare"
+   },
+   {
+    "a": "Elara",
+    "t": "rare"
+   },
+   {
+    "a": "Thebe",
+    "t": "rare"
+   },
+   {
+    "a": "Metis",
+    "t": "rare"
+   },
+   {
+    "a": "Adrastea",
+    "t": "rare"
+   },
+   {
+    "a": "Larissa",
+    "t": "rare"
+   },
+   {
+    "a": "Galatea",
+    "t": "rare"
+   },
+   {
+    "a": "Despina",
+    "t": "rare"
+   },
+   {
+    "a": "Hippocamp",
+    "t": "rare"
+   },
+   {
+    "a": "Cordelia",
+    "t": "rare"
+   },
+   {
+    "a": "Ophelia",
+    "t": "rare"
+   },
+   {
+    "a": "Bianca",
+    "t": "rare"
+   },
+   {
+    "a": "Cressida",
+    "t": "rare"
+   },
+   {
+    "a": "Desdemona",
+    "t": "rare"
+   },
+   {
+    "a": "Juliet",
+    "t": "rare"
+   },
+   {
+    "a": "Portia",
+    "t": "rare"
+   },
+   {
+    "a": "Rosalind",
+    "t": "rare"
+   },
+   {
+    "a": "Belinda",
+    "t": "rare"
+   },
+   {
+    "a": "Telesto",
+    "t": "rare"
+   },
+   {
+    "a": "Calypso",
+    "t": "rare"
+   },
+   {
+    "a": "Helene",
+    "t": "rare"
+   },
+   {
+    "a": "Polydeuces",
+    "t": "rare"
+   },
+   {
+    "a": "Ananke",
+    "t": "rare"
+   },
+   {
+    "a": "Carme",
+    "t": "rare"
+   },
+   {
+    "a": "Pasiphae",
+    "t": "rare"
+   },
+   {
+    "a": "Sinope",
+    "t": "rare"
+   },
+   {
+    "a": "Lysithea",
+    "t": "rare"
+   },
+   {
+    "a": "Leda",
+    "t": "rare"
+   },
+   {
+    "a": "Nix",
+    "t": "rare"
+   },
+   {
+    "a": "Hydra",
+    "t": "rare"
+   },
+   {
+    "a": "Kerberos",
+    "t": "rare"
+   },
+   {
+    "a": "Styx",
+    "t": "rare"
+   },
+   {
+    "a": "Dysnomia",
+    "t": "rare"
+   },
+   {
+    "a": "Hi'iaka",
+    "t": "rare",
+    "alias": [
+     "Hiiaka"
+    ]
+   },
+   {
+    "a": "Namaka",
+    "t": "rare"
+   },
+   {
+    "a": "Weywot",
+    "t": "rare"
+   },
+   {
+    "a": "Vanth",
+    "t": "rare"
+   },
+   {
+    "a": "Cupid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mab",
+    "t": "deepcut"
+   },
+   {
+    "a": "Perdita",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sycorax",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caliban",
+    "t": "deepcut"
+   },
+   {
+    "a": "Prospero",
+    "t": "deepcut"
+   },
+   {
+    "a": "Setebos",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stephano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trinculo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ferdinand",
+    "t": "deepcut"
+   },
+   {
+    "a": "Francisco",
+    "t": "deepcut"
+   },
+   {
+    "a": "Margaret",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pallene",
+    "t": "deepcut"
+   },
+   {
+    "a": "Methone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anthe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Daphnis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hyrrokkin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ymir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kiviuq",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ijiraq",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paaliaq",
+    "t": "deepcut"
+   },
+   {
+    "a": "Siarnaq",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarvos",
+    "t": "deepcut"
+   },
+   {
+    "a": "Albiorix",
+    "t": "deepcut"
+   },
+   {
+    "a": "Erriapus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skathi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mundilfari",
+    "t": "deepcut"
+   },
+   {
+    "a": "Suttungr",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thrymr",
+    "t": "deepcut"
+   },
+   {
+    "a": "Narvi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bestla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aegir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bergelmir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fenrir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loge",
+    "t": "deepcut"
+   },
+   {
+    "a": "Surtur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jarnsaxa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greip",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarqeq",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fornjot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Farbauti",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hati",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bebhionn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skoll",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kari",
+    "t": "deepcut"
+   },
+   {
+    "a": "Themisto",
+    "t": "deepcut"
+   },
+   {
+    "a": "Callirrhoe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Euporie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Megaclite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taygete",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carpo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eurydome",
+    "t": "deepcut"
+   },
+   {
+    "a": "Autonoe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thyone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hermippe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aitne",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orthosie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sponde",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aegaeon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cyllene",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mneme",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hegemone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pasithee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Herse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eukelade",
+    "t": "deepcut"
+   },
+   {
+    "a": "Praxidike",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chaldene",
+    "t": "deepcut"
+   },
+   {
+    "a": "Isonoe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Harpalyke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Erinome",
+    "t": "deepcut"
+   },
+   {
+    "a": "Euanthe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Iocaste",
+    "t": "deepcut"
+   },
+   {
+    "a": "Helike",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thelxinoe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sao",
+    "t": "deepcut"
+   },
+   {
+    "a": "Laomedeia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Neso",
+    "t": "deepcut"
+   },
+   {
+    "a": "Psamathe",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "dog-breeds",
+  "text": "Name a breed of dog",
+  "answers": [
+   {
+    "a": "Labrador Retriever",
+    "t": "plankton",
+    "alias": [
+     "Labrador",
+     "Lab"
+    ]
+   },
+   {
+    "a": "Golden Retriever",
+    "t": "plankton"
+   },
+   {
+    "a": "German Shepherd",
+    "t": "plankton"
+   },
+   {
+    "a": "Poodle",
+    "t": "plankton"
+   },
+   {
+    "a": "Bulldog",
+    "t": "plankton"
+   },
+   {
+    "a": "Chihuahua",
+    "t": "plankton"
+   },
+   {
+    "a": "Dalmatian",
+    "t": "tooclever"
+   },
+   {
+    "a": "Corgi",
+    "t": "tooclever",
+    "alias": [
+     "Welsh Corgi",
+     "Pembroke Welsh Corgi"
+    ]
+   },
+   {
+    "a": "Komondor",
+    "t": "krillion"
+   },
+   {
+    "a": "Beagle",
+    "t": "schooler"
+   },
+   {
+    "a": "Rottweiler",
+    "t": "schooler"
+   },
+   {
+    "a": "Pug",
+    "t": "schooler"
+   },
+   {
+    "a": "Boxer",
+    "t": "schooler"
+   },
+   {
+    "a": "Dachshund",
+    "t": "schooler"
+   },
+   {
+    "a": "Great Dane",
+    "t": "schooler"
+   },
+   {
+    "a": "Doberman",
+    "t": "schooler",
+    "alias": [
+     "Doberman Pinscher"
+    ]
+   },
+   {
+    "a": "Siberian Husky",
+    "t": "schooler",
+    "alias": [
+     "Husky"
+    ]
+   },
+   {
+    "a": "Shih Tzu",
+    "t": "schooler"
+   },
+   {
+    "a": "Border Collie",
+    "t": "schooler"
+   },
+   {
+    "a": "Yorkshire Terrier",
+    "t": "schooler",
+    "alias": [
+     "Yorkie"
+    ]
+   },
+   {
+    "a": "Saint Bernard",
+    "t": "schooler"
+   },
+   {
+    "a": "Pomeranian",
+    "t": "schooler"
+   },
+   {
+    "a": "Cocker Spaniel",
+    "t": "schooler"
+   },
+   {
+    "a": "Greyhound",
+    "t": "schooler"
+   },
+   {
+    "a": "Bloodhound",
+    "t": "schooler"
+   },
+   {
+    "a": "Basset Hound",
+    "t": "schooler"
+   },
+   {
+    "a": "Collie",
+    "t": "schooler"
+   },
+   {
+    "a": "Maltese",
+    "t": "schooler"
+   },
+   {
+    "a": "Jack Russell Terrier",
+    "t": "schooler"
+   },
+   {
+    "a": "Akita",
+    "t": "schooler"
+   },
+   {
+    "a": "Mastiff",
+    "t": "schooler"
+   },
+   {
+    "a": "Samoyed",
+    "t": "schooler"
+   },
+   {
+    "a": "Australian Shepherd",
+    "t": "schooler"
+   },
+   {
+    "a": "Bichon Frise",
+    "t": "schooler"
+   },
+   {
+    "a": "Afghan Hound",
+    "t": "schooler"
+   },
+   {
+    "a": "Boston Terrier",
+    "t": "schooler"
+   },
+   {
+    "a": "French Bulldog",
+    "t": "schooler"
+   },
+   {
+    "a": "Pit Bull",
+    "t": "schooler"
+   },
+   {
+    "a": "Irish Setter",
+    "t": "schooler"
+   },
+   {
+    "a": "Weimaraner",
+    "t": "schooler"
+   },
+   {
+    "a": "Whippet",
+    "t": "schooler"
+   },
+   {
+    "a": "Shiba Inu",
+    "t": "schooler"
+   },
+   {
+    "a": "Basenji",
+    "t": "rare"
+   },
+   {
+    "a": "Saluki",
+    "t": "rare"
+   },
+   {
+    "a": "Borzoi",
+    "t": "rare"
+   },
+   {
+    "a": "Newfoundland",
+    "t": "rare"
+   },
+   {
+    "a": "Bernese Mountain Dog",
+    "t": "rare"
+   },
+   {
+    "a": "Airedale Terrier",
+    "t": "rare"
+   },
+   {
+    "a": "Scottish Terrier",
+    "t": "rare",
+    "alias": [
+     "Scottie"
+    ]
+   },
+   {
+    "a": "West Highland White Terrier",
+    "t": "rare",
+    "alias": [
+     "Westie"
+    ]
+   },
+   {
+    "a": "Cairn Terrier",
+    "t": "rare"
+   },
+   {
+    "a": "Bull Terrier",
+    "t": "rare"
+   },
+   {
+    "a": "Staffordshire Bull Terrier",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodesian Ridgeback",
+    "t": "rare"
+   },
+   {
+    "a": "Vizsla",
+    "t": "rare"
+   },
+   {
+    "a": "Pointer",
+    "t": "rare"
+   },
+   {
+    "a": "English Setter",
+    "t": "rare"
+   },
+   {
+    "a": "Springer Spaniel",
+    "t": "rare"
+   },
+   {
+    "a": "Cavalier King Charles Spaniel",
+    "t": "rare",
+    "alias": [
+     "King Charles Spaniel"
+    ]
+   },
+   {
+    "a": "Papillon",
+    "t": "rare"
+   },
+   {
+    "a": "Pekingese",
+    "t": "rare"
+   },
+   {
+    "a": "Lhasa Apso",
+    "t": "rare"
+   },
+   {
+    "a": "Chow Chow",
+    "t": "rare"
+   },
+   {
+    "a": "Shar Pei",
+    "t": "rare"
+   },
+   {
+    "a": "Alaskan Malamute",
+    "t": "rare"
+   },
+   {
+    "a": "Old English Sheepdog",
+    "t": "rare"
+   },
+   {
+    "a": "Shetland Sheepdog",
+    "t": "rare",
+    "alias": [
+     "Sheltie"
+    ]
+   },
+   {
+    "a": "Belgian Malinois",
+    "t": "rare"
+   },
+   {
+    "a": "Australian Cattle Dog",
+    "t": "rare",
+    "alias": [
+     "Blue Heeler"
+    ]
+   },
+   {
+    "a": "Great Pyrenees",
+    "t": "rare"
+   },
+   {
+    "a": "Leonberger",
+    "t": "rare"
+   },
+   {
+    "a": "Keeshond",
+    "t": "rare"
+   },
+   {
+    "a": "Schnauzer",
+    "t": "rare"
+   },
+   {
+    "a": "Miniature Schnauzer",
+    "t": "rare"
+   },
+   {
+    "a": "Brittany",
+    "t": "rare"
+   },
+   {
+    "a": "Havanese",
+    "t": "rare"
+   },
+   {
+    "a": "Affenpinscher",
+    "t": "rare"
+   },
+   {
+    "a": "Chesapeake Bay Retriever",
+    "t": "rare"
+   },
+   {
+    "a": "Irish Wolfhound",
+    "t": "rare"
+   },
+   {
+    "a": "Scottish Deerhound",
+    "t": "rare"
+   },
+   {
+    "a": "Norwegian Elkhound",
+    "t": "rare"
+   },
+   {
+    "a": "Bullmastiff",
+    "t": "rare"
+   },
+   {
+    "a": "Cane Corso",
+    "t": "rare"
+   },
+   {
+    "a": "Dogo Argentino",
+    "t": "rare"
+   },
+   {
+    "a": "Pharaoh Hound",
+    "t": "rare"
+   },
+   {
+    "a": "Puli",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kuvasz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Otterhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sloughi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Azawakh",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ibizan Hound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lowchen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norwich Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dandie Dinmont Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sealyham Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lakeland Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skye Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bedlington Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kerry Blue Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Glen of Imaal Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xoloitzcuintli",
+    "t": "deepcut",
+    "alias": [
+     "Mexican Hairless Dog"
+    ]
+   },
+   {
+    "a": "Peruvian Inca Orchid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cesky Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lagotto Romagnolo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spinone Italiano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bracco Italiano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bergamasco",
+    "t": "deepcut"
+   },
+   {
+    "a": "Briard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beauceron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Berger Picard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Entlebucher Mountain Dog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Appenzeller",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tibetan Mastiff",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tibetan Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tibetan Spaniel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Japanese Chin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chinese Crested",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bolognese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coton de Tulear",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sussex Spaniel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clumber Spaniel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Field Spaniel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Welsh Springer Spaniel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gordon Setter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nova Scotia Duck Tolling Retriever",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flat-Coated Retriever",
+    "t": "deepcut"
+   },
+   {
+    "a": "Curly-Coated Retriever",
+    "t": "deepcut"
+   },
+   {
+    "a": "Redbone Coonhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Treeing Walker Coonhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Plott Hound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black and Tan Coonhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bluetick Coonhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Harrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Foxhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norwegian Lundehund",
+    "t": "deepcut"
+   },
+   {
+    "a": "Finnish Spitz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Icelandic Sheepdog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Swedish Vallhund",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pumi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mudi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kooikerhondje",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stabyhoun",
+    "t": "deepcut"
+   },
+   {
+    "a": "Drentsche Patrijshond",
+    "t": "deepcut"
+   },
+   {
+    "a": "Portuguese Water Dog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boerboel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kangal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anatolian Shepherd",
+    "t": "deepcut"
+   },
+   {
+    "a": "Akbash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black Russian Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eurasier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hovawart",
+    "t": "deepcut"
+   },
+   {
+    "a": "Schipperke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rat Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Toy Fox Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chinook",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spanish Water Dog",
+    "t": "deepcut"
+   },
+   {
+    "a": "American Eskimo Dog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Canaan Dog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cirneco dell'Etna",
+    "t": "deepcut"
+   },
+   {
+    "a": "Petit Basset Griffon Vendeen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grand Basset Griffon Vendeen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wirehaired Vizsla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wirehaired Pointing Griffon",
+    "t": "deepcut"
+   },
+   {
+    "a": "German Shorthaired Pointer",
+    "t": "deepcut"
+   },
+   {
+    "a": "German Wirehaired Pointer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Italian Greyhound",
+    "t": "deepcut"
+   },
+   {
+    "a": "Manchester Terrier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Miniature Pinscher",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brussels Griffon",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "gemstones",
+  "text": "Name a gemstone",
+  "answers": [
+   {
+    "a": "Diamond",
+    "t": "plankton"
+   },
+   {
+    "a": "Ruby",
+    "t": "plankton"
+   },
+   {
+    "a": "Emerald",
+    "t": "plankton"
+   },
+   {
+    "a": "Sapphire",
+    "t": "plankton"
+   },
+   {
+    "a": "Amethyst",
+    "t": "plankton"
+   },
+   {
+    "a": "Opal",
+    "t": "plankton"
+   },
+   {
+    "a": "Jade",
+    "t": "tooclever"
+   },
+   {
+    "a": "Tanzanite",
+    "t": "tooclever"
+   },
+   {
+    "a": "Alexandrite",
+    "t": "krillion"
+   },
+   {
+    "a": "Topaz",
+    "t": "schooler"
+   },
+   {
+    "a": "Garnet",
+    "t": "schooler"
+   },
+   {
+    "a": "Turquoise",
+    "t": "schooler"
+   },
+   {
+    "a": "Aquamarine",
+    "t": "schooler"
+   },
+   {
+    "a": "Peridot",
+    "t": "schooler"
+   },
+   {
+    "a": "Citrine",
+    "t": "schooler"
+   },
+   {
+    "a": "Onyx",
+    "t": "schooler"
+   },
+   {
+    "a": "Lapis Lazuli",
+    "t": "schooler",
+    "alias": [
+     "Lapis"
+    ]
+   },
+   {
+    "a": "Quartz",
+    "t": "schooler"
+   },
+   {
+    "a": "Tourmaline",
+    "t": "schooler"
+   },
+   {
+    "a": "Agate",
+    "t": "schooler"
+   },
+   {
+    "a": "Jasper",
+    "t": "schooler"
+   },
+   {
+    "a": "Amber",
+    "t": "schooler"
+   },
+   {
+    "a": "Coral",
+    "t": "schooler"
+   },
+   {
+    "a": "Moonstone",
+    "t": "schooler"
+   },
+   {
+    "a": "Zircon",
+    "t": "schooler"
+   },
+   {
+    "a": "Tiger's Eye",
+    "t": "schooler"
+   },
+   {
+    "a": "Bloodstone",
+    "t": "schooler"
+   },
+   {
+    "a": "Pearl",
+    "t": "schooler"
+   },
+   {
+    "a": "Morganite",
+    "t": "rare"
+   },
+   {
+    "a": "Spinel",
+    "t": "rare"
+   },
+   {
+    "a": "Beryl",
+    "t": "rare"
+   },
+   {
+    "a": "Chrysoberyl",
+    "t": "rare"
+   },
+   {
+    "a": "Carnelian",
+    "t": "rare"
+   },
+   {
+    "a": "Chalcedony",
+    "t": "rare"
+   },
+   {
+    "a": "Malachite",
+    "t": "rare"
+   },
+   {
+    "a": "Rose quartz",
+    "t": "rare"
+   },
+   {
+    "a": "Smoky quartz",
+    "t": "rare"
+   },
+   {
+    "a": "Sodalite",
+    "t": "rare"
+   },
+   {
+    "a": "Fluorite",
+    "t": "rare"
+   },
+   {
+    "a": "Hematite",
+    "t": "rare"
+   },
+   {
+    "a": "Jet",
+    "t": "rare"
+   },
+   {
+    "a": "Labradorite",
+    "t": "rare"
+   },
+   {
+    "a": "Iolite",
+    "t": "rare"
+   },
+   {
+    "a": "Kunzite",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodonite",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodochrosite",
+    "t": "rare"
+   },
+   {
+    "a": "Sunstone",
+    "t": "rare"
+   },
+   {
+    "a": "Apatite",
+    "t": "rare"
+   },
+   {
+    "a": "Chrysoprase",
+    "t": "rare"
+   },
+   {
+    "a": "Sardonyx",
+    "t": "rare"
+   },
+   {
+    "a": "Larimar",
+    "t": "rare"
+   },
+   {
+    "a": "Charoite",
+    "t": "rare"
+   },
+   {
+    "a": "Azurite",
+    "t": "rare"
+   },
+   {
+    "a": "Moldavite",
+    "t": "rare"
+   },
+   {
+    "a": "Obsidian",
+    "t": "rare"
+   },
+   {
+    "a": "Amazonite",
+    "t": "rare"
+   },
+   {
+    "a": "Aventurine",
+    "t": "rare"
+   },
+   {
+    "a": "Jadeite",
+    "t": "rare"
+   },
+   {
+    "a": "Nephrite",
+    "t": "rare"
+   },
+   {
+    "a": "Ametrine",
+    "t": "rare"
+   },
+   {
+    "a": "Cat's eye",
+    "t": "rare"
+   },
+   {
+    "a": "Star sapphire",
+    "t": "rare"
+   },
+   {
+    "a": "Heliodor",
+    "t": "rare"
+   },
+   {
+    "a": "Goshenite",
+    "t": "rare"
+   },
+   {
+    "a": "Zoisite",
+    "t": "rare"
+   },
+   {
+    "a": "Benitoite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Painite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taaffeite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Musgravite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grandidierite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jeremejevite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red beryl",
+    "t": "deepcut",
+    "alias": [
+     "Bixbite"
+    ]
+   },
+   {
+    "a": "Tsavorite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Demantoid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spessartine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Almandine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyrope",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rhodolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hiddenite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sphene",
+    "t": "deepcut",
+    "alias": [
+     "Titanite"
+    ]
+   },
+   {
+    "a": "Kyanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Andalusite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sillimanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diopside",
+    "t": "deepcut"
+   },
+   {
+    "a": "Axinite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sugilite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Variscite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Prehnite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ammolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Howlite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Epidote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Danburite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scapolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sinhalite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Serendibite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Poudretteite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kornerupine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mandarin garnet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hessonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Uvarovite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grossular",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rubellite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Indicolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paraiba tourmaline",
+    "t": "deepcut"
+   },
+   {
+    "a": "Padparadscha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fire opal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black opal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boulder opal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spodumene",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kyawthuite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tugtupite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chrome diopside",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sapphirine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eudialyte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fire agate",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dendritic agate",
+    "t": "deepcut"
+   },
+   {
+    "a": "Petrified wood",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "string-instruments",
+  "text": "Name a musical instrument with strings",
+  "answers": [
+   {
+    "a": "Guitar",
+    "t": "plankton"
+   },
+   {
+    "a": "Violin",
+    "t": "plankton"
+   },
+   {
+    "a": "Piano",
+    "t": "plankton"
+   },
+   {
+    "a": "Harp",
+    "t": "plankton"
+   },
+   {
+    "a": "Cello",
+    "t": "plankton"
+   },
+   {
+    "a": "Banjo",
+    "t": "plankton"
+   },
+   {
+    "a": "Ukulele",
+    "t": "tooclever"
+   },
+   {
+    "a": "Sitar",
+    "t": "tooclever"
+   },
+   {
+    "a": "Nyckelharpa",
+    "t": "krillion",
+    "alias": [
+     "Keyed fiddle"
+    ]
+   },
+   {
+    "a": "Viola",
+    "t": "schooler"
+   },
+   {
+    "a": "Double bass",
+    "t": "schooler",
+    "alias": [
+     "Contrabass",
+     "Upright bass"
+    ]
+   },
+   {
+    "a": "Bass guitar",
+    "t": "schooler"
+   },
+   {
+    "a": "Mandolin",
+    "t": "schooler"
+   },
+   {
+    "a": "Harpsichord",
+    "t": "schooler"
+   },
+   {
+    "a": "Lute",
+    "t": "schooler"
+   },
+   {
+    "a": "Zither",
+    "t": "schooler"
+   },
+   {
+    "a": "Balalaika",
+    "t": "schooler"
+   },
+   {
+    "a": "Electric guitar",
+    "t": "schooler"
+   },
+   {
+    "a": "Acoustic guitar",
+    "t": "schooler"
+   },
+   {
+    "a": "Fiddle",
+    "t": "schooler"
+   },
+   {
+    "a": "Lyre",
+    "t": "schooler"
+   },
+   {
+    "a": "Dulcimer",
+    "t": "schooler"
+   },
+   {
+    "a": "Bouzouki",
+    "t": "schooler"
+   },
+   {
+    "a": "Oud",
+    "t": "schooler"
+   },
+   {
+    "a": "Koto",
+    "t": "schooler"
+   },
+   {
+    "a": "Theorbo",
+    "t": "rare"
+   },
+   {
+    "a": "Viola da gamba",
+    "t": "rare"
+   },
+   {
+    "a": "Hurdy-gurdy",
+    "t": "rare"
+   },
+   {
+    "a": "Autoharp",
+    "t": "rare"
+   },
+   {
+    "a": "Erhu",
+    "t": "rare"
+   },
+   {
+    "a": "Pipa",
+    "t": "rare"
+   },
+   {
+    "a": "Guzheng",
+    "t": "rare"
+   },
+   {
+    "a": "Shamisen",
+    "t": "rare"
+   },
+   {
+    "a": "Kora",
+    "t": "rare"
+   },
+   {
+    "a": "Santur",
+    "t": "rare"
+   },
+   {
+    "a": "Sarod",
+    "t": "rare"
+   },
+   {
+    "a": "Veena",
+    "t": "rare"
+   },
+   {
+    "a": "Tanpura",
+    "t": "rare"
+   },
+   {
+    "a": "Charango",
+    "t": "rare"
+   },
+   {
+    "a": "Cuatro",
+    "t": "rare"
+   },
+   {
+    "a": "Banjolele",
+    "t": "rare"
+   },
+   {
+    "a": "Clavichord",
+    "t": "rare"
+   },
+   {
+    "a": "Psaltery",
+    "t": "rare"
+   },
+   {
+    "a": "Cimbalom",
+    "t": "rare"
+   },
+   {
+    "a": "Kantele",
+    "t": "rare"
+   },
+   {
+    "a": "Gusli",
+    "t": "rare"
+   },
+   {
+    "a": "Bandura",
+    "t": "rare"
+   },
+   {
+    "a": "Domra",
+    "t": "rare"
+   },
+   {
+    "a": "Rebec",
+    "t": "rare"
+   },
+   {
+    "a": "Vielle",
+    "t": "rare"
+   },
+   {
+    "a": "Baglama",
+    "t": "rare"
+   },
+   {
+    "a": "Saz",
+    "t": "rare"
+   },
+   {
+    "a": "Dobro",
+    "t": "rare"
+   },
+   {
+    "a": "Mountain dulcimer",
+    "t": "rare"
+   },
+   {
+    "a": "Pedal steel guitar",
+    "t": "rare"
+   },
+   {
+    "a": "Steel guitar",
+    "t": "rare"
+   },
+   {
+    "a": "Harp guitar",
+    "t": "rare"
+   },
+   {
+    "a": "Cittern",
+    "t": "rare"
+   },
+   {
+    "a": "Sarangi",
+    "t": "rare"
+   },
+   {
+    "a": "Rabab",
+    "t": "rare"
+   },
+   {
+    "a": "Gadulka",
+    "t": "deepcut"
+   },
+   {
+    "a": "Morin khuur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Igil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gayageum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Haegeum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Biwa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yangqin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sanxian",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gaohu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guqin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jouhikko",
+    "t": "deepcut"
+   },
+   {
+    "a": "Talharpa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crwth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tromba marina",
+    "t": "deepcut"
+   },
+   {
+    "a": "Baryton",
+    "t": "deepcut"
+   },
+   {
+    "a": "Viola d'amore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Arpeggione",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chitarrone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Archlute",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vihuela",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tiple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Requinto",
+    "t": "deepcut"
+   },
+   {
+    "a": "Berimbau",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diddley bow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cigar box guitar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ngoni",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xalam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ektara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dotara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Esraj",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dilruba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rubab",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dutar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Setar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kemenche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lyra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Valiha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marovany",
+    "t": "deepcut"
+   },
+   {
+    "a": "Waterphone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hardanger fiddle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Strumstick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ravanahatha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zhongruan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Liuqin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dombra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Komuz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tanbur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lirone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chapman Stick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stroh violin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Octobass",
+    "t": "deepcut"
+   },
+   {
+    "a": "Electric violin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tzouras",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kobza",
+    "t": "deepcut"
+   },
+   {
+    "a": "Torban",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bulbul tarang",
+    "t": "deepcut"
+   },
+   {
+    "a": "Santoor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Swarmandal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Surbahar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rudra veena",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "tree-fruits",
+  "text": "Name a fruit that grows on trees",
+  "answers": [
+   {
+    "a": "Apple",
+    "t": "plankton"
+   },
+   {
+    "a": "Orange",
+    "t": "plankton"
+   },
+   {
+    "a": "Pear",
+    "t": "plankton"
+   },
+   {
+    "a": "Peach",
+    "t": "plankton"
+   },
+   {
+    "a": "Cherry",
+    "t": "plankton"
+   },
+   {
+    "a": "Lemon",
+    "t": "plankton"
+   },
+   {
+    "a": "Mango",
+    "t": "tooclever"
+   },
+   {
+    "a": "Avocado",
+    "t": "tooclever"
+   },
+   {
+    "a": "Jabuticaba",
+    "t": "krillion"
+   },
+   {
+    "a": "Plum",
+    "t": "schooler"
+   },
+   {
+    "a": "Apricot",
+    "t": "schooler"
+   },
+   {
+    "a": "Lime",
+    "t": "schooler"
+   },
+   {
+    "a": "Grapefruit",
+    "t": "schooler"
+   },
+   {
+    "a": "Pomegranate",
+    "t": "schooler"
+   },
+   {
+    "a": "Fig",
+    "t": "schooler"
+   },
+   {
+    "a": "Olive",
+    "t": "schooler"
+   },
+   {
+    "a": "Date",
+    "t": "schooler"
+   },
+   {
+    "a": "Coconut",
+    "t": "schooler"
+   },
+   {
+    "a": "Nectarine",
+    "t": "schooler"
+   },
+   {
+    "a": "Tangerine",
+    "t": "schooler"
+   },
+   {
+    "a": "Mandarin",
+    "t": "schooler"
+   },
+   {
+    "a": "Clementine",
+    "t": "schooler"
+   },
+   {
+    "a": "Persimmon",
+    "t": "schooler"
+   },
+   {
+    "a": "Lychee",
+    "t": "schooler"
+   },
+   {
+    "a": "Guava",
+    "t": "schooler"
+   },
+   {
+    "a": "Quince",
+    "t": "schooler"
+   },
+   {
+    "a": "Mulberry",
+    "t": "schooler"
+   },
+   {
+    "a": "Damson",
+    "t": "schooler"
+   },
+   {
+    "a": "Kumquat",
+    "t": "schooler"
+   },
+   {
+    "a": "Satsuma",
+    "t": "rare"
+   },
+   {
+    "a": "Pomelo",
+    "t": "rare"
+   },
+   {
+    "a": "Bergamot",
+    "t": "rare"
+   },
+   {
+    "a": "Citron",
+    "t": "rare"
+   },
+   {
+    "a": "Yuzu",
+    "t": "rare"
+   },
+   {
+    "a": "Loquat",
+    "t": "rare"
+   },
+   {
+    "a": "Longan",
+    "t": "rare"
+   },
+   {
+    "a": "Rambutan",
+    "t": "rare"
+   },
+   {
+    "a": "Mangosteen",
+    "t": "rare"
+   },
+   {
+    "a": "Jackfruit",
+    "t": "rare"
+   },
+   {
+    "a": "Breadfruit",
+    "t": "rare"
+   },
+   {
+    "a": "Durian",
+    "t": "rare"
+   },
+   {
+    "a": "Starfruit",
+    "t": "rare",
+    "alias": [
+     "Carambola"
+    ]
+   },
+   {
+    "a": "Soursop",
+    "t": "rare",
+    "alias": [
+     "Graviola"
+    ]
+   },
+   {
+    "a": "Custard apple",
+    "t": "rare"
+   },
+   {
+    "a": "Cherimoya",
+    "t": "rare"
+   },
+   {
+    "a": "Sapodilla",
+    "t": "rare"
+   },
+   {
+    "a": "Tamarind",
+    "t": "rare"
+   },
+   {
+    "a": "Jujube",
+    "t": "rare"
+   },
+   {
+    "a": "Crabapple",
+    "t": "rare"
+   },
+   {
+    "a": "Greengage",
+    "t": "rare"
+   },
+   {
+    "a": "Mirabelle",
+    "t": "rare"
+   },
+   {
+    "a": "Pawpaw",
+    "t": "rare"
+   },
+   {
+    "a": "Acerola",
+    "t": "rare"
+   },
+   {
+    "a": "Ackee",
+    "t": "rare"
+   },
+   {
+    "a": "Medlar",
+    "t": "rare"
+   },
+   {
+    "a": "Tamarillo",
+    "t": "rare"
+   },
+   {
+    "a": "Marula",
+    "t": "rare"
+   },
+   {
+    "a": "Baobab fruit",
+    "t": "rare"
+   },
+   {
+    "a": "Wax apple",
+    "t": "rare"
+   },
+   {
+    "a": "Rose apple",
+    "t": "rare"
+   },
+   {
+    "a": "Sugar apple",
+    "t": "rare"
+   },
+   {
+    "a": "Sweetsop",
+    "t": "rare"
+   },
+   {
+    "a": "Salak",
+    "t": "deepcut",
+    "alias": [
+     "Snake fruit"
+    ]
+   },
+   {
+    "a": "Santol",
+    "t": "deepcut"
+   },
+   {
+    "a": "Langsat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Duku",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marang",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cupuacu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Abiu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mamey sapote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black sapote",
+    "t": "deepcut"
+   },
+   {
+    "a": "White sapote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Canistel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Genip",
+    "t": "deepcut",
+    "alias": [
+     "Spanish lime"
+    ]
+   },
+   {
+    "a": "Ambarella",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jambul",
+    "t": "deepcut",
+    "alias": [
+     "Java plum"
+    ]
+   },
+   {
+    "a": "Pitanga",
+    "t": "deepcut",
+    "alias": [
+     "Surinam cherry"
+    ]
+   },
+   {
+    "a": "Feijoa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bael",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wood apple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Noni",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kei apple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Safou",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jocote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hog plum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cempedak",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pulasan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mabolo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bilimbi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atemoya",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pond apple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lucuma",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pequi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Araza",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bignay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ilama",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mamoncillo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tangelo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blood orange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Seville orange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bitter orange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Key lime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kaffir lime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Calamansi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buddha's hand",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ugli fruit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sour cherry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Morello cherry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bing cherry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cornelian cherry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Peach palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Acai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jelly palm fruit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Imbe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mombin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Governor's plum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barbados cherry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rollinia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Biriba",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "invertebrate-sea-creatures",
+  "text": "Name a sea creature without a backbone",
+  "answers": [
+   {
+    "a": "Jellyfish",
+    "t": "plankton"
+   },
+   {
+    "a": "Octopus",
+    "t": "plankton"
+   },
+   {
+    "a": "Squid",
+    "t": "plankton"
+   },
+   {
+    "a": "Crab",
+    "t": "plankton"
+   },
+   {
+    "a": "Lobster",
+    "t": "plankton"
+   },
+   {
+    "a": "Starfish",
+    "t": "plankton",
+    "alias": [
+     "Sea star"
+    ]
+   },
+   {
+    "a": "Nautilus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Sea cucumber",
+    "t": "tooclever"
+   },
+   {
+    "a": "Pyrosome",
+    "t": "krillion"
+   },
+   {
+    "a": "Shrimp",
+    "t": "schooler"
+   },
+   {
+    "a": "Clam",
+    "t": "schooler"
+   },
+   {
+    "a": "Oyster",
+    "t": "schooler"
+   },
+   {
+    "a": "Mussel",
+    "t": "schooler"
+   },
+   {
+    "a": "Scallop",
+    "t": "schooler"
+   },
+   {
+    "a": "Sea urchin",
+    "t": "schooler"
+   },
+   {
+    "a": "Sea anemone",
+    "t": "schooler"
+   },
+   {
+    "a": "Coral",
+    "t": "schooler"
+   },
+   {
+    "a": "Sponge",
+    "t": "schooler"
+   },
+   {
+    "a": "Barnacle",
+    "t": "schooler"
+   },
+   {
+    "a": "Sea snail",
+    "t": "schooler"
+   },
+   {
+    "a": "Krill",
+    "t": "schooler"
+   },
+   {
+    "a": "Hermit crab",
+    "t": "schooler"
+   },
+   {
+    "a": "Portuguese man o' war",
+    "t": "schooler",
+    "alias": [
+     "Man o' war"
+    ]
+   },
+   {
+    "a": "Nudibranch",
+    "t": "schooler",
+    "alias": [
+     "Sea slug"
+    ]
+   },
+   {
+    "a": "Sand dollar",
+    "t": "schooler"
+   },
+   {
+    "a": "Brittle star",
+    "t": "schooler"
+   },
+   {
+    "a": "Cuttlefish",
+    "t": "schooler"
+   },
+   {
+    "a": "Whelk",
+    "t": "schooler"
+   },
+   {
+    "a": "Limpet",
+    "t": "schooler"
+   },
+   {
+    "a": "Abalone",
+    "t": "schooler"
+   },
+   {
+    "a": "Conch",
+    "t": "schooler"
+   },
+   {
+    "a": "Prawn",
+    "t": "schooler"
+   },
+   {
+    "a": "Langoustine",
+    "t": "schooler"
+   },
+   {
+    "a": "Sea lily",
+    "t": "schooler",
+    "alias": [
+     "Crinoid"
+    ]
+   },
+   {
+    "a": "Giant squid",
+    "t": "schooler"
+   },
+   {
+    "a": "Colossal squid",
+    "t": "schooler"
+   },
+   {
+    "a": "Box jellyfish",
+    "t": "schooler"
+   },
+   {
+    "a": "Moon jelly",
+    "t": "schooler"
+   },
+   {
+    "a": "Lion's mane jellyfish",
+    "t": "schooler"
+   },
+   {
+    "a": "Cockle",
+    "t": "schooler"
+   },
+   {
+    "a": "Periwinkle",
+    "t": "schooler"
+   },
+   {
+    "a": "Razor clam",
+    "t": "schooler"
+   },
+   {
+    "a": "Horseshoe crab",
+    "t": "schooler"
+   },
+   {
+    "a": "Spider crab",
+    "t": "schooler"
+   },
+   {
+    "a": "Fiddler crab",
+    "t": "schooler"
+   },
+   {
+    "a": "Mantis shrimp",
+    "t": "schooler"
+   },
+   {
+    "a": "Geoduck",
+    "t": "rare"
+   },
+   {
+    "a": "Giant clam",
+    "t": "rare"
+   },
+   {
+    "a": "Blue crab",
+    "t": "rare"
+   },
+   {
+    "a": "King crab",
+    "t": "rare"
+   },
+   {
+    "a": "Dungeness crab",
+    "t": "rare"
+   },
+   {
+    "a": "Spiny lobster",
+    "t": "rare"
+   },
+   {
+    "a": "Slipper lobster",
+    "t": "rare"
+   },
+   {
+    "a": "Copepod",
+    "t": "rare"
+   },
+   {
+    "a": "Amphipod",
+    "t": "rare"
+   },
+   {
+    "a": "Isopod",
+    "t": "rare"
+   },
+   {
+    "a": "Sea hare",
+    "t": "rare"
+   },
+   {
+    "a": "Sea butterfly",
+    "t": "rare"
+   },
+   {
+    "a": "Sea angel",
+    "t": "rare"
+   },
+   {
+    "a": "Sea pen",
+    "t": "rare"
+   },
+   {
+    "a": "Sea fan",
+    "t": "rare"
+   },
+   {
+    "a": "Feather duster worm",
+    "t": "rare"
+   },
+   {
+    "a": "Tube worm",
+    "t": "rare"
+   },
+   {
+    "a": "Giant tube worm",
+    "t": "rare"
+   },
+   {
+    "a": "Bobbit worm",
+    "t": "rare"
+   },
+   {
+    "a": "Lugworm",
+    "t": "rare"
+   },
+   {
+    "a": "Ragworm",
+    "t": "rare"
+   },
+   {
+    "a": "Fireworm",
+    "t": "rare"
+   },
+   {
+    "a": "Pistol shrimp",
+    "t": "rare"
+   },
+   {
+    "a": "Cone snail",
+    "t": "rare"
+   },
+   {
+    "a": "Chiton",
+    "t": "rare"
+   },
+   {
+    "a": "Comb jelly",
+    "t": "rare",
+    "alias": [
+     "Ctenophore"
+    ]
+   },
+   {
+    "a": "Sea walnut",
+    "t": "rare"
+   },
+   {
+    "a": "Bryozoan",
+    "t": "rare"
+   },
+   {
+    "a": "Brachiopod",
+    "t": "rare",
+    "alias": [
+     "Lamp shell"
+    ]
+   },
+   {
+    "a": "Hydroid",
+    "t": "rare"
+   },
+   {
+    "a": "Sea wasp",
+    "t": "rare"
+   },
+   {
+    "a": "Irukandji jellyfish",
+    "t": "rare"
+   },
+   {
+    "a": "Blue-ringed octopus",
+    "t": "rare"
+   },
+   {
+    "a": "Dumbo octopus",
+    "t": "rare"
+   },
+   {
+    "a": "Mimic octopus",
+    "t": "rare"
+   },
+   {
+    "a": "Argonaut",
+    "t": "rare",
+    "alias": [
+     "Paper nautilus"
+    ]
+   },
+   {
+    "a": "Vampire squid",
+    "t": "rare"
+   },
+   {
+    "a": "Humboldt squid",
+    "t": "rare"
+   },
+   {
+    "a": "Firefly squid",
+    "t": "rare"
+   },
+   {
+    "a": "Bobtail squid",
+    "t": "rare"
+   },
+   {
+    "a": "Flapjack octopus",
+    "t": "rare"
+   },
+   {
+    "a": "Feather star",
+    "t": "rare"
+   },
+   {
+    "a": "Basket star",
+    "t": "rare"
+   },
+   {
+    "a": "Crown-of-thorns starfish",
+    "t": "rare"
+   },
+   {
+    "a": "Sunflower star",
+    "t": "rare"
+   },
+   {
+    "a": "Heart urchin",
+    "t": "rare"
+   },
+   {
+    "a": "Tiger prawn",
+    "t": "rare"
+   },
+   {
+    "a": "Yeti crab",
+    "t": "rare"
+   },
+   {
+    "a": "Christmas tree worm",
+    "t": "rare"
+   },
+   {
+    "a": "Zoanthid",
+    "t": "rare"
+   },
+   {
+    "a": "Gorgonian",
+    "t": "rare"
+   },
+   {
+    "a": "Sea whip",
+    "t": "rare"
+   },
+   {
+    "a": "Staghorn coral",
+    "t": "rare"
+   },
+   {
+    "a": "Brain coral",
+    "t": "rare"
+   },
+   {
+    "a": "Fire coral",
+    "t": "rare"
+   },
+   {
+    "a": "Cauliflower coral",
+    "t": "rare"
+   },
+   {
+    "a": "Elkhorn coral",
+    "t": "rare"
+   },
+   {
+    "a": "Mushroom coral",
+    "t": "rare"
+   },
+   {
+    "a": "Siphonophore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Giant isopod",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea pig",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea gooseberry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cannonball jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Immortal jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Upside-down jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barrel jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Compass jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea nettle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cross jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atolla jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea mouse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea spider",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pycnogonid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gooseneck barnacle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Acorn barnacle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Volcano snail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scaly-foot snail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Violet snail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Triton's trumpet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Murex",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cowrie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Olive shell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tun shell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spindle shell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Venus clam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quahog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Piddock",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shipworm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stalked jellyfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pen shell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nutmeg shell",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "ology-fields",
+  "text": "Name a field of study ending in -ology",
+  "answers": [
+   {
+    "a": "Biology",
+    "t": "plankton"
+   },
+   {
+    "a": "Geology",
+    "t": "plankton"
+   },
+   {
+    "a": "Psychology",
+    "t": "plankton"
+   },
+   {
+    "a": "Zoology",
+    "t": "plankton"
+   },
+   {
+    "a": "Theology",
+    "t": "plankton"
+   },
+   {
+    "a": "Ornithology",
+    "t": "tooclever"
+   },
+   {
+    "a": "Entomology",
+    "t": "tooclever"
+   },
+   {
+    "a": "Vexillology",
+    "t": "krillion"
+   },
+   {
+    "a": "Ecology",
+    "t": "schooler"
+   },
+   {
+    "a": "Sociology",
+    "t": "schooler"
+   },
+   {
+    "a": "Anthropology",
+    "t": "schooler"
+   },
+   {
+    "a": "Archaeology",
+    "t": "schooler"
+   },
+   {
+    "a": "Meteorology",
+    "t": "schooler"
+   },
+   {
+    "a": "Pathology",
+    "t": "schooler"
+   },
+   {
+    "a": "Neurology",
+    "t": "schooler"
+   },
+   {
+    "a": "Cardiology",
+    "t": "schooler"
+   },
+   {
+    "a": "Oncology",
+    "t": "schooler"
+   },
+   {
+    "a": "Dermatology",
+    "t": "schooler"
+   },
+   {
+    "a": "Radiology",
+    "t": "schooler"
+   },
+   {
+    "a": "Immunology",
+    "t": "schooler"
+   },
+   {
+    "a": "Physiology",
+    "t": "schooler"
+   },
+   {
+    "a": "Pharmacology",
+    "t": "schooler"
+   },
+   {
+    "a": "Toxicology",
+    "t": "schooler"
+   },
+   {
+    "a": "Criminology",
+    "t": "schooler"
+   },
+   {
+    "a": "Seismology",
+    "t": "schooler"
+   },
+   {
+    "a": "Mythology",
+    "t": "schooler"
+   },
+   {
+    "a": "Etymology",
+    "t": "schooler"
+   },
+   {
+    "a": "Cosmology",
+    "t": "schooler"
+   },
+   {
+    "a": "Gynecology",
+    "t": "schooler",
+    "alias": [
+     "Gynaecology"
+    ]
+   },
+   {
+    "a": "Urology",
+    "t": "schooler"
+   },
+   {
+    "a": "Hematology",
+    "t": "schooler",
+    "alias": [
+     "Haematology"
+    ]
+   },
+   {
+    "a": "Endocrinology",
+    "t": "schooler"
+   },
+   {
+    "a": "Epidemiology",
+    "t": "schooler"
+   },
+   {
+    "a": "Ichthyology",
+    "t": "rare"
+   },
+   {
+    "a": "Mycology",
+    "t": "rare"
+   },
+   {
+    "a": "Paleontology",
+    "t": "rare",
+    "alias": [
+     "Palaeontology"
+    ]
+   },
+   {
+    "a": "Oology",
+    "t": "rare"
+   },
+   {
+    "a": "Limnology",
+    "t": "rare"
+   },
+   {
+    "a": "Volcanology",
+    "t": "rare",
+    "alias": [
+     "Vulcanology"
+    ]
+   },
+   {
+    "a": "Speleology",
+    "t": "rare"
+   },
+   {
+    "a": "Oceanology",
+    "t": "rare"
+   },
+   {
+    "a": "Climatology",
+    "t": "rare"
+   },
+   {
+    "a": "Hydrology",
+    "t": "rare"
+   },
+   {
+    "a": "Ethology",
+    "t": "rare"
+   },
+   {
+    "a": "Cryptozoology",
+    "t": "rare"
+   },
+   {
+    "a": "Egyptology",
+    "t": "rare"
+   },
+   {
+    "a": "Sinology",
+    "t": "rare"
+   },
+   {
+    "a": "Musicology",
+    "t": "rare"
+   },
+   {
+    "a": "Ethnology",
+    "t": "rare"
+   },
+   {
+    "a": "Graphology",
+    "t": "rare"
+   },
+   {
+    "a": "Phrenology",
+    "t": "rare"
+   },
+   {
+    "a": "Selenology",
+    "t": "rare"
+   },
+   {
+    "a": "Glaciology",
+    "t": "rare"
+   },
+   {
+    "a": "Pedology",
+    "t": "rare"
+   },
+   {
+    "a": "Petrology",
+    "t": "rare"
+   },
+   {
+    "a": "Ophthalmology",
+    "t": "rare"
+   },
+   {
+    "a": "Rheumatology",
+    "t": "rare"
+   },
+   {
+    "a": "Nephrology",
+    "t": "rare"
+   },
+   {
+    "a": "Gerontology",
+    "t": "rare"
+   },
+   {
+    "a": "Pomology",
+    "t": "rare"
+   },
+   {
+    "a": "Dendrology",
+    "t": "rare"
+   },
+   {
+    "a": "Horology",
+    "t": "rare"
+   },
+   {
+    "a": "Arachnology",
+    "t": "rare"
+   },
+   {
+    "a": "Ufology",
+    "t": "rare"
+   },
+   {
+    "a": "Odontology",
+    "t": "rare"
+   },
+   {
+    "a": "Sexology",
+    "t": "rare"
+   },
+   {
+    "a": "Trichology",
+    "t": "rare"
+   },
+   {
+    "a": "Myrmecology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Malacology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nephology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dendrochronology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oenology",
+    "t": "deepcut",
+    "alias": [
+     "Enology"
+    ]
+   },
+   {
+    "a": "Campanology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hagiology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eschatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ophiology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lepidopterology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carcinology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cetology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Conchology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bryology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pteridology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Phycology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Palynology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Otology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Teratology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tribology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cryology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coleopterology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dipterology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Odonatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Helminthology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Parasitology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Protozoology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cytology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Histology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Embryology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Serology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Virology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bacteriology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nosology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aetiology",
+    "t": "deepcut",
+    "alias": [
+     "Etiology"
+    ]
+   },
+   {
+    "a": "Hippology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kynology",
+    "t": "deepcut",
+    "alias": [
+     "Cynology"
+    ]
+   },
+   {
+    "a": "Apiology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Melittology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Karyology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Osteology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Myology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Angiology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Splanchnology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Arthrology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Syndesmology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paleoclimatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Potamology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heliology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Edaphology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Agrostology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carpology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Phytology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hymnology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Doxology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Christology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mariology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pneumatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ecclesiology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Soteriology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Demonology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Angelology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thanatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oneirology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Somnology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Algology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Phonology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Morphology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Phraseology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lexicology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Toponymology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Onomatology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cosmetology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tautology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Penology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ideology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Methodology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Terminology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chronology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Typology",
+    "t": "deepcut"
+   },
+   {
+    "a": "Technology",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "animals-starting-with-b",
+  "text": "Name an animal whose name starts with B",
+  "answers": [
+   {
+    "a": "Bear",
+    "t": "plankton"
+   },
+   {
+    "a": "Bat",
+    "t": "plankton"
+   },
+   {
+    "a": "Beaver",
+    "t": "plankton"
+   },
+   {
+    "a": "Bee",
+    "t": "plankton"
+   },
+   {
+    "a": "Buffalo",
+    "t": "plankton"
+   },
+   {
+    "a": "Butterfly",
+    "t": "plankton"
+   },
+   {
+    "a": "Binturong",
+    "t": "tooclever"
+   },
+   {
+    "a": "Bonobo",
+    "t": "tooclever"
+   },
+   {
+    "a": "Bilby",
+    "t": "krillion"
+   },
+   {
+    "a": "Baboon",
+    "t": "schooler"
+   },
+   {
+    "a": "Badger",
+    "t": "schooler"
+   },
+   {
+    "a": "Bison",
+    "t": "schooler"
+   },
+   {
+    "a": "Boar",
+    "t": "schooler"
+   },
+   {
+    "a": "Bobcat",
+    "t": "schooler"
+   },
+   {
+    "a": "Blue whale",
+    "t": "schooler"
+   },
+   {
+    "a": "Buzzard",
+    "t": "schooler"
+   },
+   {
+    "a": "Bullfrog",
+    "t": "schooler"
+   },
+   {
+    "a": "Barracuda",
+    "t": "schooler"
+   },
+   {
+    "a": "Beetle",
+    "t": "schooler"
+   },
+   {
+    "a": "Bumblebee",
+    "t": "schooler"
+   },
+   {
+    "a": "Barn owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Bald eagle",
+    "t": "schooler"
+   },
+   {
+    "a": "Barnacle",
+    "t": "schooler"
+   },
+   {
+    "a": "Bongo",
+    "t": "schooler"
+   },
+   {
+    "a": "Bushbaby",
+    "t": "schooler"
+   },
+   {
+    "a": "Basilisk",
+    "t": "schooler"
+   },
+   {
+    "a": "Bearded dragon",
+    "t": "schooler"
+   },
+   {
+    "a": "Black widow",
+    "t": "schooler"
+   },
+   {
+    "a": "Blue jay",
+    "t": "schooler"
+   },
+   {
+    "a": "Brown bear",
+    "t": "schooler"
+   },
+   {
+    "a": "Black bear",
+    "t": "schooler"
+   },
+   {
+    "a": "Bengal tiger",
+    "t": "schooler"
+   },
+   {
+    "a": "Beluga",
+    "t": "schooler"
+   },
+   {
+    "a": "Bluefin tuna",
+    "t": "schooler"
+   },
+   {
+    "a": "Boa constrictor",
+    "t": "schooler"
+   },
+   {
+    "a": "Budgie",
+    "t": "schooler"
+   },
+   {
+    "a": "Bullfinch",
+    "t": "schooler"
+   },
+   {
+    "a": "Bluebird",
+    "t": "schooler"
+   },
+   {
+    "a": "Bass",
+    "t": "schooler"
+   },
+   {
+    "a": "Black panther",
+    "t": "schooler"
+   },
+   {
+    "a": "Bull shark",
+    "t": "schooler"
+   },
+   {
+    "a": "Bottlenose dolphin",
+    "t": "schooler"
+   },
+   {
+    "a": "Bighorn sheep",
+    "t": "schooler"
+   },
+   {
+    "a": "Bactrian camel",
+    "t": "schooler"
+   },
+   {
+    "a": "Blackbird",
+    "t": "schooler"
+   },
+   {
+    "a": "Bluebottle",
+    "t": "schooler"
+   },
+   {
+    "a": "Barbet",
+    "t": "rare"
+   },
+   {
+    "a": "Bandicoot",
+    "t": "rare"
+   },
+   {
+    "a": "Banteng",
+    "t": "rare"
+   },
+   {
+    "a": "Bateleur",
+    "t": "rare"
+   },
+   {
+    "a": "Bee-eater",
+    "t": "rare"
+   },
+   {
+    "a": "Bellbird",
+    "t": "rare"
+   },
+   {
+    "a": "Bittern",
+    "t": "rare"
+   },
+   {
+    "a": "Blobfish",
+    "t": "rare"
+   },
+   {
+    "a": "Blue tit",
+    "t": "rare"
+   },
+   {
+    "a": "Bobwhite",
+    "t": "rare"
+   },
+   {
+    "a": "Bonito",
+    "t": "rare"
+   },
+   {
+    "a": "Booby",
+    "t": "rare"
+   },
+   {
+    "a": "Bowerbird",
+    "t": "rare"
+   },
+   {
+    "a": "Brolga",
+    "t": "rare"
+   },
+   {
+    "a": "Bushbuck",
+    "t": "rare"
+   },
+   {
+    "a": "Bustard",
+    "t": "rare"
+   },
+   {
+    "a": "Butcherbird",
+    "t": "rare"
+   },
+   {
+    "a": "Barramundi",
+    "t": "rare"
+   },
+   {
+    "a": "Bream",
+    "t": "rare"
+   },
+   {
+    "a": "Brill",
+    "t": "rare"
+   },
+   {
+    "a": "Barbel",
+    "t": "rare"
+   },
+   {
+    "a": "Burbot",
+    "t": "rare"
+   },
+   {
+    "a": "Bluegill",
+    "t": "rare"
+   },
+   {
+    "a": "Bowfin",
+    "t": "rare"
+   },
+   {
+    "a": "Bichir",
+    "t": "rare"
+   },
+   {
+    "a": "Bullhead",
+    "t": "rare"
+   },
+   {
+    "a": "Bedbug",
+    "t": "rare"
+   },
+   {
+    "a": "Bombardier beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Bark beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Bagworm",
+    "t": "rare"
+   },
+   {
+    "a": "Bat-eared fox",
+    "t": "rare"
+   },
+   {
+    "a": "Barbary macaque",
+    "t": "rare"
+   },
+   {
+    "a": "Bearded seal",
+    "t": "rare"
+   },
+   {
+    "a": "Bowhead whale",
+    "t": "rare"
+   },
+   {
+    "a": "Brown hare",
+    "t": "rare"
+   },
+   {
+    "a": "Brown trout",
+    "t": "rare"
+   },
+   {
+    "a": "Brook trout",
+    "t": "rare"
+   },
+   {
+    "a": "Banded krait",
+    "t": "rare"
+   },
+   {
+    "a": "Boomslang",
+    "t": "rare"
+   },
+   {
+    "a": "Black mamba",
+    "t": "rare"
+   },
+   {
+    "a": "Bushmaster",
+    "t": "rare"
+   },
+   {
+    "a": "Box turtle",
+    "t": "rare"
+   },
+   {
+    "a": "Bog turtle",
+    "t": "rare"
+   },
+   {
+    "a": "Basking shark",
+    "t": "rare"
+   },
+   {
+    "a": "Bamboo shark",
+    "t": "rare"
+   },
+   {
+    "a": "Blue marlin",
+    "t": "rare"
+   },
+   {
+    "a": "Black marlin",
+    "t": "rare"
+   },
+   {
+    "a": "Bird of paradise",
+    "t": "rare"
+   },
+   {
+    "a": "Blue-footed booby",
+    "t": "rare"
+   },
+   {
+    "a": "Bearded vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Black kite",
+    "t": "rare"
+   },
+   {
+    "a": "Black grouse",
+    "t": "rare"
+   },
+   {
+    "a": "Barnacle goose",
+    "t": "rare"
+   },
+   {
+    "a": "Brent goose",
+    "t": "rare"
+   },
+   {
+    "a": "Brambling",
+    "t": "rare"
+   },
+   {
+    "a": "Bluethroat",
+    "t": "rare"
+   },
+   {
+    "a": "Bulbul",
+    "t": "rare"
+   },
+   {
+    "a": "Babbler",
+    "t": "rare"
+   },
+   {
+    "a": "Banded mongoose",
+    "t": "rare"
+   },
+   {
+    "a": "Bush dog",
+    "t": "rare"
+   },
+   {
+    "a": "Bank vole",
+    "t": "rare"
+   },
+   {
+    "a": "Babirusa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bettong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bushpig",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bharal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blesbok",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bontebok",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bigeye tuna",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue shark",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blacktip shark",
+    "t": "deepcut"
+   },
+   {
+    "a": "Batfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barreleye",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blanket octopus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bokmakierie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boubou",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banjo frog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bullsnake",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bitterling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bay cat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bornean clouded leopard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-footed ferret",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-footed cat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue duiker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bay duiker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banded palm civet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bulldog bat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown long-eared bat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brandt's bat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bechstein's bat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barbastelle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bumblebee bat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bush viper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bothrops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banded sea krait",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bluetongue skink",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue-tongued skink",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bearded reedling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-necked stilt",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-winged stilt",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black skimmer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bonelli's eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Booted eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown skua",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue-and-yellow macaw",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brush turkey",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bush stone-curlew",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bristlebird",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bronzewing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bar-tailed godwit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bar-headed goose",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-headed gull",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brünnich's guillemot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bufflehead",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown pelican",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bobolink",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bohemian waxwing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bridled tern",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boat-billed heron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-crowned night heron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bare-throated tiger heron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bluebuck",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banded hare-wallaby",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brush-tailed possum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brush-tailed rock-wallaby",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black flying fox",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue-ringed octopus",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "dinosaurs",
+  "text": "Name a dinosaur",
+  "answers": [
+   {
+    "a": "Tyrannosaurus rex",
+    "t": "plankton",
+    "alias": [
+     "T. rex",
+     "Tyrannosaurus"
+    ]
+   },
+   {
+    "a": "Velociraptor",
+    "t": "plankton",
+    "alias": [
+     "Raptor"
+    ]
+   },
+   {
+    "a": "Triceratops",
+    "t": "plankton"
+   },
+   {
+    "a": "Stegosaurus",
+    "t": "plankton"
+   },
+   {
+    "a": "Brachiosaurus",
+    "t": "plankton"
+   },
+   {
+    "a": "Diplodocus",
+    "t": "plankton"
+   },
+   {
+    "a": "Spinosaurus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Therizinosaurus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Dracorex",
+    "t": "krillion"
+   },
+   {
+    "a": "Allosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Ankylosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Apatosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Brontosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Iguanodon",
+    "t": "schooler"
+   },
+   {
+    "a": "Parasaurolophus",
+    "t": "schooler"
+   },
+   {
+    "a": "Pachycephalosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Compsognathus",
+    "t": "schooler"
+   },
+   {
+    "a": "Gallimimus",
+    "t": "schooler"
+   },
+   {
+    "a": "Dilophosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Carnotaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Giganotosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Archaeopteryx",
+    "t": "schooler"
+   },
+   {
+    "a": "Oviraptor",
+    "t": "schooler"
+   },
+   {
+    "a": "Deinonychus",
+    "t": "schooler"
+   },
+   {
+    "a": "Argentinosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Megalosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Maiasaura",
+    "t": "schooler"
+   },
+   {
+    "a": "Protoceratops",
+    "t": "schooler"
+   },
+   {
+    "a": "Coelophysis",
+    "t": "schooler"
+   },
+   {
+    "a": "Ceratosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Baryonyx",
+    "t": "schooler"
+   },
+   {
+    "a": "Edmontosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Plateosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Camarasaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Styracosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Utahraptor",
+    "t": "schooler"
+   },
+   {
+    "a": "Troodon",
+    "t": "schooler"
+   },
+   {
+    "a": "Albertosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Microraptor",
+    "t": "schooler"
+   },
+   {
+    "a": "Ornithomimus",
+    "t": "schooler"
+   },
+   {
+    "a": "Kentrosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Mamenchisaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Dreadnoughtus",
+    "t": "schooler"
+   },
+   {
+    "a": "Patagotitan",
+    "t": "schooler"
+   },
+   {
+    "a": "Corythosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Hadrosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Struthiomimus",
+    "t": "schooler"
+   },
+   {
+    "a": "Pentaceratops",
+    "t": "schooler"
+   },
+   {
+    "a": "Torosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Centrosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Saltasaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Titanosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Lambeosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Gorgosaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Herrerasaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Eoraptor",
+    "t": "rare"
+   },
+   {
+    "a": "Psittacosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Sinosauropteryx",
+    "t": "rare"
+   },
+   {
+    "a": "Yutyrannus",
+    "t": "rare"
+   },
+   {
+    "a": "Mapusaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Acrocanthosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Suchomimus",
+    "t": "rare"
+   },
+   {
+    "a": "Irritator",
+    "t": "rare"
+   },
+   {
+    "a": "Carcharodontosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Majungasaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Abelisaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Amargasaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Nigersaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Muttaburrasaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Leaellynasaura",
+    "t": "rare"
+   },
+   {
+    "a": "Minmi",
+    "t": "rare"
+   },
+   {
+    "a": "Hypsilophodon",
+    "t": "rare"
+   },
+   {
+    "a": "Dryosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Tenontosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Lesothosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Heterodontosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Scelidosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Gastonia",
+    "t": "rare"
+   },
+   {
+    "a": "Nodosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Sauropelta",
+    "t": "rare"
+   },
+   {
+    "a": "Euoplocephalus",
+    "t": "rare"
+   },
+   {
+    "a": "Polacanthus",
+    "t": "rare"
+   },
+   {
+    "a": "Hylaeosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Tuojiangosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Huayangosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Supersaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Seismosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Barosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Cetiosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Shunosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Omeisaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Jobaria",
+    "t": "rare"
+   },
+   {
+    "a": "Isanosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Amphicoelias",
+    "t": "rare"
+   },
+   {
+    "a": "Alamosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Rapetosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Magyarosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Europasaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Ouranosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Kritosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Gryposaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Shantungosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Tsintaosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Olorotitan",
+    "t": "rare"
+   },
+   {
+    "a": "Charonosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Saurolophus",
+    "t": "rare"
+   },
+   {
+    "a": "Hypacrosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Anchiceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Chasmosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Arrhinoceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Einiosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Pachyrhinosaurus",
+    "t": "rare"
+   },
+   {
+    "a": "Zuniceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Leptoceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Montanoceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Bagaceratops",
+    "t": "rare"
+   },
+   {
+    "a": "Stygimoloch",
+    "t": "rare"
+   },
+   {
+    "a": "Stegoceras",
+    "t": "rare"
+   },
+   {
+    "a": "Homalocephale",
+    "t": "rare"
+   },
+   {
+    "a": "Prenocephale",
+    "t": "rare"
+   },
+   {
+    "a": "Segnosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beipiaosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Deinocheirus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ornitholestes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Elaphrosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Masiakasaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Noasaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mononykus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Albertonykus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alvarezsaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shuvuuia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linhenykus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Avimimus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caudipteryx",
+    "t": "deepcut"
+   },
+   {
+    "a": "Citipati",
+    "t": "deepcut"
+   },
+   {
+    "a": "Khaan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Conchoraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gigantoraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anzu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heyuannia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rinchenia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Incisivosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Epidexipteryx",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anchiornis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xiaotingia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zhenyuanlong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sinornithosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dromaeosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Saurornitholestes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bambiraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Austroraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buitreraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Unenlagia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rahonavis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Achillobator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dakotaraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tsaagan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linheraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zanabazar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Saurornithoides",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sinovenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jinfengopteryx",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mei long",
+    "t": "deepcut"
+   },
+   {
+    "a": "Byronosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nanotyrannus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarbosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Daspletosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Teratophoneus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lythronax",
+    "t": "deepcut"
+   },
+   {
+    "a": "Qianzhousaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guanlong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dilong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Proceratosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eotyrannus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raptorex",
+    "t": "deepcut"
+   },
+   {
+    "a": "Monolophosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sinraptor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yangchuanosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Metriacanthosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Torvosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eustreptospondylus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Afrovenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cryolophosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Concavenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Neovenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Australovenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rugops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skorpiovenator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aucasaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ekrixinatosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ilokelesia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spinophorosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brachytrachelopan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diamantinasaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Futalognkosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Puertasaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sauroposeidon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paralititan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bruhathkayosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shamosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pinacosaurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Talarurus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarchia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zhuchengceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Utahceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kosmoceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diabloceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nasutoceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Albertaceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Medusaceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xenoceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spiclypeus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mojoceratops",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coahuilaceratops",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "flowers",
+  "text": "Name a flower",
+  "answers": [
+   {
+    "a": "Rose",
+    "t": "plankton"
+   },
+   {
+    "a": "Tulip",
+    "t": "plankton"
+   },
+   {
+    "a": "Daisy",
+    "t": "plankton"
+   },
+   {
+    "a": "Sunflower",
+    "t": "plankton"
+   },
+   {
+    "a": "Lily",
+    "t": "plankton"
+   },
+   {
+    "a": "Daffodil",
+    "t": "plankton"
+   },
+   {
+    "a": "Orchid",
+    "t": "tooclever"
+   },
+   {
+    "a": "Lotus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Love-lies-bleeding",
+    "t": "krillion"
+   },
+   {
+    "a": "Carnation",
+    "t": "schooler"
+   },
+   {
+    "a": "Marigold",
+    "t": "schooler"
+   },
+   {
+    "a": "Violet",
+    "t": "schooler"
+   },
+   {
+    "a": "Lavender",
+    "t": "schooler"
+   },
+   {
+    "a": "Iris",
+    "t": "schooler"
+   },
+   {
+    "a": "Poppy",
+    "t": "schooler"
+   },
+   {
+    "a": "Pansy",
+    "t": "schooler"
+   },
+   {
+    "a": "Dandelion",
+    "t": "schooler"
+   },
+   {
+    "a": "Lilac",
+    "t": "schooler"
+   },
+   {
+    "a": "Jasmine",
+    "t": "schooler"
+   },
+   {
+    "a": "Hyacinth",
+    "t": "schooler"
+   },
+   {
+    "a": "Peony",
+    "t": "schooler"
+   },
+   {
+    "a": "Chrysanthemum",
+    "t": "schooler"
+   },
+   {
+    "a": "Geranium",
+    "t": "schooler"
+   },
+   {
+    "a": "Hibiscus",
+    "t": "schooler"
+   },
+   {
+    "a": "Magnolia",
+    "t": "schooler"
+   },
+   {
+    "a": "Petunia",
+    "t": "schooler"
+   },
+   {
+    "a": "Zinnia",
+    "t": "schooler"
+   },
+   {
+    "a": "Snapdragon",
+    "t": "schooler"
+   },
+   {
+    "a": "Buttercup",
+    "t": "schooler"
+   },
+   {
+    "a": "Bluebell",
+    "t": "schooler"
+   },
+   {
+    "a": "Forget-me-not",
+    "t": "schooler"
+   },
+   {
+    "a": "Lily of the valley",
+    "t": "schooler"
+   },
+   {
+    "a": "Crocus",
+    "t": "schooler"
+   },
+   {
+    "a": "Primrose",
+    "t": "schooler"
+   },
+   {
+    "a": "Snowdrop",
+    "t": "schooler"
+   },
+   {
+    "a": "Honeysuckle",
+    "t": "schooler"
+   },
+   {
+    "a": "Cherry blossom",
+    "t": "schooler"
+   },
+   {
+    "a": "Gardenia",
+    "t": "schooler"
+   },
+   {
+    "a": "Azalea",
+    "t": "schooler"
+   },
+   {
+    "a": "Begonia",
+    "t": "schooler"
+   },
+   {
+    "a": "Dahlia",
+    "t": "schooler"
+   },
+   {
+    "a": "Foxglove",
+    "t": "schooler"
+   },
+   {
+    "a": "Hydrangea",
+    "t": "schooler"
+   },
+   {
+    "a": "Wisteria",
+    "t": "schooler"
+   },
+   {
+    "a": "Gladiolus",
+    "t": "schooler"
+   },
+   {
+    "a": "Sweet pea",
+    "t": "schooler"
+   },
+   {
+    "a": "Cornflower",
+    "t": "schooler"
+   },
+   {
+    "a": "Anemone",
+    "t": "schooler"
+   },
+   {
+    "a": "Camellia",
+    "t": "schooler"
+   },
+   {
+    "a": "Freesia",
+    "t": "schooler"
+   },
+   {
+    "a": "Poinsettia",
+    "t": "schooler"
+   },
+   {
+    "a": "Rhododendron",
+    "t": "schooler"
+   },
+   {
+    "a": "Aster",
+    "t": "rare"
+   },
+   {
+    "a": "Alyssum",
+    "t": "rare"
+   },
+   {
+    "a": "Amaryllis",
+    "t": "rare"
+   },
+   {
+    "a": "Aconite",
+    "t": "rare"
+   },
+   {
+    "a": "Agapanthus",
+    "t": "rare"
+   },
+   {
+    "a": "Allium",
+    "t": "rare"
+   },
+   {
+    "a": "Alstroemeria",
+    "t": "rare"
+   },
+   {
+    "a": "Bleeding heart",
+    "t": "rare"
+   },
+   {
+    "a": "Bougainvillea",
+    "t": "rare"
+   },
+   {
+    "a": "Calendula",
+    "t": "rare"
+   },
+   {
+    "a": "Campanula",
+    "t": "rare"
+   },
+   {
+    "a": "Candytuft",
+    "t": "rare"
+   },
+   {
+    "a": "Clematis",
+    "t": "rare"
+   },
+   {
+    "a": "Columbine",
+    "t": "rare",
+    "alias": [
+     "Aquilegia"
+    ]
+   },
+   {
+    "a": "Coreopsis",
+    "t": "rare"
+   },
+   {
+    "a": "Cosmos",
+    "t": "rare"
+   },
+   {
+    "a": "Cyclamen",
+    "t": "rare"
+   },
+   {
+    "a": "Delphinium",
+    "t": "rare"
+   },
+   {
+    "a": "Dianthus",
+    "t": "rare"
+   },
+   {
+    "a": "Echinacea",
+    "t": "rare"
+   },
+   {
+    "a": "Fuchsia",
+    "t": "rare"
+   },
+   {
+    "a": "Gerbera",
+    "t": "rare"
+   },
+   {
+    "a": "Gypsophila",
+    "t": "rare",
+    "alias": [
+     "Baby's breath"
+    ]
+   },
+   {
+    "a": "Heather",
+    "t": "rare"
+   },
+   {
+    "a": "Hellebore",
+    "t": "rare"
+   },
+   {
+    "a": "Hollyhock",
+    "t": "rare"
+   },
+   {
+    "a": "Impatiens",
+    "t": "rare"
+   },
+   {
+    "a": "Jonquil",
+    "t": "rare"
+   },
+   {
+    "a": "Larkspur",
+    "t": "rare"
+   },
+   {
+    "a": "Lupin",
+    "t": "rare"
+   },
+   {
+    "a": "Mimosa",
+    "t": "rare"
+   },
+   {
+    "a": "Narcissus",
+    "t": "rare"
+   },
+   {
+    "a": "Nasturtium",
+    "t": "rare"
+   },
+   {
+    "a": "Nigella",
+    "t": "rare",
+    "alias": [
+     "Love-in-a-mist"
+    ]
+   },
+   {
+    "a": "Oleander",
+    "t": "rare"
+   },
+   {
+    "a": "Phlox",
+    "t": "rare"
+   },
+   {
+    "a": "Plumeria",
+    "t": "rare",
+    "alias": [
+     "Frangipani"
+    ]
+   },
+   {
+    "a": "Protea",
+    "t": "rare"
+   },
+   {
+    "a": "Ranunculus",
+    "t": "rare"
+   },
+   {
+    "a": "Salvia",
+    "t": "rare"
+   },
+   {
+    "a": "Scabious",
+    "t": "rare"
+   },
+   {
+    "a": "Statice",
+    "t": "rare"
+   },
+   {
+    "a": "Stock",
+    "t": "rare"
+   },
+   {
+    "a": "Sweet William",
+    "t": "rare"
+   },
+   {
+    "a": "Verbena",
+    "t": "rare"
+   },
+   {
+    "a": "Veronica",
+    "t": "rare"
+   },
+   {
+    "a": "Wallflower",
+    "t": "rare"
+   },
+   {
+    "a": "Yarrow",
+    "t": "rare"
+   },
+   {
+    "a": "Calla lily",
+    "t": "rare"
+   },
+   {
+    "a": "Cowslip",
+    "t": "rare"
+   },
+   {
+    "a": "Edelweiss",
+    "t": "rare"
+   },
+   {
+    "a": "Gentian",
+    "t": "rare"
+   },
+   {
+    "a": "Lisianthus",
+    "t": "rare"
+   },
+   {
+    "a": "Marguerite",
+    "t": "rare"
+   },
+   {
+    "a": "Oxeye daisy",
+    "t": "rare"
+   },
+   {
+    "a": "Rudbeckia",
+    "t": "rare",
+    "alias": [
+     "Black-eyed Susan"
+    ]
+   },
+   {
+    "a": "Tansy",
+    "t": "rare"
+   },
+   {
+    "a": "Thistle",
+    "t": "rare"
+   },
+   {
+    "a": "Trillium",
+    "t": "rare"
+   },
+   {
+    "a": "Water lily",
+    "t": "rare"
+   },
+   {
+    "a": "Bird of paradise",
+    "t": "rare"
+   },
+   {
+    "a": "Passionflower",
+    "t": "rare"
+   },
+   {
+    "a": "Morning glory",
+    "t": "rare"
+   },
+   {
+    "a": "Evening primrose",
+    "t": "rare"
+   },
+   {
+    "a": "Heliotrope",
+    "t": "rare"
+   },
+   {
+    "a": "Daylily",
+    "t": "rare"
+   },
+   {
+    "a": "Aubrieta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anthurium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Astilbe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Balsam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bergenia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Celosia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clarkia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crocosmia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cuckoo flower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eryngium",
+    "t": "deepcut",
+    "alias": [
+     "Sea holly"
+    ]
+   },
+   {
+    "a": "Eschscholzia",
+    "t": "deepcut",
+    "alias": [
+     "California poppy"
+    ]
+   },
+   {
+    "a": "Felicia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gaillardia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gazania",
+    "t": "deepcut"
+   },
+   {
+    "a": "Godetia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Helenium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heuchera",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kniphofia",
+    "t": "deepcut",
+    "alias": [
+     "Red hot poker"
+    ]
+   },
+   {
+    "a": "Liatris",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lobelia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lunaria",
+    "t": "deepcut",
+    "alias": [
+     "Honesty"
+    ]
+   },
+   {
+    "a": "Mallow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meconopsis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Monkshood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nemesia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nerine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Osteospermum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Penstemon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pulsatilla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scilla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sedum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snake's head fritillary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spiderwort",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stephanotis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Teasel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trollius",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tuberose",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ixia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lewisia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linaria",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ragged robin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red campion",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stitchwort",
+    "t": "deepcut"
+   },
+   {
+    "a": "Speedwell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scarlet pimpernel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Harebell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea lavender",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thrift",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bellis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brunnera",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zephyranthes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hepatica",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bloodroot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trumpet vine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cardinal flower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lady's slipper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pasqueflower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Globeflower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Corydalis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dicentra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lungwort",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sweet rocket",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nicotiana",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mandevilla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Allamanda",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ixora",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bauhinia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Strelitzia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heliconia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ginger lily",
+    "t": "deepcut"
+   },
+   {
+    "a": "Torch ginger",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rafflesia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Corpse flower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghost orchid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jade vine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moonflower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Four o'clock",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cleome",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spider flower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tithonia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Verbascum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mullein",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hawkweed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chicory",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cranesbill",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fleabane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Self-heal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bugle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Betony",
+    "t": "deepcut"
+   },
+   {
+    "a": "Toadflax",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eyebright",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yellow rattle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bird's-foot trefoil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vetch",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clover",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wood anemone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lesser celandine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greater celandine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wood sorrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Herb Robert",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dog rose",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "insects",
+  "text": "Name an insect",
+  "answers": [
+   {
+    "a": "Ant",
+    "t": "plankton"
+   },
+   {
+    "a": "Bee",
+    "t": "plankton"
+   },
+   {
+    "a": "Butterfly",
+    "t": "plankton"
+   },
+   {
+    "a": "Fly",
+    "t": "plankton"
+   },
+   {
+    "a": "Mosquito",
+    "t": "plankton"
+   },
+   {
+    "a": "Ladybug",
+    "t": "plankton",
+    "alias": [
+     "Ladybird"
+    ]
+   },
+   {
+    "a": "Praying mantis",
+    "t": "tooclever"
+   },
+   {
+    "a": "Stick insect",
+    "t": "tooclever"
+   },
+   {
+    "a": "Antlion",
+    "t": "krillion"
+   },
+   {
+    "a": "Wasp",
+    "t": "schooler"
+   },
+   {
+    "a": "Beetle",
+    "t": "schooler"
+   },
+   {
+    "a": "Grasshopper",
+    "t": "schooler"
+   },
+   {
+    "a": "Cricket",
+    "t": "schooler"
+   },
+   {
+    "a": "Moth",
+    "t": "schooler"
+   },
+   {
+    "a": "Cockroach",
+    "t": "schooler"
+   },
+   {
+    "a": "Termite",
+    "t": "schooler"
+   },
+   {
+    "a": "Flea",
+    "t": "schooler"
+   },
+   {
+    "a": "Louse",
+    "t": "schooler"
+   },
+   {
+    "a": "Cicada",
+    "t": "schooler"
+   },
+   {
+    "a": "Firefly",
+    "t": "schooler"
+   },
+   {
+    "a": "Locust",
+    "t": "schooler"
+   },
+   {
+    "a": "Hornet",
+    "t": "schooler"
+   },
+   {
+    "a": "Bumblebee",
+    "t": "schooler"
+   },
+   {
+    "a": "Honeybee",
+    "t": "schooler"
+   },
+   {
+    "a": "Dragonfly",
+    "t": "schooler"
+   },
+   {
+    "a": "Damselfly",
+    "t": "schooler"
+   },
+   {
+    "a": "Earwig",
+    "t": "schooler"
+   },
+   {
+    "a": "Aphid",
+    "t": "schooler"
+   },
+   {
+    "a": "Mayfly",
+    "t": "schooler"
+   },
+   {
+    "a": "Weevil",
+    "t": "schooler"
+   },
+   {
+    "a": "Stag beetle",
+    "t": "schooler"
+   },
+   {
+    "a": "Dung beetle",
+    "t": "schooler"
+   },
+   {
+    "a": "Fruit fly",
+    "t": "schooler"
+   },
+   {
+    "a": "Housefly",
+    "t": "schooler"
+   },
+   {
+    "a": "Horsefly",
+    "t": "schooler"
+   },
+   {
+    "a": "Gnat",
+    "t": "schooler"
+   },
+   {
+    "a": "Midge",
+    "t": "schooler"
+   },
+   {
+    "a": "Silverfish",
+    "t": "schooler"
+   },
+   {
+    "a": "Bedbug",
+    "t": "schooler"
+   },
+   {
+    "a": "Katydid",
+    "t": "schooler"
+   },
+   {
+    "a": "Lacewing",
+    "t": "schooler"
+   },
+   {
+    "a": "Crane fly",
+    "t": "schooler"
+   },
+   {
+    "a": "Water strider",
+    "t": "schooler"
+   },
+   {
+    "a": "Cockchafer",
+    "t": "schooler"
+   },
+   {
+    "a": "Scarab",
+    "t": "schooler"
+   },
+   {
+    "a": "Stonefly",
+    "t": "rare"
+   },
+   {
+    "a": "Caddisfly",
+    "t": "rare"
+   },
+   {
+    "a": "Sawfly",
+    "t": "rare"
+   },
+   {
+    "a": "Hoverfly",
+    "t": "rare"
+   },
+   {
+    "a": "Botfly",
+    "t": "rare"
+   },
+   {
+    "a": "Tsetse fly",
+    "t": "rare"
+   },
+   {
+    "a": "Sandfly",
+    "t": "rare"
+   },
+   {
+    "a": "Blowfly",
+    "t": "rare"
+   },
+   {
+    "a": "Deer fly",
+    "t": "rare"
+   },
+   {
+    "a": "Robber fly",
+    "t": "rare"
+   },
+   {
+    "a": "Bluebottle",
+    "t": "rare"
+   },
+   {
+    "a": "Cabbage white",
+    "t": "rare"
+   },
+   {
+    "a": "Monarch butterfly",
+    "t": "rare"
+   },
+   {
+    "a": "Luna moth",
+    "t": "rare"
+   },
+   {
+    "a": "Hawk moth",
+    "t": "rare"
+   },
+   {
+    "a": "Atlas moth",
+    "t": "rare"
+   },
+   {
+    "a": "Tiger moth",
+    "t": "rare"
+   },
+   {
+    "a": "Gypsy moth",
+    "t": "rare"
+   },
+   {
+    "a": "Clothes moth",
+    "t": "rare"
+   },
+   {
+    "a": "Mantisfly",
+    "t": "rare"
+   },
+   {
+    "a": "Treehopper",
+    "t": "rare"
+   },
+   {
+    "a": "Leafhopper",
+    "t": "rare"
+   },
+   {
+    "a": "Froghopper",
+    "t": "rare"
+   },
+   {
+    "a": "Planthopper",
+    "t": "rare"
+   },
+   {
+    "a": "Shield bug",
+    "t": "rare"
+   },
+   {
+    "a": "Stink bug",
+    "t": "rare"
+   },
+   {
+    "a": "Assassin bug",
+    "t": "rare"
+   },
+   {
+    "a": "Kissing bug",
+    "t": "rare"
+   },
+   {
+    "a": "Backswimmer",
+    "t": "rare"
+   },
+   {
+    "a": "Water boatman",
+    "t": "rare"
+   },
+   {
+    "a": "Pond skater",
+    "t": "rare"
+   },
+   {
+    "a": "Bombardier beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Goliath beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Hercules beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Rhinoceros beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Tiger beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Ground beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Click beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Longhorn beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Jewel beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Blister beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Rove beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Carpet beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Bark beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Boll weevil",
+    "t": "rare"
+   },
+   {
+    "a": "Colorado potato beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Japanese beetle",
+    "t": "rare"
+   },
+   {
+    "a": "Fire ant",
+    "t": "rare"
+   },
+   {
+    "a": "Army ant",
+    "t": "rare"
+   },
+   {
+    "a": "Carpenter ant",
+    "t": "rare"
+   },
+   {
+    "a": "Leafcutter ant",
+    "t": "rare"
+   },
+   {
+    "a": "Bullet ant",
+    "t": "rare"
+   },
+   {
+    "a": "Velvet ant",
+    "t": "rare"
+   },
+   {
+    "a": "Carpenter bee",
+    "t": "rare"
+   },
+   {
+    "a": "Mason bee",
+    "t": "rare"
+   },
+   {
+    "a": "Leafcutter bee",
+    "t": "rare"
+   },
+   {
+    "a": "Sweat bee",
+    "t": "rare"
+   },
+   {
+    "a": "Mud dauber",
+    "t": "rare"
+   },
+   {
+    "a": "Yellowjacket",
+    "t": "rare"
+   },
+   {
+    "a": "Paper wasp",
+    "t": "rare"
+   },
+   {
+    "a": "Ichneumon wasp",
+    "t": "rare"
+   },
+   {
+    "a": "Fig wasp",
+    "t": "rare"
+   },
+   {
+    "a": "Gall wasp",
+    "t": "rare"
+   },
+   {
+    "a": "Thrips",
+    "t": "rare"
+   },
+   {
+    "a": "Scorpionfly",
+    "t": "rare"
+   },
+   {
+    "a": "Snakefly",
+    "t": "rare"
+   },
+   {
+    "a": "Dobsonfly",
+    "t": "rare"
+   },
+   {
+    "a": "Alderfly",
+    "t": "rare"
+   },
+   {
+    "a": "Mole cricket",
+    "t": "rare"
+   },
+   {
+    "a": "Weta",
+    "t": "rare"
+   },
+   {
+    "a": "Walking stick",
+    "t": "rare"
+   },
+   {
+    "a": "Leaf insect",
+    "t": "rare"
+   },
+   {
+    "a": "Orchid mantis",
+    "t": "rare"
+   },
+   {
+    "a": "Lanternfly",
+    "t": "rare"
+   },
+   {
+    "a": "Scale insect",
+    "t": "rare"
+   },
+   {
+    "a": "Mealybug",
+    "t": "rare"
+   },
+   {
+    "a": "Whitefly",
+    "t": "rare"
+   },
+   {
+    "a": "Cochineal",
+    "t": "rare"
+   },
+   {
+    "a": "Swallowtail",
+    "t": "rare"
+   },
+   {
+    "a": "Painted lady",
+    "t": "rare"
+   },
+   {
+    "a": "Red admiral",
+    "t": "rare"
+   },
+   {
+    "a": "Peacock butterfly",
+    "t": "rare"
+   },
+   {
+    "a": "Brimstone",
+    "t": "rare"
+   },
+   {
+    "a": "Blue morpho",
+    "t": "rare"
+   },
+   {
+    "a": "Emperor moth",
+    "t": "rare"
+   },
+   {
+    "a": "Cinnabar moth",
+    "t": "rare"
+   },
+   {
+    "a": "Bagworm",
+    "t": "rare"
+   },
+   {
+    "a": "Giant water bug",
+    "t": "rare"
+   },
+   {
+    "a": "Giraffe weevil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Titan beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wallace's giant bee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Giant weta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rosy maple moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hummingbird hawk-moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Death's-head hawkmoth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Comet moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Puss moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Purple emperor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Camberwell beauty",
+    "t": "deepcut"
+   },
+   {
+    "a": "Birdwing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Glasswing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skipper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fritillary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Comma",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orange tip",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meadow brown",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ringlet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gatekeeper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Speckled wood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thorn bug",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bristletail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jumping bristletail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Angel insect",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice crawler",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heelwalker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Twisted-wing parasite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snow scorpionfly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hangingfly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Owlfly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spongillafly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mantidfly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Net-winged beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Soldier beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cardinal beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sexton beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Burying beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Devil's coach horse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Minotaur beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rose chafer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Maybug",
+    "t": "deepcut"
+   },
+   {
+    "a": "Glow-worm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fire-colored beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oil beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wasp beetle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hornet moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clearwing moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Burnet moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Elephant hawk-moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pine hawk-moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lime hawk-moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Poplar hawk-moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Garden tiger",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghost moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Magpie moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brimstone moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Peppered moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Winter moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Codling moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diamondback moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Silk moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cecropia moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Polyphemus moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Io moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Imperial moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Madagascan moon moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hercules moth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bee fly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dance fly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stalk-eyed fly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snipe fly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Soldier fly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Horntail",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wood wasp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chalcid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Braconid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cuckoo wasp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spider wasp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarantula hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cicada killer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bulldog ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jack jumper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Driver ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Weaver ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Honeypot ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pharaoh ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Argentine ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crazy ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Acrobat ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Harvester ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trap-jaw ant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Samsum ant",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "trees",
+  "text": "Name a type of tree",
+  "answers": [
+   {
+    "a": "Oak",
+    "t": "plankton"
+   },
+   {
+    "a": "Maple",
+    "t": "plankton"
+   },
+   {
+    "a": "Pine",
+    "t": "plankton"
+   },
+   {
+    "a": "Birch",
+    "t": "plankton"
+   },
+   {
+    "a": "Palm",
+    "t": "plankton"
+   },
+   {
+    "a": "Willow",
+    "t": "plankton"
+   },
+   {
+    "a": "Redwood",
+    "t": "tooclever"
+   },
+   {
+    "a": "Baobab",
+    "t": "tooclever",
+    "alias": [
+     "Boab"
+    ]
+   },
+   {
+    "a": "Monkey puzzle",
+    "t": "krillion",
+    "alias": [
+     "Araucaria"
+    ]
+   },
+   {
+    "a": "Elm",
+    "t": "schooler"
+   },
+   {
+    "a": "Ash",
+    "t": "schooler"
+   },
+   {
+    "a": "Beech",
+    "t": "schooler"
+   },
+   {
+    "a": "Cedar",
+    "t": "schooler"
+   },
+   {
+    "a": "Fir",
+    "t": "schooler"
+   },
+   {
+    "a": "Spruce",
+    "t": "schooler"
+   },
+   {
+    "a": "Cypress",
+    "t": "schooler"
+   },
+   {
+    "a": "Poplar",
+    "t": "schooler"
+   },
+   {
+    "a": "Chestnut",
+    "t": "schooler"
+   },
+   {
+    "a": "Walnut",
+    "t": "schooler"
+   },
+   {
+    "a": "Sycamore",
+    "t": "schooler"
+   },
+   {
+    "a": "Aspen",
+    "t": "schooler"
+   },
+   {
+    "a": "Larch",
+    "t": "schooler"
+   },
+   {
+    "a": "Hemlock",
+    "t": "schooler"
+   },
+   {
+    "a": "Juniper",
+    "t": "schooler"
+   },
+   {
+    "a": "Eucalyptus",
+    "t": "schooler"
+   },
+   {
+    "a": "Mahogany",
+    "t": "schooler"
+   },
+   {
+    "a": "Teak",
+    "t": "schooler"
+   },
+   {
+    "a": "Ebony",
+    "t": "schooler"
+   },
+   {
+    "a": "Banyan",
+    "t": "schooler"
+   },
+   {
+    "a": "Mangrove",
+    "t": "schooler"
+   },
+   {
+    "a": "Acacia",
+    "t": "schooler"
+   },
+   {
+    "a": "Cherry",
+    "t": "schooler"
+   },
+   {
+    "a": "Olive",
+    "t": "schooler"
+   },
+   {
+    "a": "Linden",
+    "t": "schooler",
+    "alias": [
+     "Lime tree",
+     "Basswood"
+    ]
+   },
+   {
+    "a": "Alder",
+    "t": "schooler"
+   },
+   {
+    "a": "Hickory",
+    "t": "schooler"
+   },
+   {
+    "a": "Pecan",
+    "t": "schooler"
+   },
+   {
+    "a": "Magnolia",
+    "t": "schooler"
+   },
+   {
+    "a": "Dogwood",
+    "t": "schooler"
+   },
+   {
+    "a": "Yew",
+    "t": "schooler"
+   },
+   {
+    "a": "Holly",
+    "t": "schooler"
+   },
+   {
+    "a": "Hawthorn",
+    "t": "schooler"
+   },
+   {
+    "a": "Rowan",
+    "t": "schooler",
+    "alias": [
+     "Mountain ash"
+    ]
+   },
+   {
+    "a": "Sequoia",
+    "t": "schooler",
+    "alias": [
+     "Giant sequoia"
+    ]
+   },
+   {
+    "a": "Cottonwood",
+    "t": "schooler"
+   },
+   {
+    "a": "Apple tree",
+    "t": "schooler"
+   },
+   {
+    "a": "Hazel",
+    "t": "schooler"
+   },
+   {
+    "a": "Horse chestnut",
+    "t": "rare",
+    "alias": [
+     "Conker tree"
+    ]
+   },
+   {
+    "a": "Plane tree",
+    "t": "rare"
+   },
+   {
+    "a": "Hornbeam",
+    "t": "rare"
+   },
+   {
+    "a": "Ginkgo",
+    "t": "rare",
+    "alias": [
+     "Gingko",
+     "Maidenhair tree"
+    ]
+   },
+   {
+    "a": "Tulip tree",
+    "t": "rare"
+   },
+   {
+    "a": "Sweetgum",
+    "t": "rare"
+   },
+   {
+    "a": "Tupelo",
+    "t": "rare"
+   },
+   {
+    "a": "Sassafras",
+    "t": "rare"
+   },
+   {
+    "a": "Catalpa",
+    "t": "rare"
+   },
+   {
+    "a": "Jacaranda",
+    "t": "rare"
+   },
+   {
+    "a": "Flame tree",
+    "t": "rare"
+   },
+   {
+    "a": "Frangipani",
+    "t": "rare"
+   },
+   {
+    "a": "Kapok",
+    "t": "rare"
+   },
+   {
+    "a": "Ceiba",
+    "t": "rare"
+   },
+   {
+    "a": "Balsa",
+    "t": "rare"
+   },
+   {
+    "a": "Rosewood",
+    "t": "rare"
+   },
+   {
+    "a": "Sandalwood",
+    "t": "rare"
+   },
+   {
+    "a": "Ironwood",
+    "t": "rare"
+   },
+   {
+    "a": "Lignum vitae",
+    "t": "rare"
+   },
+   {
+    "a": "Brazil nut tree",
+    "t": "rare"
+   },
+   {
+    "a": "Cork oak",
+    "t": "rare"
+   },
+   {
+    "a": "Holm oak",
+    "t": "rare"
+   },
+   {
+    "a": "Red oak",
+    "t": "rare"
+   },
+   {
+    "a": "White oak",
+    "t": "rare"
+   },
+   {
+    "a": "Live oak",
+    "t": "rare"
+   },
+   {
+    "a": "Douglas fir",
+    "t": "rare"
+   },
+   {
+    "a": "Scots pine",
+    "t": "rare"
+   },
+   {
+    "a": "Stone pine",
+    "t": "rare"
+   },
+   {
+    "a": "Bristlecone pine",
+    "t": "rare"
+   },
+   {
+    "a": "Lodgepole pine",
+    "t": "rare"
+   },
+   {
+    "a": "Ponderosa pine",
+    "t": "rare"
+   },
+   {
+    "a": "Sugar maple",
+    "t": "rare"
+   },
+   {
+    "a": "Red maple",
+    "t": "rare"
+   },
+   {
+    "a": "Japanese maple",
+    "t": "rare"
+   },
+   {
+    "a": "Norway maple",
+    "t": "rare"
+   },
+   {
+    "a": "Silver birch",
+    "t": "rare"
+   },
+   {
+    "a": "Weeping willow",
+    "t": "rare"
+   },
+   {
+    "a": "Black walnut",
+    "t": "rare"
+   },
+   {
+    "a": "Butternut",
+    "t": "rare"
+   },
+   {
+    "a": "Bay laurel",
+    "t": "rare"
+   },
+   {
+    "a": "Carob",
+    "t": "rare"
+   },
+   {
+    "a": "Date palm",
+    "t": "rare"
+   },
+   {
+    "a": "Coconut palm",
+    "t": "rare"
+   },
+   {
+    "a": "Cabbage palm",
+    "t": "rare"
+   },
+   {
+    "a": "Joshua tree",
+    "t": "rare"
+   },
+   {
+    "a": "Dragon tree",
+    "t": "rare"
+   },
+   {
+    "a": "Dragon's blood tree",
+    "t": "rare"
+   },
+   {
+    "a": "Wollemi pine",
+    "t": "rare"
+   },
+   {
+    "a": "Kauri",
+    "t": "rare"
+   },
+   {
+    "a": "Rimu",
+    "t": "rare"
+   },
+   {
+    "a": "Totara",
+    "t": "rare"
+   },
+   {
+    "a": "Pohutukawa",
+    "t": "rare"
+   },
+   {
+    "a": "Jarrah",
+    "t": "rare"
+   },
+   {
+    "a": "Karri",
+    "t": "rare"
+   },
+   {
+    "a": "Wattle",
+    "t": "rare"
+   },
+   {
+    "a": "Bottlebrush",
+    "t": "rare"
+   },
+   {
+    "a": "Paperbark",
+    "t": "rare"
+   },
+   {
+    "a": "Tamarind",
+    "t": "rare"
+   },
+   {
+    "a": "Neem",
+    "t": "rare"
+   },
+   {
+    "a": "Peepal",
+    "t": "rare",
+    "alias": [
+     "Bodhi tree"
+    ]
+   },
+   {
+    "a": "Sal",
+    "t": "rare"
+   },
+   {
+    "a": "Deodar",
+    "t": "rare"
+   },
+   {
+    "a": "Cedar of Lebanon",
+    "t": "rare"
+   },
+   {
+    "a": "Tamarack",
+    "t": "rare"
+   },
+   {
+    "a": "Mulga",
+    "t": "rare"
+   },
+   {
+    "a": "Osage orange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kentucky coffeetree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Honey locust",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black locust",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paulownia",
+    "t": "deepcut",
+    "alias": [
+     "Empress tree"
+    ]
+   },
+   {
+    "a": "Idesia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Katsura",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zelkova",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hackberry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sourwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buckeye",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boxelder",
+    "t": "deepcut"
+   },
+   {
+    "a": "Serviceberry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hophornbeam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Whitebeam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wych elm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Field maple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Strawberry tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Medlar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tree of heaven",
+    "t": "deepcut"
+   },
+   {
+    "a": "Judas tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Silk tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Camphor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rubber tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cinchona",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sausage tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bottle tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cannonball tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Monkeypod",
+    "t": "deepcut",
+    "alias": [
+     "Rain tree"
+    ]
+   },
+   {
+    "a": "Stringybark",
+    "t": "deepcut"
+   },
+   {
+    "a": "Silver fir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Noble fir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grand fir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norway spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sitka spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "White spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red spruce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Western red cedar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atlas cedar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Incense cedar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Monterey cypress",
+    "t": "deepcut"
+   },
+   {
+    "a": "Leyland cypress",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bald cypress",
+    "t": "deepcut"
+   },
+   {
+    "a": "Italian cypress",
+    "t": "deepcut"
+   },
+   {
+    "a": "Swamp cypress",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dawn redwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coast redwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Giant redwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sugi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hinoki",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kauri pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norfolk Island pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hoop pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bunya pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Huon pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Celery-top pine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nikau",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kowhai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rewarewa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Karaka",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tawa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kahikatea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Matai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Miro",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black beech",
+    "t": "deepcut"
+   },
+   {
+    "a": "Silver beech",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red beech",
+    "t": "deepcut"
+   },
+   {
+    "a": "Southern beech",
+    "t": "deepcut"
+   },
+   {
+    "a": "Antarctic beech",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nothofagus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snow gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghost gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "River red gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spotted gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lemon-scented gum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red ironbark",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grey box",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coolibah",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quandong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mopane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fever tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Umbrella thorn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Camel thorn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shepherd's tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wild olive",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yellowwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stinkwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sneezewood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Knobthorn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Leadwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moringa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Argan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shea tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kola tree",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oil palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raffia palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Doum palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Palmyra palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sago palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Betel palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Royal palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Queen palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fan palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Washingtonia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Traveller's palm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cecropia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mimosa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Albizia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gmelina",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meranti",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dipterocarp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ramin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Merbau",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ipe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greenheart",
+    "t": "deepcut"
+   },
+   {
+    "a": "Purpleheart",
+    "t": "deepcut"
+   },
+   {
+    "a": "Padauk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zebrano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wenge",
+    "t": "deepcut"
+   },
+   {
+    "a": "Iroko",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sapele",
+    "t": "deepcut"
+   },
+   {
+    "a": "Okoume",
+    "t": "deepcut"
+   },
+   {
+    "a": "Obeche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Afrormosia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cocobolo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bocote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lacewood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Satinwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tulipwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kingwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snakewood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bloodwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pernambuco",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brazilwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Logwood",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fustic",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quebracho",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lapacho",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jatoba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cumaru",
+    "t": "deepcut"
+   },
+   {
+    "a": "Macauba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pau Brasil",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "weather-types",
+  "text": "Name a type of weather",
+  "answers": [
+   {
+    "a": "Rain",
+    "t": "plankton"
+   },
+   {
+    "a": "Snow",
+    "t": "plankton"
+   },
+   {
+    "a": "Wind",
+    "t": "plankton"
+   },
+   {
+    "a": "Fog",
+    "t": "plankton"
+   },
+   {
+    "a": "Thunderstorm",
+    "t": "plankton"
+   },
+   {
+    "a": "Hail",
+    "t": "plankton"
+   },
+   {
+    "a": "Tornado",
+    "t": "tooclever"
+   },
+   {
+    "a": "Hurricane",
+    "t": "tooclever"
+   },
+   {
+    "a": "Haboob",
+    "t": "krillion"
+   },
+   {
+    "a": "Sunshine",
+    "t": "schooler",
+    "alias": [
+     "Sunny"
+    ]
+   },
+   {
+    "a": "Cloudy",
+    "t": "schooler"
+   },
+   {
+    "a": "Drizzle",
+    "t": "schooler"
+   },
+   {
+    "a": "Sleet",
+    "t": "schooler"
+   },
+   {
+    "a": "Lightning",
+    "t": "schooler"
+   },
+   {
+    "a": "Thunder",
+    "t": "schooler"
+   },
+   {
+    "a": "Blizzard",
+    "t": "schooler"
+   },
+   {
+    "a": "Heatwave",
+    "t": "schooler"
+   },
+   {
+    "a": "Frost",
+    "t": "schooler"
+   },
+   {
+    "a": "Drought",
+    "t": "schooler"
+   },
+   {
+    "a": "Mist",
+    "t": "schooler"
+   },
+   {
+    "a": "Typhoon",
+    "t": "schooler"
+   },
+   {
+    "a": "Cyclone",
+    "t": "schooler"
+   },
+   {
+    "a": "Monsoon",
+    "t": "schooler"
+   },
+   {
+    "a": "Rainbow",
+    "t": "schooler"
+   },
+   {
+    "a": "Storm",
+    "t": "schooler"
+   },
+   {
+    "a": "Flood",
+    "t": "schooler"
+   },
+   {
+    "a": "Smog",
+    "t": "schooler"
+   },
+   {
+    "a": "Breeze",
+    "t": "schooler"
+   },
+   {
+    "a": "Gale",
+    "t": "schooler"
+   },
+   {
+    "a": "Downpour",
+    "t": "schooler"
+   },
+   {
+    "a": "Overcast",
+    "t": "schooler"
+   },
+   {
+    "a": "Humidity",
+    "t": "schooler"
+   },
+   {
+    "a": "Shower",
+    "t": "schooler"
+   },
+   {
+    "a": "Dew",
+    "t": "schooler"
+   },
+   {
+    "a": "Squall",
+    "t": "rare"
+   },
+   {
+    "a": "Whiteout",
+    "t": "rare"
+   },
+   {
+    "a": "Black ice",
+    "t": "rare"
+   },
+   {
+    "a": "Freezing rain",
+    "t": "rare"
+   },
+   {
+    "a": "Ice storm",
+    "t": "rare"
+   },
+   {
+    "a": "Graupel",
+    "t": "rare"
+   },
+   {
+    "a": "Derecho",
+    "t": "rare"
+   },
+   {
+    "a": "Waterspout",
+    "t": "rare"
+   },
+   {
+    "a": "Dust storm",
+    "t": "rare"
+   },
+   {
+    "a": "Sandstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Dust devil",
+    "t": "rare"
+   },
+   {
+    "a": "Microburst",
+    "t": "rare"
+   },
+   {
+    "a": "Supercell",
+    "t": "rare"
+   },
+   {
+    "a": "Nor'easter",
+    "t": "rare"
+   },
+   {
+    "a": "Chinook",
+    "t": "rare"
+   },
+   {
+    "a": "Sirocco",
+    "t": "rare"
+   },
+   {
+    "a": "Mistral",
+    "t": "rare"
+   },
+   {
+    "a": "Harmattan",
+    "t": "rare"
+   },
+   {
+    "a": "Zephyr",
+    "t": "rare"
+   },
+   {
+    "a": "Hoar frost",
+    "t": "rare"
+   },
+   {
+    "a": "Rime",
+    "t": "rare"
+   },
+   {
+    "a": "Cold snap",
+    "t": "rare"
+   },
+   {
+    "a": "Haze",
+    "t": "rare"
+   },
+   {
+    "a": "Heat dome",
+    "t": "rare"
+   },
+   {
+    "a": "Polar vortex",
+    "t": "rare"
+   },
+   {
+    "a": "Ball lightning",
+    "t": "rare"
+   },
+   {
+    "a": "Sheet lightning",
+    "t": "rare"
+   },
+   {
+    "a": "Heat lightning",
+    "t": "rare"
+   },
+   {
+    "a": "Fork lightning",
+    "t": "rare"
+   },
+   {
+    "a": "St. Elmo's fire",
+    "t": "rare"
+   },
+   {
+    "a": "Virga",
+    "t": "rare"
+   },
+   {
+    "a": "Sun shower",
+    "t": "rare"
+   },
+   {
+    "a": "Trade winds",
+    "t": "rare"
+   },
+   {
+    "a": "El Nino",
+    "t": "rare"
+   },
+   {
+    "a": "La Nina",
+    "t": "rare"
+   },
+   {
+    "a": "Atmospheric river",
+    "t": "rare"
+   },
+   {
+    "a": "Bomb cyclone",
+    "t": "rare"
+   },
+   {
+    "a": "Gust",
+    "t": "rare"
+   },
+   {
+    "a": "Hailstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Rainstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Snowstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Windstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Cold front",
+    "t": "rare"
+   },
+   {
+    "a": "Warm front",
+    "t": "rare"
+   },
+   {
+    "a": "Heavy rain",
+    "t": "rare"
+   },
+   {
+    "a": "Light rain",
+    "t": "rare"
+   },
+   {
+    "a": "Scattered showers",
+    "t": "rare"
+   },
+   {
+    "a": "Muggy",
+    "t": "rare"
+   },
+   {
+    "a": "Sultry",
+    "t": "rare"
+   },
+   {
+    "a": "Freezing",
+    "t": "rare"
+   },
+   {
+    "a": "Scorching",
+    "t": "rare"
+   },
+   {
+    "a": "Balmy",
+    "t": "rare"
+   },
+   {
+    "a": "Crisp",
+    "t": "rare"
+   },
+   {
+    "a": "Mild",
+    "t": "rare"
+   },
+   {
+    "a": "Tropical storm",
+    "t": "rare"
+   },
+   {
+    "a": "Superstorm",
+    "t": "rare"
+   },
+   {
+    "a": "Flash flood",
+    "t": "rare"
+   },
+   {
+    "a": "Mudslide",
+    "t": "rare"
+   },
+   {
+    "a": "Avalanche",
+    "t": "rare"
+   },
+   {
+    "a": "Cloudburst",
+    "t": "rare"
+   },
+   {
+    "a": "Glaze",
+    "t": "rare"
+   },
+   {
+    "a": "Black frost",
+    "t": "rare"
+   },
+   {
+    "a": "Ground frost",
+    "t": "rare"
+   },
+   {
+    "a": "Spring thaw",
+    "t": "rare"
+   },
+   {
+    "a": "Indian summer",
+    "t": "rare"
+   },
+   {
+    "a": "Cold spell",
+    "t": "rare"
+   },
+   {
+    "a": "Dry spell",
+    "t": "rare"
+   },
+   {
+    "a": "Rain shower",
+    "t": "rare"
+   },
+   {
+    "a": "Haar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea fret",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brickfielder",
+    "t": "deepcut"
+   },
+   {
+    "a": "Santa Ana winds",
+    "t": "deepcut"
+   },
+   {
+    "a": "Foehn",
+    "t": "deepcut",
+    "alias": [
+     "Fohn"
+    ]
+   },
+   {
+    "a": "Bora",
+    "t": "deepcut"
+   },
+   {
+    "a": "Khamsin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Simoom",
+    "t": "deepcut"
+   },
+   {
+    "a": "Levanter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tramontane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Williwaw",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gregale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meltemi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pampero",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zonda wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Berg wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fremantle Doctor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cape Doctor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nor'wester",
+    "t": "deepcut"
+   },
+   {
+    "a": "Willy-willy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thundersnow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diamond dust",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gustnado",
+    "t": "deepcut"
+   },
+   {
+    "a": "Landspout",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anticyclone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Occluded front",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rain band",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea breeze",
+    "t": "deepcut"
+   },
+   {
+    "a": "Land breeze",
+    "t": "deepcut"
+   },
+   {
+    "a": "Katabatic wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anabatic wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sundowner",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diablo wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Freezing fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Radiation fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Advection fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Steam fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Valley fog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pea souper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brume",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ponente",
+    "t": "deepcut"
+   },
+   {
+    "a": "Libeccio",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ostro",
+    "t": "deepcut"
+   },
+   {
+    "a": "Etesian wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bise",
+    "t": "deepcut"
+   },
+   {
+    "a": "Leveche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shamal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cockeyed Bob",
+    "t": "deepcut"
+   },
+   {
+    "a": "Southerly buster",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tehuantepecer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Papagayo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norther",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue norther",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alberta clipper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Siberian express",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pineapple express",
+    "t": "deepcut"
+   },
+   {
+    "a": "Medicane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tropical depression",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cut-off low",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blocking high",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sudestada",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sukhovey",
+    "t": "deepcut"
+   },
+   {
+    "a": "Karaburan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buran",
+    "t": "deepcut"
+   },
+   {
+    "a": "Purga",
+    "t": "deepcut"
+   },
+   {
+    "a": "Helm wind",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fire whirl",
+    "t": "deepcut"
+   },
+   {
+    "a": "Firenado",
+    "t": "deepcut"
+   },
+   {
+    "a": "Steam devil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snow roller",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snow squall",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lake-effect snow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sleet storm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice pellets",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "birds-of-prey",
+  "text": "Name a bird of prey",
+  "answers": [
+   {
+    "a": "Eagle",
+    "t": "plankton"
+   },
+   {
+    "a": "Hawk",
+    "t": "plankton"
+   },
+   {
+    "a": "Falcon",
+    "t": "plankton"
+   },
+   {
+    "a": "Owl",
+    "t": "plankton"
+   },
+   {
+    "a": "Vulture",
+    "t": "plankton"
+   },
+   {
+    "a": "Peregrine falcon",
+    "t": "tooclever"
+   },
+   {
+    "a": "Condor",
+    "t": "tooclever"
+   },
+   {
+    "a": "Secretarybird",
+    "t": "krillion",
+    "alias": [
+     "Secretary bird"
+    ]
+   },
+   {
+    "a": "Bald eagle",
+    "t": "schooler"
+   },
+   {
+    "a": "Golden eagle",
+    "t": "schooler"
+   },
+   {
+    "a": "Osprey",
+    "t": "schooler"
+   },
+   {
+    "a": "Kestrel",
+    "t": "schooler"
+   },
+   {
+    "a": "Buzzard",
+    "t": "schooler"
+   },
+   {
+    "a": "Kite",
+    "t": "schooler"
+   },
+   {
+    "a": "Harrier",
+    "t": "schooler"
+   },
+   {
+    "a": "Red-tailed hawk",
+    "t": "schooler"
+   },
+   {
+    "a": "Barn owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Snowy owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Great horned owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Harpy eagle",
+    "t": "schooler"
+   },
+   {
+    "a": "California condor",
+    "t": "schooler"
+   },
+   {
+    "a": "Goshawk",
+    "t": "schooler"
+   },
+   {
+    "a": "Sparrowhawk",
+    "t": "schooler"
+   },
+   {
+    "a": "Merlin",
+    "t": "schooler"
+   },
+   {
+    "a": "Hobby",
+    "t": "schooler"
+   },
+   {
+    "a": "Gyrfalcon",
+    "t": "schooler",
+    "alias": [
+     "Gyr falcon"
+    ]
+   },
+   {
+    "a": "Red kite",
+    "t": "schooler"
+   },
+   {
+    "a": "Turkey vulture",
+    "t": "schooler"
+   },
+   {
+    "a": "Griffon vulture",
+    "t": "schooler"
+   },
+   {
+    "a": "Lammergeier",
+    "t": "schooler",
+    "alias": [
+     "Bearded vulture"
+    ]
+   },
+   {
+    "a": "Hen harrier",
+    "t": "schooler"
+   },
+   {
+    "a": "Tawny owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Eagle owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Screech owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Barred owl",
+    "t": "schooler"
+   },
+   {
+    "a": "Caracara",
+    "t": "rare"
+   },
+   {
+    "a": "Honey buzzard",
+    "t": "rare"
+   },
+   {
+    "a": "Rough-legged buzzard",
+    "t": "rare"
+   },
+   {
+    "a": "Marsh harrier",
+    "t": "rare"
+   },
+   {
+    "a": "Montagu's harrier",
+    "t": "rare"
+   },
+   {
+    "a": "Pallid harrier",
+    "t": "rare"
+   },
+   {
+    "a": "Black kite",
+    "t": "rare"
+   },
+   {
+    "a": "Snail kite",
+    "t": "rare"
+   },
+   {
+    "a": "Swallow-tailed kite",
+    "t": "rare"
+   },
+   {
+    "a": "Mississippi kite",
+    "t": "rare"
+   },
+   {
+    "a": "Black-shouldered kite",
+    "t": "rare"
+   },
+   {
+    "a": "Brahminy kite",
+    "t": "rare"
+   },
+   {
+    "a": "Whistling kite",
+    "t": "rare"
+   },
+   {
+    "a": "Bateleur",
+    "t": "rare"
+   },
+   {
+    "a": "Martial eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Crowned eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Philippine eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Steller's sea eagle",
+    "t": "rare"
+   },
+   {
+    "a": "White-tailed eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Wedge-tailed eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Booted eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Tawny eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Imperial eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Spotted eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Verreaux's eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Bonelli's eagle",
+    "t": "rare"
+   },
+   {
+    "a": "African fish eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Short-toed eagle",
+    "t": "rare"
+   },
+   {
+    "a": "Cooper's hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Sharp-shinned hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Harris's hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Ferruginous hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Swainson's hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Red-shouldered hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Broad-winged hawk",
+    "t": "rare"
+   },
+   {
+    "a": "Lanner falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Saker falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Prairie falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Aplomado falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Lesser kestrel",
+    "t": "rare"
+   },
+   {
+    "a": "American kestrel",
+    "t": "rare"
+   },
+   {
+    "a": "Eleonora's falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Red-footed falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Amur falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Laughing falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Pygmy falcon",
+    "t": "rare"
+   },
+   {
+    "a": "Burrowing owl",
+    "t": "rare"
+   },
+   {
+    "a": "Long-eared owl",
+    "t": "rare"
+   },
+   {
+    "a": "Short-eared owl",
+    "t": "rare"
+   },
+   {
+    "a": "Little owl",
+    "t": "rare"
+   },
+   {
+    "a": "Tengmalm's owl",
+    "t": "rare",
+    "alias": [
+     "Boreal owl"
+    ]
+   },
+   {
+    "a": "Elf owl",
+    "t": "rare"
+   },
+   {
+    "a": "Spotted owl",
+    "t": "rare"
+   },
+   {
+    "a": "Great grey owl",
+    "t": "rare"
+   },
+   {
+    "a": "Ural owl",
+    "t": "rare"
+   },
+   {
+    "a": "Spectacled owl",
+    "t": "rare"
+   },
+   {
+    "a": "Northern pygmy owl",
+    "t": "rare"
+   },
+   {
+    "a": "Eurasian pygmy owl",
+    "t": "rare"
+   },
+   {
+    "a": "Northern saw-whet owl",
+    "t": "rare"
+   },
+   {
+    "a": "Blakiston's fish owl",
+    "t": "rare"
+   },
+   {
+    "a": "Andean condor",
+    "t": "rare"
+   },
+   {
+    "a": "King vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Black vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Egyptian vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Cinereous vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Lappet-faced vulture",
+    "t": "rare"
+   },
+   {
+    "a": "White-backed vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Palm-nut vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Hooded vulture",
+    "t": "rare"
+   },
+   {
+    "a": "Crested serpent eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gurney's eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Madagascar fish eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pallas's fish eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sanford's sea eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greater spotted eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lesser spotted eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Javan hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mountain hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Changeable hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ornate hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-and-chestnut eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chaco eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Solitary eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crested eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "New Guinea harpy eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Congo serpent eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beaudouin's snake eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-chested snake eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown snake eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banded snake eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Western banded snake eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cassin's hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "African hawk-eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Long-crested eagle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lizard buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grasshopper buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mountain buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Upland buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Long-legged buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Steppe buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Common buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ridgway's hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gray hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Roadside hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crane hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bicolored hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Slate-colored hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Plumbeous hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "White-tailed hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zone-tailed hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Short-tailed hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "White hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-collared hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Savanna hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Great black hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Common black hawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hook-billed kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Plumbeous kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Double-toothed kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grey-headed kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Square-tailed kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Letter-winged kite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-breasted buzzard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red-necked falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orange-breasted falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bat falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "New Zealand falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grey falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barbary falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taita falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sooty falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dickinson's kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Seychelles kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mauritius kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nankeen kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rock kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greater kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banded kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fox kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grey kestrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Forest falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Collared forest falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barred forest falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Slaty-backed forest falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lined forest falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spot-winged falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Collared falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pied falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black-thighed falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Philippine falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bornean falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fielden's falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red-thighed falconet",
+    "t": "deepcut"
+   },
+   {
+    "a": "White-rumped falcon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yellow-headed caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crested caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Striated caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Red-throated caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chimango caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carunculated caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mountain caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "White-throated caracara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guadalupe caracara",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "four-letter-animals",
+  "text": "Name an animal whose name has exactly four letters",
+  "answers": [
+   {
+    "a": "Bear",
+    "t": "plankton"
+   },
+   {
+    "a": "Lion",
+    "t": "plankton"
+   },
+   {
+    "a": "Duck",
+    "t": "plankton"
+   },
+   {
+    "a": "Wolf",
+    "t": "plankton"
+   },
+   {
+    "a": "Frog",
+    "t": "plankton"
+   },
+   {
+    "a": "Deer",
+    "t": "plankton"
+   },
+   {
+    "a": "Lynx",
+    "t": "tooclever"
+   },
+   {
+    "a": "Kiwi",
+    "t": "tooclever"
+   },
+   {
+    "a": "Pika",
+    "t": "krillion"
+   },
+   {
+    "a": "Seal",
+    "t": "schooler"
+   },
+   {
+    "a": "Swan",
+    "t": "schooler"
+   },
+   {
+    "a": "Crab",
+    "t": "schooler"
+   },
+   {
+    "a": "Crow",
+    "t": "schooler"
+   },
+   {
+    "a": "Hawk",
+    "t": "schooler"
+   },
+   {
+    "a": "Toad",
+    "t": "schooler"
+   },
+   {
+    "a": "Mole",
+    "t": "schooler"
+   },
+   {
+    "a": "Lamb",
+    "t": "schooler"
+   },
+   {
+    "a": "Hare",
+    "t": "schooler"
+   },
+   {
+    "a": "Moth",
+    "t": "schooler"
+   },
+   {
+    "a": "Newt",
+    "t": "schooler"
+   },
+   {
+    "a": "Ibis",
+    "t": "schooler"
+   },
+   {
+    "a": "Orca",
+    "t": "schooler"
+   },
+   {
+    "a": "Puma",
+    "t": "schooler"
+   },
+   {
+    "a": "Boar",
+    "t": "schooler"
+   },
+   {
+    "a": "Mink",
+    "t": "schooler"
+   },
+   {
+    "a": "Mule",
+    "t": "schooler"
+   },
+   {
+    "a": "Foal",
+    "t": "schooler"
+   },
+   {
+    "a": "Calf",
+    "t": "schooler"
+   },
+   {
+    "a": "Fawn",
+    "t": "schooler"
+   },
+   {
+    "a": "Colt",
+    "t": "schooler"
+   },
+   {
+    "a": "Fish",
+    "t": "schooler"
+   },
+   {
+    "a": "Bass",
+    "t": "schooler"
+   },
+   {
+    "a": "Carp",
+    "t": "schooler"
+   },
+   {
+    "a": "Tuna",
+    "t": "schooler"
+   },
+   {
+    "a": "Sole",
+    "t": "schooler"
+   },
+   {
+    "a": "Pike",
+    "t": "schooler"
+   },
+   {
+    "a": "Gull",
+    "t": "schooler"
+   },
+   {
+    "a": "Wren",
+    "t": "schooler"
+   },
+   {
+    "a": "Lark",
+    "t": "schooler"
+   },
+   {
+    "a": "Dove",
+    "t": "schooler"
+   },
+   {
+    "a": "Rook",
+    "t": "schooler"
+   },
+   {
+    "a": "Teal",
+    "t": "schooler"
+   },
+   {
+    "a": "Kite",
+    "t": "schooler"
+   },
+   {
+    "a": "Rhea",
+    "t": "schooler"
+   },
+   {
+    "a": "Flea",
+    "t": "schooler"
+   },
+   {
+    "a": "Wasp",
+    "t": "schooler"
+   },
+   {
+    "a": "Mite",
+    "t": "schooler"
+   },
+   {
+    "a": "Tick",
+    "t": "schooler"
+   },
+   {
+    "a": "Slug",
+    "t": "schooler"
+   },
+   {
+    "a": "Worm",
+    "t": "schooler"
+   },
+   {
+    "a": "Bull",
+    "t": "schooler"
+   },
+   {
+    "a": "Oryx",
+    "t": "schooler"
+   },
+   {
+    "a": "Kudu",
+    "t": "schooler"
+   },
+   {
+    "a": "Ibex",
+    "t": "schooler"
+   },
+   {
+    "a": "Dodo",
+    "t": "schooler"
+   },
+   {
+    "a": "Pony",
+    "t": "schooler"
+   },
+   {
+    "a": "Stag",
+    "t": "schooler"
+   },
+   {
+    "a": "Buck",
+    "t": "schooler"
+   },
+   {
+    "a": "Fowl",
+    "t": "schooler"
+   },
+   {
+    "a": "Vole",
+    "t": "schooler"
+   },
+   {
+    "a": "Hind",
+    "t": "schooler"
+   },
+   {
+    "a": "Tern",
+    "t": "rare"
+   },
+   {
+    "a": "Skua",
+    "t": "rare"
+   },
+   {
+    "a": "Smew",
+    "t": "rare"
+   },
+   {
+    "a": "Coot",
+    "t": "rare"
+   },
+   {
+    "a": "Rail",
+    "t": "rare"
+   },
+   {
+    "a": "Goby",
+    "t": "rare"
+   },
+   {
+    "a": "Ling",
+    "t": "rare"
+   },
+   {
+    "a": "Opah",
+    "t": "rare"
+   },
+   {
+    "a": "Dace",
+    "t": "rare"
+   },
+   {
+    "a": "Chub",
+    "t": "rare"
+   },
+   {
+    "a": "Rudd",
+    "t": "rare"
+   },
+   {
+    "a": "Tope",
+    "t": "rare"
+   },
+   {
+    "a": "Orfe",
+    "t": "rare"
+   },
+   {
+    "a": "Hake",
+    "t": "rare"
+   },
+   {
+    "a": "Dory",
+    "t": "rare"
+   },
+   {
+    "a": "Ruff",
+    "t": "rare"
+   },
+   {
+    "a": "Knot",
+    "t": "rare"
+   },
+   {
+    "a": "Kaka",
+    "t": "rare"
+   },
+   {
+    "a": "Zebu",
+    "t": "rare"
+   },
+   {
+    "a": "Tahr",
+    "t": "rare"
+   },
+   {
+    "a": "Pudu",
+    "t": "rare"
+   },
+   {
+    "a": "Gaur",
+    "t": "rare"
+   },
+   {
+    "a": "Sika",
+    "t": "rare"
+   },
+   {
+    "a": "Saki",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tegu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anoa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cony",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lory",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hoki",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Naja",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cavy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coho",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "minerals",
+  "text": "Name a mineral",
+  "answers": [
+   {
+    "a": "Quartz",
+    "t": "plankton"
+   },
+   {
+    "a": "Diamond",
+    "t": "plankton"
+   },
+   {
+    "a": "Gold",
+    "t": "plankton"
+   },
+   {
+    "a": "Calcite",
+    "t": "plankton"
+   },
+   {
+    "a": "Gypsum",
+    "t": "plankton"
+   },
+   {
+    "a": "Talc",
+    "t": "plankton"
+   },
+   {
+    "a": "Pyrite",
+    "t": "tooclever",
+    "alias": [
+     "Fool's gold"
+    ]
+   },
+   {
+    "a": "Malachite",
+    "t": "tooclever"
+   },
+   {
+    "a": "Wulfenite",
+    "t": "krillion"
+   },
+   {
+    "a": "Feldspar",
+    "t": "schooler"
+   },
+   {
+    "a": "Mica",
+    "t": "schooler"
+   },
+   {
+    "a": "Fluorite",
+    "t": "schooler"
+   },
+   {
+    "a": "Hematite",
+    "t": "schooler"
+   },
+   {
+    "a": "Magnetite",
+    "t": "schooler"
+   },
+   {
+    "a": "Graphite",
+    "t": "schooler"
+   },
+   {
+    "a": "Halite",
+    "t": "schooler",
+    "alias": [
+     "Rock salt"
+    ]
+   },
+   {
+    "a": "Topaz",
+    "t": "schooler"
+   },
+   {
+    "a": "Corundum",
+    "t": "schooler"
+   },
+   {
+    "a": "Garnet",
+    "t": "schooler"
+   },
+   {
+    "a": "Olivine",
+    "t": "schooler"
+   },
+   {
+    "a": "Apatite",
+    "t": "schooler"
+   },
+   {
+    "a": "Sulfur",
+    "t": "schooler",
+    "alias": [
+     "Sulphur"
+    ]
+   },
+   {
+    "a": "Copper",
+    "t": "schooler"
+   },
+   {
+    "a": "Silver",
+    "t": "schooler"
+   },
+   {
+    "a": "Galena",
+    "t": "schooler"
+   },
+   {
+    "a": "Sphalerite",
+    "t": "schooler"
+   },
+   {
+    "a": "Beryl",
+    "t": "schooler"
+   },
+   {
+    "a": "Dolomite",
+    "t": "schooler"
+   },
+   {
+    "a": "Barite",
+    "t": "schooler"
+   },
+   {
+    "a": "Azurite",
+    "t": "schooler"
+   },
+   {
+    "a": "Cinnabar",
+    "t": "schooler"
+   },
+   {
+    "a": "Orthoclase",
+    "t": "schooler"
+   },
+   {
+    "a": "Biotite",
+    "t": "schooler"
+   },
+   {
+    "a": "Muscovite",
+    "t": "schooler"
+   },
+   {
+    "a": "Amphibole",
+    "t": "schooler"
+   },
+   {
+    "a": "Pyroxene",
+    "t": "schooler"
+   },
+   {
+    "a": "Serpentine",
+    "t": "schooler"
+   },
+   {
+    "a": "Kaolinite",
+    "t": "schooler"
+   },
+   {
+    "a": "Chalcopyrite",
+    "t": "rare"
+   },
+   {
+    "a": "Bornite",
+    "t": "rare"
+   },
+   {
+    "a": "Cuprite",
+    "t": "rare"
+   },
+   {
+    "a": "Cassiterite",
+    "t": "rare"
+   },
+   {
+    "a": "Chromite",
+    "t": "rare"
+   },
+   {
+    "a": "Ilmenite",
+    "t": "rare"
+   },
+   {
+    "a": "Rutile",
+    "t": "rare"
+   },
+   {
+    "a": "Zircon",
+    "t": "rare"
+   },
+   {
+    "a": "Tourmaline",
+    "t": "rare"
+   },
+   {
+    "a": "Epidote",
+    "t": "rare"
+   },
+   {
+    "a": "Chlorite",
+    "t": "rare"
+   },
+   {
+    "a": "Hornblende",
+    "t": "rare"
+   },
+   {
+    "a": "Augite",
+    "t": "rare"
+   },
+   {
+    "a": "Plagioclase",
+    "t": "rare"
+   },
+   {
+    "a": "Albite",
+    "t": "rare"
+   },
+   {
+    "a": "Anorthite",
+    "t": "rare"
+   },
+   {
+    "a": "Microcline",
+    "t": "rare"
+   },
+   {
+    "a": "Nepheline",
+    "t": "rare"
+   },
+   {
+    "a": "Leucite",
+    "t": "rare"
+   },
+   {
+    "a": "Zeolite",
+    "t": "rare"
+   },
+   {
+    "a": "Stilbite",
+    "t": "rare"
+   },
+   {
+    "a": "Kyanite",
+    "t": "rare"
+   },
+   {
+    "a": "Staurolite",
+    "t": "rare"
+   },
+   {
+    "a": "Sillimanite",
+    "t": "rare"
+   },
+   {
+    "a": "Andalusite",
+    "t": "rare"
+   },
+   {
+    "a": "Wollastonite",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodonite",
+    "t": "rare"
+   },
+   {
+    "a": "Rhodochrosite",
+    "t": "rare"
+   },
+   {
+    "a": "Siderite",
+    "t": "rare"
+   },
+   {
+    "a": "Magnesite",
+    "t": "rare"
+   },
+   {
+    "a": "Smithsonite",
+    "t": "rare"
+   },
+   {
+    "a": "Aragonite",
+    "t": "rare"
+   },
+   {
+    "a": "Anhydrite",
+    "t": "rare"
+   },
+   {
+    "a": "Celestine",
+    "t": "rare"
+   },
+   {
+    "a": "Strontianite",
+    "t": "rare"
+   },
+   {
+    "a": "Witherite",
+    "t": "rare"
+   },
+   {
+    "a": "Cerussite",
+    "t": "rare"
+   },
+   {
+    "a": "Anglesite",
+    "t": "rare"
+   },
+   {
+    "a": "Pyrolusite",
+    "t": "rare"
+   },
+   {
+    "a": "Molybdenite",
+    "t": "rare"
+   },
+   {
+    "a": "Stibnite",
+    "t": "rare"
+   },
+   {
+    "a": "Realgar",
+    "t": "rare"
+   },
+   {
+    "a": "Orpiment",
+    "t": "rare"
+   },
+   {
+    "a": "Arsenopyrite",
+    "t": "rare"
+   },
+   {
+    "a": "Marcasite",
+    "t": "rare"
+   },
+   {
+    "a": "Pentlandite",
+    "t": "rare"
+   },
+   {
+    "a": "Covellite",
+    "t": "rare"
+   },
+   {
+    "a": "Chalcocite",
+    "t": "rare"
+   },
+   {
+    "a": "Turquoise",
+    "t": "rare"
+   },
+   {
+    "a": "Lazurite",
+    "t": "rare"
+   },
+   {
+    "a": "Sodalite",
+    "t": "rare"
+   },
+   {
+    "a": "Vanadinite",
+    "t": "rare"
+   },
+   {
+    "a": "Carnotite",
+    "t": "rare"
+   },
+   {
+    "a": "Uraninite",
+    "t": "rare",
+    "alias": [
+     "Pitchblende"
+    ]
+   },
+   {
+    "a": "Autunite",
+    "t": "rare"
+   },
+   {
+    "a": "Torbernite",
+    "t": "rare"
+   },
+   {
+    "a": "Monazite",
+    "t": "rare"
+   },
+   {
+    "a": "Xenotime",
+    "t": "rare"
+   },
+   {
+    "a": "Bastnasite",
+    "t": "rare"
+   },
+   {
+    "a": "Columbite",
+    "t": "rare"
+   },
+   {
+    "a": "Tantalite",
+    "t": "rare"
+   },
+   {
+    "a": "Wolframite",
+    "t": "rare"
+   },
+   {
+    "a": "Scheelite",
+    "t": "rare"
+   },
+   {
+    "a": "Platinum",
+    "t": "rare"
+   },
+   {
+    "a": "Moissanite",
+    "t": "rare"
+   },
+   {
+    "a": "Spinel",
+    "t": "rare"
+   },
+   {
+    "a": "Chrysoberyl",
+    "t": "rare"
+   },
+   {
+    "a": "Alunite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atacamite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brochantite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linarite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Descloizite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mimetite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyromorphite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crocoite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Proustite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyrargyrite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Argentite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Acanthite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cobaltite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Erythrite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Annabergite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Millerite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nickeline",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skutterudite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tennantite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tetrahedrite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Enargite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bournonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jamesonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boulangerite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stephanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kermesite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Livingstonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Greenockite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hawleyite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sylvite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carnallite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Borax",
+    "t": "deepcut"
+   },
+   {
+    "a": "Colemanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ulexite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kernite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Epsomite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mirabilite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thenardite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trona",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nahcolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Natrolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Heulandite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chabazite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Analcime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Prehnite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pumpellyite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lawsonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Glaucophane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tremolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Actinolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Riebeckite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spodumene",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lepidolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Petalite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Amblygonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Triphylite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vivianite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Variscite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wavellite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chrysocolla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dioptase",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shattuckite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rhodizite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hambergite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gadolinite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Allanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eudialyte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Titanite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Perovskite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyrochlore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Apophyllite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Datolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Axinite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vesuvianite",
+    "t": "deepcut",
+    "alias": [
+     "Idocrase"
+    ]
+   },
+   {
+    "a": "Cordierite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scapolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sapphirine",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brucite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gibbsite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Diaspore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boehmite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Goethite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lepidocrocite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ferrihydrite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bixbyite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hausmannite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Manganite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Braunite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyrophyllite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vermiculite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Illite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Smectite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Montmorillonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Halloysite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sepiolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Palygorskite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jadarite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fluorapatite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hydroxylapatite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cryolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zincite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Willemite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Franklinite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hemimorphite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hydrozincite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aurichalcite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rosasite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Libethenite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Olivenite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cornwallite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clinoclase",
+    "t": "deepcut"
+   },
+   {
+    "a": "Euchroite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Conichalcite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Duftite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bayldonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cuprosklodowskite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zeunerite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Metatorbernite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Uranophane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Schoepite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Becquerelite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Curite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coffinite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brannerite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thorianite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thorite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cerianite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fergusonite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aeschynite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Euxenite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Samarskite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loparite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Murataite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zirkelite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zirconolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Baddeleyite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Armalcolite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tranquillityite",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyroxferroite",
+    "t": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "constellations",
+  "text": "Name a constellation",
+  "answers": [
+   {
+    "a": "Orion",
+    "t": "plankton"
+   },
+   {
+    "a": "Ursa Major",
+    "t": "plankton",
+    "alias": [
+     "Great Bear"
+    ]
+   },
+   {
+    "a": "Ursa Minor",
+    "t": "plankton",
+    "alias": [
+     "Little Bear"
+    ]
+   },
+   {
+    "a": "Scorpius",
+    "t": "plankton",
+    "alias": [
+     "Scorpio"
+    ]
+   },
+   {
+    "a": "Leo",
+    "t": "plankton"
+   },
+   {
+    "a": "Cassiopeia",
+    "t": "plankton"
+   },
+   {
+    "a": "Pegasus",
+    "t": "tooclever"
+   },
+   {
+    "a": "Draco",
+    "t": "tooclever"
+   },
+   {
+    "a": "Antlia",
+    "t": "krillion"
+   },
+   {
+    "a": "Cygnus",
+    "t": "schooler"
+   },
+   {
+    "a": "Lyra",
+    "t": "schooler"
+   },
+   {
+    "a": "Aquila",
+    "t": "schooler"
+   },
+   {
+    "a": "Gemini",
+    "t": "schooler"
+   },
+   {
+    "a": "Taurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Aries",
+    "t": "schooler"
+   },
+   {
+    "a": "Cancer",
+    "t": "schooler"
+   },
+   {
+    "a": "Virgo",
+    "t": "schooler"
+   },
+   {
+    "a": "Libra",
+    "t": "schooler"
+   },
+   {
+    "a": "Sagittarius",
+    "t": "schooler"
+   },
+   {
+    "a": "Capricornus",
+    "t": "schooler"
+   },
+   {
+    "a": "Aquarius",
+    "t": "schooler"
+   },
+   {
+    "a": "Pisces",
+    "t": "schooler"
+   },
+   {
+    "a": "Canis Major",
+    "t": "schooler",
+    "alias": [
+     "Great Dog"
+    ]
+   },
+   {
+    "a": "Canis Minor",
+    "t": "schooler"
+   },
+   {
+    "a": "Andromeda",
+    "t": "schooler"
+   },
+   {
+    "a": "Perseus",
+    "t": "schooler"
+   },
+   {
+    "a": "Hercules",
+    "t": "schooler"
+   },
+   {
+    "a": "Centaurus",
+    "t": "schooler"
+   },
+   {
+    "a": "Crux",
+    "t": "schooler",
+    "alias": [
+     "Southern Cross"
+    ]
+   },
+   {
+    "a": "Cepheus",
+    "t": "schooler"
+   },
+   {
+    "a": "Auriga",
+    "t": "schooler"
+   },
+   {
+    "a": "Hydra",
+    "t": "schooler"
+   },
+   {
+    "a": "Ophiuchus",
+    "t": "schooler"
+   },
+   {
+    "a": "Phoenix",
+    "t": "schooler"
+   },
+   {
+    "a": "Bootes",
+    "t": "rare"
+   },
+   {
+    "a": "Corona Borealis",
+    "t": "rare"
+   },
+   {
+    "a": "Cetus",
+    "t": "rare"
+   },
+   {
+    "a": "Eridanus",
+    "t": "rare"
+   },
+   {
+    "a": "Lepus",
+    "t": "rare"
+   },
+   {
+    "a": "Columba",
+    "t": "rare"
+   },
+   {
+    "a": "Lupus",
+    "t": "rare"
+   },
+   {
+    "a": "Carina",
+    "t": "rare"
+   },
+   {
+    "a": "Vela",
+    "t": "rare"
+   },
+   {
+    "a": "Puppis",
+    "t": "rare"
+   },
+   {
+    "a": "Delphinus",
+    "t": "rare"
+   },
+   {
+    "a": "Sagitta",
+    "t": "rare"
+   },
+   {
+    "a": "Vulpecula",
+    "t": "rare"
+   },
+   {
+    "a": "Lacerta",
+    "t": "rare"
+   },
+   {
+    "a": "Lynx",
+    "t": "rare"
+   },
+   {
+    "a": "Leo Minor",
+    "t": "rare"
+   },
+   {
+    "a": "Camelopardalis",
+    "t": "rare"
+   },
+   {
+    "a": "Canes Venatici",
+    "t": "rare"
+   },
+   {
+    "a": "Coma Berenices",
+    "t": "rare"
+   },
+   {
+    "a": "Corona Australis",
+    "t": "rare"
+   },
+   {
+    "a": "Corvus",
+    "t": "rare"
+   },
+   {
+    "a": "Crater",
+    "t": "rare"
+   },
+   {
+    "a": "Equuleus",
+    "t": "rare"
+   },
+   {
+    "a": "Triangulum",
+    "t": "rare"
+   },
+   {
+    "a": "Serpens",
+    "t": "rare"
+   },
+   {
+    "a": "Sculptor",
+    "t": "rare"
+   },
+   {
+    "a": "Fornax",
+    "t": "rare"
+   },
+   {
+    "a": "Grus",
+    "t": "rare"
+   },
+   {
+    "a": "Tucana",
+    "t": "rare"
+   },
+   {
+    "a": "Pavo",
+    "t": "rare"
+   },
+   {
+    "a": "Monoceros",
+    "t": "rare"
+   },
+   {
+    "a": "Piscis Austrinus",
+    "t": "rare"
+   },
+   {
+    "a": "Apus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caelum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chamaeleon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Circinus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dorado",
+    "t": "deepcut"
+   },
+   {
+    "a": "Horologium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hydrus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Indus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mensa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Microscopium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Musca",
+    "t": "deepcut"
+   },
+   {
+    "a": "Norma",
+    "t": "deepcut"
+   },
+   {
+    "a": "Octans",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pictor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyxis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Reticulum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scutum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sextans",
+    "t": "deepcut"
+   },
+   {
+    "a": "Telescopium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Triangulum Australe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Volans",
+    "t": "deepcut"
+   }
+  ]
+ }
+]
