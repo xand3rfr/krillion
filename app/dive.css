@@ -637,6 +637,23 @@
   display: flex;
 }
 .ds-intro-actions { display: flex; flex-direction: column; gap: 12px; }
+.ds-cats { display: flex; flex-wrap: wrap; gap: 8px; }
+.ds-cat {
+  letter-spacing: 0.12em;
+  font-size: 14px;
+  color: #7d93b8;
+  background: #0b1526d9;
+  border: 1px solid #1b3050;
+  padding: 5px 10px 3px;
+  cursor: pointer;
+}
+.ds-cat:hover { color: #e8f1ff; border-color: #4de3ffa6; }
+.ds-cat.on {
+  color: #050a14;
+  background: #4de3ff;
+  border-color: #4de3ff;
+  box-shadow: 0 0 12px #4de3ff73;
+}
 .ds-begin-btn {
   letter-spacing: 0.14em;
   color: #e8f1ff;

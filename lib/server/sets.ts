@@ -1,7 +1,7 @@
-import "server-only";
-import { ROUNDS_PER_DAY } from "@/lib/game/tiers";
-import { dayNumberFor, etDateString, isValidDateString, nextResetISO } from "@/lib/game/day";
-import type { DiveSet, Mode } from "@/lib/game/types";
+import type { CategoryId } from "../game/categories";
+import { dayNumberFor, etDateString, isValidDateString, nextResetISO } from "../game/day";
+import { ROUNDS_PER_DAY } from "../game/tiers";
+import type { DiveSet, Mode } from "../game/types";
 import { dailyPromptIds, promptById, randomPromptIds, type BankPrompt } from "./bank";
 import { sign, verify, type SetToken } from "./sign";
 
@@ -19,18 +19,19 @@ export function dailySet(date: string, mode: "daily" | "archive"): DiveSet {
   };
 }
 
-export function unlimitedSet(): DiveSet {
+export async function unlimitedSet(category: CategoryId, seen: string[], secret: string) {
   const today = dailyPromptIds(dayNumberFor(etDateString()));
-  const ids = randomPromptIds(ROUNDS_PER_DAY, today);
+  const { ids, recycled } = randomPromptIds(ROUNDS_PER_DAY, category, today, seen);
   const token: SetToken = { v: 1, kind: "unlimited", ids, issuedAt: Date.now() };
-  return {
+  const set: DiveSet = {
     mode: "unlimited",
     date: "unlimited",
     dayNumber: 0,
     resetsAt: nextResetISO(),
     prompts: ids.map((id) => ({ id, text: promptById(id)!.text })),
-    token: sign(token),
+    token: await sign(token, secret),
   };
+  return { ...set, recycled };
 }
 
 export type Resolved = {
@@ -44,18 +45,16 @@ export type Resolved = {
 export type ResolveError = { status: number; error: string };
 
 /** Map a client's (mode, date, promptId, token) to the bank prompt, or explain why not. */
-export function resolvePrompt(body: {
-  mode?: unknown;
-  date?: unknown;
-  promptId?: unknown;
-  token?: unknown;
-}): Resolved | ResolveError {
+export async function resolvePrompt(
+  body: { mode?: unknown; date?: unknown; promptId?: unknown; token?: unknown },
+  secret: string,
+): Promise<Resolved | ResolveError> {
   const mode = body.mode ?? "daily";
   const promptId = body.promptId;
   if (typeof promptId !== "string") return { status: 400, error: "bad prompt" };
 
   if (mode === "unlimited") {
-    const set = verify<SetToken>(body.token);
+    const set = await verify<SetToken>(body.token, secret);
     if (!set || set.kind !== "unlimited") return { status: 400, error: "bad set" };
     const idx = set.ids.indexOf(promptId);
     const prompt = idx >= 0 ? promptById(promptId) : undefined;

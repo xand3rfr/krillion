@@ -109,52 +109,6 @@
   transform: translateY(2px);
 }
 
-/* histogram of today's scores */
-.histo {
-  margin-top: 1rem;
-}
-.histo-bars {
-  position: relative;
-  height: 70px;
-  display: flex;
-  align-items: flex-end;
-  gap: 2px;
-  border-bottom: 1px solid var(--hairline);
-}
-.histo-bar {
-  flex: 1;
-  background: #1b3050;
-}
-.histo-bar.you {
-  background: var(--color-lumen-pink);
-  box-shadow: 0 0 10px #ff5d8f99;
-}
-.histo-you {
-  position: absolute;
-  top: -18px;
-  transform: translateX(-50%);
-  font-size: 12px;
-  color: var(--color-lumen-pink);
-  letter-spacing: 0.1em;
-}
-.histo-axis {
-  position: relative;
-  height: 16px;
-  font-size: 11px;
-  color: color-mix(in srgb, var(--color-drift) 70%, transparent);
-}
-.histo-axis span {
-  position: absolute;
-  transform: translateX(-50%);
-  top: 2px;
-}
-.histo-axis span:first-child {
-  transform: none;
-}
-.histo-axis span:last-child {
-  transform: translateX(-100%);
-}
-
 /* dive log chart */
 .divelog {
   position: relative;
@@ -257,14 +211,6 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.catch-others {
-  margin-top: 2px;
-  font-size: 12px;
-  color: color-mix(in srgb, var(--color-drift) 70%, transparent);
-}
-.catch-others span {
-  color: var(--color-lumen-cyan);
-}
 .catch-score {
   font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
@@ -312,11 +258,6 @@
   font-size: 15px;
   color: color-mix(in srgb, var(--color-foam) 80%, transparent);
   line-height: 1.35;
-}
-.sheet-answers sup {
-  font-size: 10px;
-  color: var(--color-lumen-cyan);
-  margin-left: 1px;
 }
 .sheet-mine {
   color: var(--color-lumen-pink);

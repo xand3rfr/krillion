@@ -1,9 +1,18 @@
 import Link from "next/link";
+import { CATEGORIES } from "@/lib/game/categories";
 import type { Mode } from "@/lib/game/types";
 
-type Props = { mode: Mode; dayNumber: number; streak?: number; onBegin: () => void };
+type Props = {
+  mode: Mode;
+  dayNumber: number;
+  streak?: number;
+  /** unlimited only: the chosen category */
+  category?: string;
+  onCategory?: (id: string) => void;
+  onBegin: () => void;
+};
 
-export default function Intro({ mode, dayNumber, streak, onBegin }: Props) {
+export default function Intro({ mode, dayNumber, streak, category, onCategory, onBegin }: Props) {
   return (
     <div className="ds-intro">
       <div className="ds-intro-inner">
@@ -15,9 +24,25 @@ export default function Intro({ mode, dayNumber, streak, onBegin }: Props) {
             <li>rare answers score big. obvious ones float.</li>
             <li>the pick that feels clever? the school thought of it too.</li>
             <li>every point sinks you 10 metres. 700 is the trench.</li>
-            <li>{mode === "unlimited" ? "dive as often as you like." : "one dive per day. no second chances."}</li>
+            <li>{mode === "unlimited" ? "dive as often as you like. no repeats until you've seen them all." : "one dive per day. no second chances."}</li>
           </ul>
         </details>
+        {category !== undefined && onCategory && (
+          <div className="ds-cats" role="radiogroup" aria-label="Category">
+            {CATEGORIES.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                role="radio"
+                aria-checked={category === c.id}
+                className={category === c.id ? "ds-cat on" : "ds-cat"}
+                onClick={() => category !== c.id && onCategory(c.id)}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+        )}
         <div className="ds-intro-actions">
           <button className="ds-begin-btn" onClick={onBegin}>
             ▼ BEGIN DESCENT ▼

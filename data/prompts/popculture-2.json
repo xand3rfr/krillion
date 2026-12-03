@@ -1,0 +1,3173 @@
+[
+ {
+  "id": "pop2-disney-features",
+  "text": "Name a Disney animated feature film",
+  "answers": [
+   {
+    "a": "The Lion King",
+    "t": "plankton"
+   },
+   {
+    "a": "Frozen",
+    "t": "plankton"
+   },
+   {
+    "a": "Aladdin",
+    "t": "plankton"
+   },
+   {
+    "a": "Beauty and the Beast",
+    "t": "plankton"
+   },
+   {
+    "a": "Cinderella",
+    "t": "plankton"
+   },
+   {
+    "a": "Wreck-It Ralph",
+    "t": "tooclever"
+   },
+   {
+    "a": "Moana",
+    "t": "schooler"
+   },
+   {
+    "a": "Tangled",
+    "t": "schooler"
+   },
+   {
+    "a": "Snow White and the Seven Dwarfs",
+    "t": "schooler",
+    "alias": [
+     "Snow White"
+    ]
+   },
+   {
+    "a": "Sleeping Beauty",
+    "t": "schooler"
+   },
+   {
+    "a": "The Little Mermaid",
+    "t": "schooler",
+    "alias": [
+     "Little Mermaid"
+    ]
+   },
+   {
+    "a": "Pinocchio",
+    "t": "schooler"
+   },
+   {
+    "a": "Dumbo",
+    "t": "schooler"
+   },
+   {
+    "a": "Bambi",
+    "t": "schooler"
+   },
+   {
+    "a": "Zootopia",
+    "t": "schooler",
+    "alias": [
+     "Zootropolis"
+    ]
+   },
+   {
+    "a": "Big Hero 6",
+    "t": "schooler"
+   },
+   {
+    "a": "Encanto",
+    "t": "schooler"
+   },
+   {
+    "a": "Mulan",
+    "t": "schooler"
+   },
+   {
+    "a": "Hercules",
+    "t": "schooler"
+   },
+   {
+    "a": "Tarzan",
+    "t": "schooler"
+   },
+   {
+    "a": "Pocahontas",
+    "t": "schooler"
+   },
+   {
+    "a": "Peter Pan",
+    "t": "schooler"
+   },
+   {
+    "a": "101 Dalmatians",
+    "t": "schooler",
+    "alias": [
+     "One Hundred and One Dalmatians"
+    ]
+   },
+   {
+    "a": "The Jungle Book",
+    "t": "schooler",
+    "alias": [
+     "Jungle Book"
+    ]
+   },
+   {
+    "a": "Lilo & Stitch",
+    "t": "schooler",
+    "alias": [
+     "Lilo and Stitch"
+    ]
+   },
+   {
+    "a": "Alice in Wonderland",
+    "t": "rare"
+   },
+   {
+    "a": "Lady and the Tramp",
+    "t": "rare"
+   },
+   {
+    "a": "The Aristocats",
+    "t": "rare",
+    "alias": [
+     "Aristocats"
+    ]
+   },
+   {
+    "a": "Robin Hood",
+    "t": "rare"
+   },
+   {
+    "a": "The Rescuers",
+    "t": "rare",
+    "alias": [
+     "Rescuers"
+    ]
+   },
+   {
+    "a": "Oliver & Company",
+    "t": "rare",
+    "alias": [
+     "Oliver and Company"
+    ]
+   },
+   {
+    "a": "The Hunchback of Notre Dame",
+    "t": "rare",
+    "alias": [
+     "Hunchback of Notre Dame"
+    ]
+   },
+   {
+    "a": "Fantasia",
+    "t": "rare"
+   },
+   {
+    "a": "Bolt",
+    "t": "rare"
+   },
+   {
+    "a": "The Princess and the Frog",
+    "t": "rare",
+    "alias": [
+     "Princess and the Frog"
+    ]
+   },
+   {
+    "a": "Brother Bear",
+    "t": "rare"
+   },
+   {
+    "a": "Treasure Planet",
+    "t": "rare"
+   },
+   {
+    "a": "Atlantis: The Lost Empire",
+    "t": "rare",
+    "alias": [
+     "Atlantis"
+    ]
+   },
+   {
+    "a": "Raya and the Last Dragon",
+    "t": "rare",
+    "alias": [
+     "Raya"
+    ]
+   },
+   {
+    "a": "Wish",
+    "t": "rare"
+   },
+   {
+    "a": "Strange World",
+    "t": "rare"
+   },
+   {
+    "a": "Meet the Robinsons",
+    "t": "rare"
+   },
+   {
+    "a": "Chicken Little",
+    "t": "rare"
+   },
+   {
+    "a": "Winnie the Pooh",
+    "t": "rare"
+   },
+   {
+    "a": "The Sword in the Stone",
+    "t": "deepcut",
+    "alias": [
+     "Sword in the Stone"
+    ]
+   },
+   {
+    "a": "The Fox and the Hound",
+    "t": "deepcut",
+    "alias": [
+     "Fox and the Hound"
+    ]
+   },
+   {
+    "a": "The Black Cauldron",
+    "t": "deepcut",
+    "alias": [
+     "Black Cauldron"
+    ]
+   },
+   {
+    "a": "The Great Mouse Detective",
+    "t": "deepcut",
+    "alias": [
+     "Great Mouse Detective"
+    ]
+   },
+   {
+    "a": "Saludos Amigos",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Three Caballeros",
+    "t": "deepcut",
+    "alias": [
+     "Three Caballeros"
+    ]
+   },
+   {
+    "a": "Make Mine Music",
+    "t": "deepcut"
+   },
+   {
+    "a": "Melody Time",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Adventures of Ichabod and Mr. Toad",
+    "t": "deepcut",
+    "alias": [
+     "Ichabod and Mr. Toad"
+    ]
+   },
+   {
+    "a": "The Many Adventures of Winnie the Pooh",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Emperor's New Groove",
+    "t": "deepcut",
+    "alias": [
+     "Emperor's New Groove"
+    ]
+   },
+   {
+    "a": "Dinosaur",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Rescuers Down Under",
+    "t": "deepcut",
+    "alias": [
+     "Rescuers Down Under"
+    ]
+   },
+   {
+    "a": "Fantasia 2000",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moana 2",
+    "t": "deepcut"
+   },
+   {
+    "a": "Home on the Range",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fun and Fancy Free",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-queen-songs",
+  "text": "Name a Queen song",
+  "answers": [
+   {
+    "a": "Bohemian Rhapsody",
+    "t": "plankton"
+   },
+   {
+    "a": "We Will Rock You",
+    "t": "plankton"
+   },
+   {
+    "a": "We Are the Champions",
+    "t": "plankton"
+   },
+   {
+    "a": "Don't Stop Me Now",
+    "t": "plankton"
+   },
+   {
+    "a": "Another One Bites the Dust",
+    "t": "plankton"
+   },
+   {
+    "a": "Somebody to Love",
+    "t": "plankton"
+   },
+   {
+    "a": "Under Pressure",
+    "t": "tooclever"
+   },
+   {
+    "a": "Killer Queen",
+    "t": "schooler"
+   },
+   {
+    "a": "I Want to Break Free",
+    "t": "schooler"
+   },
+   {
+    "a": "A Kind of Magic",
+    "t": "schooler"
+   },
+   {
+    "a": "Crazy Little Thing Called Love",
+    "t": "schooler"
+   },
+   {
+    "a": "Bicycle Race",
+    "t": "schooler"
+   },
+   {
+    "a": "Fat Bottomed Girls",
+    "t": "schooler"
+   },
+   {
+    "a": "Radio Ga Ga",
+    "t": "schooler"
+   },
+   {
+    "a": "Who Wants to Live Forever",
+    "t": "schooler"
+   },
+   {
+    "a": "Flash",
+    "t": "schooler"
+   },
+   {
+    "a": "You're My Best Friend",
+    "t": "schooler"
+   },
+   {
+    "a": "Innuendo",
+    "t": "rare"
+   },
+   {
+    "a": "The Show Must Go On",
+    "t": "rare"
+   },
+   {
+    "a": "Seven Seas of Rhye",
+    "t": "rare"
+   },
+   {
+    "a": "Tie Your Mother Down",
+    "t": "rare"
+   },
+   {
+    "a": "Hammer to Fall",
+    "t": "rare"
+   },
+   {
+    "a": "I Want It All",
+    "t": "rare"
+   },
+   {
+    "a": "Save Me",
+    "t": "rare"
+   },
+   {
+    "a": "Spread Your Wings",
+    "t": "rare"
+   },
+   {
+    "a": "Love of My Life",
+    "t": "rare"
+   },
+   {
+    "a": "Now I'm Here",
+    "t": "rare"
+   },
+   {
+    "a": "Good Old-Fashioned Lover Boy",
+    "t": "rare"
+   },
+   {
+    "a": "It's a Hard Life",
+    "t": "rare"
+   },
+   {
+    "a": "One Vision",
+    "t": "rare"
+   },
+   {
+    "a": "Princes of the Universe",
+    "t": "rare"
+   },
+   {
+    "a": "Breakthru",
+    "t": "rare"
+   },
+   {
+    "a": "These Are the Days of Our Lives",
+    "t": "rare"
+   },
+   {
+    "a": "Too Much Love Will Kill You",
+    "t": "rare"
+   },
+   {
+    "a": "Heaven for Everyone",
+    "t": "rare"
+   },
+   {
+    "a": "Stone Cold Crazy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brighton Rock",
+    "t": "deepcut"
+   },
+   {
+    "a": "Liar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Keep Yourself Alive",
+    "t": "deepcut"
+   },
+   {
+    "a": "Death on Two Legs",
+    "t": "deepcut"
+   },
+   {
+    "a": "'39",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mustapha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dragon Attack",
+    "t": "deepcut"
+   },
+   {
+    "a": "Need Your Loving Tonight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Play the Game",
+    "t": "deepcut"
+   },
+   {
+    "a": "Don't Try Suicide",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scandal",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Miracle",
+    "t": "deepcut"
+   },
+   {
+    "a": "I'm Going Slightly Mad",
+    "t": "deepcut"
+   },
+   {
+    "a": "A Winter's Tale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Made in Heaven",
+    "t": "deepcut"
+   },
+   {
+    "a": "Let Me Live",
+    "t": "deepcut"
+   },
+   {
+    "a": "Body Language",
+    "t": "deepcut"
+   },
+   {
+    "a": "Calling All Girls",
+    "t": "deepcut"
+   },
+   {
+    "a": "Back Chat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Staying Power",
+    "t": "deepcut"
+   },
+   {
+    "a": "Headlong",
+    "t": "deepcut"
+   },
+   {
+    "a": "Doing All Right",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-shrek-characters",
+  "text": "Name a character from the Shrek films",
+  "answers": [
+   {
+    "a": "Shrek",
+    "t": "plankton"
+   },
+   {
+    "a": "Donkey",
+    "t": "plankton"
+   },
+   {
+    "a": "Fiona",
+    "t": "plankton",
+    "alias": [
+     "Princess Fiona"
+    ]
+   },
+   {
+    "a": "Lord Farquaad",
+    "t": "plankton",
+    "alias": [
+     "Farquaad"
+    ]
+   },
+   {
+    "a": "Puss in Boots",
+    "t": "plankton",
+    "alias": [
+     "Puss"
+    ]
+   },
+   {
+    "a": "Gingy",
+    "t": "tooclever"
+   },
+   {
+    "a": "Dragon",
+    "t": "schooler"
+   },
+   {
+    "a": "Fairy Godmother",
+    "t": "schooler"
+   },
+   {
+    "a": "Prince Charming",
+    "t": "schooler"
+   },
+   {
+    "a": "Pinocchio",
+    "t": "schooler"
+   },
+   {
+    "a": "Three Blind Mice",
+    "t": "schooler"
+   },
+   {
+    "a": "Big Bad Wolf",
+    "t": "schooler"
+   },
+   {
+    "a": "Three Little Pigs",
+    "t": "schooler"
+   },
+   {
+    "a": "Magic Mirror",
+    "t": "schooler"
+   },
+   {
+    "a": "Robin Hood",
+    "t": "schooler"
+   },
+   {
+    "a": "King Harold",
+    "t": "rare"
+   },
+   {
+    "a": "Queen Lillian",
+    "t": "rare"
+   },
+   {
+    "a": "Artie",
+    "t": "rare",
+    "alias": [
+     "Arthur"
+    ]
+   },
+   {
+    "a": "Merlin",
+    "t": "rare"
+   },
+   {
+    "a": "Rumpelstiltskin",
+    "t": "rare"
+   },
+   {
+    "a": "Captain Hook",
+    "t": "rare"
+   },
+   {
+    "a": "Cyclops",
+    "t": "rare"
+   },
+   {
+    "a": "Doris",
+    "t": "rare"
+   },
+   {
+    "a": "Mongo",
+    "t": "rare"
+   },
+   {
+    "a": "Humpty Dumpty",
+    "t": "rare"
+   },
+   {
+    "a": "Kitty Softpaws",
+    "t": "rare"
+   },
+   {
+    "a": "Mabel",
+    "t": "rare"
+   },
+   {
+    "a": "Gretched",
+    "t": "rare"
+   },
+   {
+    "a": "Muffin Man",
+    "t": "rare"
+   },
+   {
+    "a": "Snow White",
+    "t": "rare"
+   },
+   {
+    "a": "Cinderella",
+    "t": "rare"
+   },
+   {
+    "a": "Sleeping Beauty",
+    "t": "rare"
+   },
+   {
+    "a": "Rapunzel",
+    "t": "rare"
+   },
+   {
+    "a": "Brogan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fergus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Farkle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Felicia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dronkeys",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wolf",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mad Hatter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cookie",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-lotr-characters",
+  "text": "Name a character from The Lord of the Rings or The Hobbit",
+  "answers": [
+   {
+    "a": "Frodo Baggins",
+    "t": "plankton",
+    "alias": [
+     "Frodo"
+    ]
+   },
+   {
+    "a": "Gandalf",
+    "t": "plankton"
+   },
+   {
+    "a": "Aragorn",
+    "t": "plankton"
+   },
+   {
+    "a": "Legolas",
+    "t": "plankton"
+   },
+   {
+    "a": "Gollum",
+    "t": "plankton"
+   },
+   {
+    "a": "Sauron",
+    "t": "plankton"
+   },
+   {
+    "a": "Samwise Gamgee",
+    "t": "tooclever",
+    "alias": [
+     "Sam"
+    ]
+   },
+   {
+    "a": "Samwise",
+    "t": "tooclever"
+   },
+   {
+    "a": "Gimli",
+    "t": "schooler"
+   },
+   {
+    "a": "Boromir",
+    "t": "schooler"
+   },
+   {
+    "a": "Merry",
+    "t": "schooler",
+    "alias": [
+     "Meriadoc Brandybuck"
+    ]
+   },
+   {
+    "a": "Pippin",
+    "t": "schooler",
+    "alias": [
+     "Peregrin Took"
+    ]
+   },
+   {
+    "a": "Saruman",
+    "t": "schooler"
+   },
+   {
+    "a": "Bilbo Baggins",
+    "t": "schooler",
+    "alias": [
+     "Bilbo"
+    ]
+   },
+   {
+    "a": "Arwen",
+    "t": "schooler"
+   },
+   {
+    "a": "Galadriel",
+    "t": "schooler"
+   },
+   {
+    "a": "Theoden",
+    "t": "schooler",
+    "alias": [
+     "Théoden"
+    ]
+   },
+   {
+    "a": "Eowyn",
+    "t": "schooler",
+    "alias": [
+     "Éowyn"
+    ]
+   },
+   {
+    "a": "Faramir",
+    "t": "schooler"
+   },
+   {
+    "a": "Elrond",
+    "t": "schooler"
+   },
+   {
+    "a": "Treebeard",
+    "t": "rare"
+   },
+   {
+    "a": "Grima Wormtongue",
+    "t": "rare",
+    "alias": [
+     "Wormtongue"
+    ]
+   },
+   {
+    "a": "Eomer",
+    "t": "rare",
+    "alias": [
+     "Éomer"
+    ]
+   },
+   {
+    "a": "Denethor",
+    "t": "rare"
+   },
+   {
+    "a": "Haldir",
+    "t": "rare"
+   },
+   {
+    "a": "Celeborn",
+    "t": "rare"
+   },
+   {
+    "a": "Radagast",
+    "t": "rare"
+   },
+   {
+    "a": "Tom Bombadil",
+    "t": "rare"
+   },
+   {
+    "a": "Shelob",
+    "t": "rare"
+   },
+   {
+    "a": "Smaug",
+    "t": "rare"
+   },
+   {
+    "a": "Thorin Oakenshield",
+    "t": "rare",
+    "alias": [
+     "Thorin"
+    ]
+   },
+   {
+    "a": "Balrog",
+    "t": "rare"
+   },
+   {
+    "a": "Witch-king of Angmar",
+    "t": "rare",
+    "alias": [
+     "Witch-king"
+    ]
+   },
+   {
+    "a": "Isildur",
+    "t": "rare"
+   },
+   {
+    "a": "Glorfindel",
+    "t": "rare"
+   },
+   {
+    "a": "Goldberry",
+    "t": "rare"
+   },
+   {
+    "a": "Beorn",
+    "t": "rare"
+   },
+   {
+    "a": "Bard",
+    "t": "rare"
+   },
+   {
+    "a": "Thranduil",
+    "t": "rare"
+   },
+   {
+    "a": "Tauriel",
+    "t": "rare"
+   },
+   {
+    "a": "Gothmog",
+    "t": "rare"
+   },
+   {
+    "a": "Lurtz",
+    "t": "rare"
+   },
+   {
+    "a": "Shadowfax",
+    "t": "rare"
+   },
+   {
+    "a": "Bill the Pony",
+    "t": "rare"
+   },
+   {
+    "a": "Barliman Butterbur",
+    "t": "deepcut",
+    "alias": [
+     "Butterbur"
+    ]
+   },
+   {
+    "a": "Gamling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rosie Cotton",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lobelia Sackville-Baggins",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fatty Bolger",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ugluk",
+    "t": "deepcut",
+    "alias": [
+     "Uglúk"
+    ]
+   },
+   {
+    "a": "Grishnakh",
+    "t": "deepcut",
+    "alias": [
+     "Grishnákh"
+    ]
+   },
+   {
+    "a": "Gorbag",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shagrat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Morgoth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Feanor",
+    "t": "deepcut",
+    "alias": [
+     "Fëanor"
+    ]
+   },
+   {
+    "a": "Turin Turambar",
+    "t": "deepcut",
+    "alias": [
+     "Túrin"
+    ]
+   },
+   {
+    "a": "Beren",
+    "t": "deepcut"
+   },
+   {
+    "a": "Luthien",
+    "t": "deepcut",
+    "alias": [
+     "Lúthien"
+    ]
+   },
+   {
+    "a": "Elendil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Celebrimbor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quickbeam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Old Man Willow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bolg",
+    "t": "deepcut"
+   },
+   {
+    "a": "Azog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gil-galad",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gwaihir",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dain Ironfoot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bifur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bofur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bombur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fili",
+    "t": "deepcut",
+    "alias": [
+     "Fíli"
+    ]
+   },
+   {
+    "a": "Kili",
+    "t": "deepcut",
+    "alias": [
+     "Kíli"
+    ]
+   },
+   {
+    "a": "Balin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dwalin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oin",
+    "t": "deepcut",
+    "alias": [
+     "Óin"
+    ]
+   },
+   {
+    "a": "Gloin",
+    "t": "deepcut",
+    "alias": [
+     "Glóin"
+    ]
+   },
+   {
+    "a": "Dori",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nori",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ori",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghan-buri-Ghan",
+    "t": "krillion",
+    "alias": [
+     "Ghân-buri-Ghân"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pop2-toy-story-characters",
+  "text": "Name a character from the Toy Story films",
+  "answers": [
+   {
+    "a": "Woody",
+    "t": "plankton"
+   },
+   {
+    "a": "Buzz Lightyear",
+    "t": "plankton",
+    "alias": [
+     "Buzz"
+    ]
+   },
+   {
+    "a": "Jessie",
+    "t": "plankton"
+   },
+   {
+    "a": "Rex",
+    "t": "plankton"
+   },
+   {
+    "a": "Mr. Potato Head",
+    "t": "plankton",
+    "alias": [
+     "Mister Potato Head"
+    ]
+   },
+   {
+    "a": "Bo Peep",
+    "t": "tooclever"
+   },
+   {
+    "a": "Slinky Dog",
+    "t": "schooler",
+    "alias": [
+     "Slinky"
+    ]
+   },
+   {
+    "a": "Hamm",
+    "t": "schooler"
+   },
+   {
+    "a": "Andy",
+    "t": "schooler"
+   },
+   {
+    "a": "Sid",
+    "t": "schooler"
+   },
+   {
+    "a": "Lotso",
+    "t": "schooler",
+    "alias": [
+     "Lots-o'-Huggin' Bear"
+    ]
+   },
+   {
+    "a": "Forky",
+    "t": "schooler"
+   },
+   {
+    "a": "Bullseye",
+    "t": "schooler"
+   },
+   {
+    "a": "Stinky Pete",
+    "t": "schooler",
+    "alias": [
+     "The Prospector"
+    ]
+   },
+   {
+    "a": "Zurg",
+    "t": "schooler",
+    "alias": [
+     "Emperor Zurg"
+    ]
+   },
+   {
+    "a": "Wheezy",
+    "t": "schooler"
+   },
+   {
+    "a": "Ken",
+    "t": "schooler"
+   },
+   {
+    "a": "Barbie",
+    "t": "schooler"
+   },
+   {
+    "a": "Bonnie",
+    "t": "schooler"
+   },
+   {
+    "a": "Duke Caboom",
+    "t": "schooler"
+   },
+   {
+    "a": "Gabby Gabby",
+    "t": "schooler"
+   },
+   {
+    "a": "Sarge",
+    "t": "rare"
+   },
+   {
+    "a": "RC",
+    "t": "rare"
+   },
+   {
+    "a": "Lenny",
+    "t": "rare"
+   },
+   {
+    "a": "Etch",
+    "t": "rare"
+   },
+   {
+    "a": "Mrs. Potato Head",
+    "t": "rare"
+   },
+   {
+    "a": "Trixie",
+    "t": "rare"
+   },
+   {
+    "a": "Buttercup",
+    "t": "rare"
+   },
+   {
+    "a": "Mr. Pricklepants",
+    "t": "rare",
+    "alias": [
+     "Pricklepants"
+    ]
+   },
+   {
+    "a": "Dolly",
+    "t": "rare"
+   },
+   {
+    "a": "Chuckles",
+    "t": "rare"
+   },
+   {
+    "a": "Big Baby",
+    "t": "rare"
+   },
+   {
+    "a": "Chunk",
+    "t": "rare"
+   },
+   {
+    "a": "Sparks",
+    "t": "rare"
+   },
+   {
+    "a": "Twitch",
+    "t": "rare"
+   },
+   {
+    "a": "Stretch",
+    "t": "rare"
+   },
+   {
+    "a": "Ducky",
+    "t": "rare"
+   },
+   {
+    "a": "Bunny",
+    "t": "rare"
+   },
+   {
+    "a": "Combat Carl",
+    "t": "rare"
+   },
+   {
+    "a": "Molly",
+    "t": "rare"
+   },
+   {
+    "a": "Scud",
+    "t": "rare"
+   },
+   {
+    "a": "Al",
+    "t": "rare"
+   },
+   {
+    "a": "Hannah",
+    "t": "rare"
+   },
+   {
+    "a": "Mr. Shark",
+    "t": "rare"
+   },
+   {
+    "a": "Aliens",
+    "t": "rare",
+    "alias": [
+     "Little Green Men"
+    ]
+   },
+   {
+    "a": "Rocky Gibraltar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bookworm",
+    "t": "deepcut"
+   },
+   {
+    "a": "Peas-in-a-Pod",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buster",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atlas",
+    "t": "deepcut"
+   },
+   {
+    "a": "Giggle McDimples",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jingle Joe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dragon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Benson",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-minecraft-mobs",
+  "text": "Name a Minecraft mob",
+  "answers": [
+   {
+    "a": "Creeper",
+    "t": "plankton"
+   },
+   {
+    "a": "Zombie",
+    "t": "plankton"
+   },
+   {
+    "a": "Skeleton",
+    "t": "plankton"
+   },
+   {
+    "a": "Enderman",
+    "t": "plankton"
+   },
+   {
+    "a": "Pig",
+    "t": "plankton"
+   },
+   {
+    "a": "Ender Dragon",
+    "t": "tooclever"
+   },
+   {
+    "a": "Spider",
+    "t": "schooler"
+   },
+   {
+    "a": "Cow",
+    "t": "schooler"
+   },
+   {
+    "a": "Chicken",
+    "t": "schooler"
+   },
+   {
+    "a": "Sheep",
+    "t": "schooler"
+   },
+   {
+    "a": "Wolf",
+    "t": "schooler"
+   },
+   {
+    "a": "Villager",
+    "t": "schooler"
+   },
+   {
+    "a": "Slime",
+    "t": "schooler"
+   },
+   {
+    "a": "Ghast",
+    "t": "schooler"
+   },
+   {
+    "a": "Blaze",
+    "t": "schooler"
+   },
+   {
+    "a": "Wither",
+    "t": "schooler"
+   },
+   {
+    "a": "Iron Golem",
+    "t": "schooler"
+   },
+   {
+    "a": "Witch",
+    "t": "schooler"
+   },
+   {
+    "a": "Horse",
+    "t": "schooler"
+   },
+   {
+    "a": "Cat",
+    "t": "schooler"
+   },
+   {
+    "a": "Ocelot",
+    "t": "schooler"
+   },
+   {
+    "a": "Bat",
+    "t": "schooler"
+   },
+   {
+    "a": "Squid",
+    "t": "schooler"
+   },
+   {
+    "a": "Piglin",
+    "t": "rare"
+   },
+   {
+    "a": "Axolotl",
+    "t": "rare"
+   },
+   {
+    "a": "Guardian",
+    "t": "rare"
+   },
+   {
+    "a": "Phantom",
+    "t": "rare"
+   },
+   {
+    "a": "Drowned",
+    "t": "rare"
+   },
+   {
+    "a": "Husk",
+    "t": "rare"
+   },
+   {
+    "a": "Stray",
+    "t": "rare"
+   },
+   {
+    "a": "Magma Cube",
+    "t": "rare"
+   },
+   {
+    "a": "Silverfish",
+    "t": "rare"
+   },
+   {
+    "a": "Endermite",
+    "t": "rare"
+   },
+   {
+    "a": "Shulker",
+    "t": "rare"
+   },
+   {
+    "a": "Evoker",
+    "t": "rare"
+   },
+   {
+    "a": "Vindicator",
+    "t": "rare"
+   },
+   {
+    "a": "Pillager",
+    "t": "rare"
+   },
+   {
+    "a": "Ravager",
+    "t": "rare"
+   },
+   {
+    "a": "Vex",
+    "t": "rare"
+   },
+   {
+    "a": "Llama",
+    "t": "rare"
+   },
+   {
+    "a": "Panda",
+    "t": "rare"
+   },
+   {
+    "a": "Polar Bear",
+    "t": "rare"
+   },
+   {
+    "a": "Fox",
+    "t": "rare"
+   },
+   {
+    "a": "Turtle",
+    "t": "rare"
+   },
+   {
+    "a": "Dolphin",
+    "t": "rare"
+   },
+   {
+    "a": "Parrot",
+    "t": "rare"
+   },
+   {
+    "a": "Rabbit",
+    "t": "rare"
+   },
+   {
+    "a": "Mooshroom",
+    "t": "rare"
+   },
+   {
+    "a": "Strider",
+    "t": "rare"
+   },
+   {
+    "a": "Hoglin",
+    "t": "rare"
+   },
+   {
+    "a": "Zoglin",
+    "t": "rare"
+   },
+   {
+    "a": "Warden",
+    "t": "rare"
+   },
+   {
+    "a": "Allay",
+    "t": "rare"
+   },
+   {
+    "a": "Glow Squid",
+    "t": "rare"
+   },
+   {
+    "a": "Goat",
+    "t": "rare"
+   },
+   {
+    "a": "Frog",
+    "t": "rare"
+   },
+   {
+    "a": "Camel",
+    "t": "rare"
+   },
+   {
+    "a": "Sniffer",
+    "t": "rare"
+   },
+   {
+    "a": "Zombified Piglin",
+    "t": "deepcut",
+    "alias": [
+     "Zombie Pigman"
+    ]
+   },
+   {
+    "a": "Cave Spider",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cod",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salmon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pufferfish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tropical Fish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snow Golem",
+    "t": "deepcut",
+    "alias": [
+     "Snow Man"
+    ]
+   },
+   {
+    "a": "Skeleton Horse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mule",
+    "t": "deepcut"
+   },
+   {
+    "a": "Donkey",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wandering Trader",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trader Llama",
+    "t": "deepcut"
+   },
+   {
+    "a": "Elder Guardian",
+    "t": "deepcut"
+   },
+   {
+    "a": "Piglin Brute",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zombie Villager",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tadpole",
+    "t": "deepcut"
+   },
+   {
+    "a": "Armadillo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bogged",
+    "t": "deepcut"
+   },
+   {
+    "a": "Creaking",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zombie Horse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Illusioner",
+    "t": "deepcut"
+   },
+   {
+    "a": "Breeze",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-spongebob-characters",
+  "text": "Name a SpongeBob SquarePants character",
+  "answers": [
+   {
+    "a": "SpongeBob SquarePants",
+    "t": "plankton",
+    "alias": [
+     "SpongeBob"
+    ]
+   },
+   {
+    "a": "Patrick Star",
+    "t": "plankton",
+    "alias": [
+     "Patrick"
+    ]
+   },
+   {
+    "a": "Squidward Tentacles",
+    "t": "plankton",
+    "alias": [
+     "Squidward"
+    ]
+   },
+   {
+    "a": "Mr. Krabs",
+    "t": "plankton",
+    "alias": [
+     "Eugene Krabs"
+    ]
+   },
+   {
+    "a": "Sandy Cheeks",
+    "t": "plankton",
+    "alias": [
+     "Sandy"
+    ]
+   },
+   {
+    "a": "Plankton",
+    "t": "plankton",
+    "alias": [
+     "Sheldon Plankton"
+    ]
+   },
+   {
+    "a": "Gary",
+    "t": "tooclever"
+   },
+   {
+    "a": "Gary the Snail",
+    "t": "schooler"
+   },
+   {
+    "a": "Mrs. Puff",
+    "t": "schooler"
+   },
+   {
+    "a": "Pearl Krabs",
+    "t": "schooler",
+    "alias": [
+     "Pearl"
+    ]
+   },
+   {
+    "a": "Larry the Lobster",
+    "t": "schooler",
+    "alias": [
+     "Larry"
+    ]
+   },
+   {
+    "a": "Mermaid Man",
+    "t": "schooler"
+   },
+   {
+    "a": "Barnacle Boy",
+    "t": "schooler"
+   },
+   {
+    "a": "The Flying Dutchman",
+    "t": "schooler",
+    "alias": [
+     "Flying Dutchman"
+    ]
+   },
+   {
+    "a": "Karen",
+    "t": "schooler"
+   },
+   {
+    "a": "Bubble Bass",
+    "t": "schooler"
+   },
+   {
+    "a": "Squilliam Fancyson",
+    "t": "schooler",
+    "alias": [
+     "Squilliam"
+    ]
+   },
+   {
+    "a": "Patchy the Pirate",
+    "t": "rare",
+    "alias": [
+     "Patchy"
+    ]
+   },
+   {
+    "a": "Potty the Parrot",
+    "t": "rare",
+    "alias": [
+     "Potty"
+    ]
+   },
+   {
+    "a": "Man Ray",
+    "t": "rare"
+   },
+   {
+    "a": "Dirty Bubble",
+    "t": "rare"
+   },
+   {
+    "a": "Old Man Jenkins",
+    "t": "rare"
+   },
+   {
+    "a": "King Neptune",
+    "t": "rare"
+   },
+   {
+    "a": "Margaret SquarePants",
+    "t": "rare"
+   },
+   {
+    "a": "Harold SquarePants",
+    "t": "rare"
+   },
+   {
+    "a": "Grandma SquarePants",
+    "t": "rare"
+   },
+   {
+    "a": "Kevin C. Cucumber",
+    "t": "rare"
+   },
+   {
+    "a": "Fred",
+    "t": "rare"
+   },
+   {
+    "a": "Nat Peterson",
+    "t": "rare"
+   },
+   {
+    "a": "Bubble Buddy",
+    "t": "rare"
+   },
+   {
+    "a": "DoodleBob",
+    "t": "rare"
+   },
+   {
+    "a": "Hans",
+    "t": "rare"
+   },
+   {
+    "a": "Flats the Flounder",
+    "t": "rare",
+    "alias": [
+     "Flats"
+    ]
+   },
+   {
+    "a": "Tom",
+    "t": "rare"
+   },
+   {
+    "a": "Realistic Fish Head",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scooter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dennis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mr. Hammer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mindy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Princess Mindy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mama Krabs",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wormy",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-best-picture-winners",
+  "text": "Name a film that won the Academy Award for Best Picture",
+  "answers": [
+   {
+    "a": "Titanic",
+    "t": "plankton"
+   },
+   {
+    "a": "Forrest Gump",
+    "t": "plankton"
+   },
+   {
+    "a": "The Godfather",
+    "t": "plankton",
+    "alias": [
+     "Godfather"
+    ]
+   },
+   {
+    "a": "Gladiator",
+    "t": "plankton"
+   },
+   {
+    "a": "Parasite",
+    "t": "plankton"
+   },
+   {
+    "a": "Everything Everywhere All at Once",
+    "t": "tooclever"
+   },
+   {
+    "a": "Gone with the Wind",
+    "t": "schooler"
+   },
+   {
+    "a": "Casablanca",
+    "t": "schooler"
+   },
+   {
+    "a": "Rocky",
+    "t": "schooler"
+   },
+   {
+    "a": "Braveheart",
+    "t": "schooler"
+   },
+   {
+    "a": "Schindler's List",
+    "t": "schooler"
+   },
+   {
+    "a": "The Silence of the Lambs",
+    "t": "schooler",
+    "alias": [
+     "Silence of the Lambs"
+    ]
+   },
+   {
+    "a": "The Lord of the Rings: The Return of the King",
+    "t": "schooler",
+    "alias": [
+     "Return of the King"
+    ]
+   },
+   {
+    "a": "Slumdog Millionaire",
+    "t": "schooler"
+   },
+   {
+    "a": "The King's Speech",
+    "t": "schooler",
+    "alias": [
+     "King's Speech"
+    ]
+   },
+   {
+    "a": "The Departed",
+    "t": "schooler"
+   },
+   {
+    "a": "No Country for Old Men",
+    "t": "schooler"
+   },
+   {
+    "a": "Oppenheimer",
+    "t": "schooler"
+   },
+   {
+    "a": "CODA",
+    "t": "schooler"
+   },
+   {
+    "a": "Nomadland",
+    "t": "schooler"
+   },
+   {
+    "a": "Moonlight",
+    "t": "schooler"
+   },
+   {
+    "a": "Green Book",
+    "t": "schooler"
+   },
+   {
+    "a": "Argo",
+    "t": "schooler"
+   },
+   {
+    "a": "Chicago",
+    "t": "schooler"
+   },
+   {
+    "a": "Rain Man",
+    "t": "schooler"
+   },
+   {
+    "a": "The Sound of Music",
+    "t": "schooler",
+    "alias": [
+     "Sound of Music"
+    ]
+   },
+   {
+    "a": "Ben-Hur",
+    "t": "schooler"
+   },
+   {
+    "a": "Lawrence of Arabia",
+    "t": "schooler"
+   },
+   {
+    "a": "The Sting",
+    "t": "schooler"
+   },
+   {
+    "a": "Amadeus",
+    "t": "schooler"
+   },
+   {
+    "a": "Platoon",
+    "t": "schooler"
+   },
+   {
+    "a": "Anora",
+    "t": "schooler"
+   },
+   {
+    "a": "Birdman",
+    "t": "schooler"
+   },
+   {
+    "a": "12 Years a Slave",
+    "t": "schooler"
+   },
+   {
+    "a": "The Shape of Water",
+    "t": "schooler"
+   },
+   {
+    "a": "Unforgiven",
+    "t": "schooler"
+   },
+   {
+    "a": "Spotlight",
+    "t": "rare"
+   },
+   {
+    "a": "The Artist",
+    "t": "rare"
+   },
+   {
+    "a": "The Hurt Locker",
+    "t": "rare",
+    "alias": [
+     "Hurt Locker"
+    ]
+   },
+   {
+    "a": "Crash",
+    "t": "rare"
+   },
+   {
+    "a": "Million Dollar Baby",
+    "t": "rare"
+   },
+   {
+    "a": "A Beautiful Mind",
+    "t": "rare",
+    "alias": [
+     "Beautiful Mind"
+    ]
+   },
+   {
+    "a": "American Beauty",
+    "t": "rare"
+   },
+   {
+    "a": "Shakespeare in Love",
+    "t": "rare"
+   },
+   {
+    "a": "The English Patient",
+    "t": "rare",
+    "alias": [
+     "English Patient"
+    ]
+   },
+   {
+    "a": "Dances with Wolves",
+    "t": "rare"
+   },
+   {
+    "a": "Driving Miss Daisy",
+    "t": "rare"
+   },
+   {
+    "a": "The Last Emperor",
+    "t": "rare",
+    "alias": [
+     "Last Emperor"
+    ]
+   },
+   {
+    "a": "Out of Africa",
+    "t": "rare"
+   },
+   {
+    "a": "Terms of Endearment",
+    "t": "rare"
+   },
+   {
+    "a": "Gandhi",
+    "t": "rare"
+   },
+   {
+    "a": "Chariots of Fire",
+    "t": "rare"
+   },
+   {
+    "a": "Ordinary People",
+    "t": "rare"
+   },
+   {
+    "a": "Kramer vs. Kramer",
+    "t": "rare",
+    "alias": [
+     "Kramer vs Kramer"
+    ]
+   },
+   {
+    "a": "The Deer Hunter",
+    "t": "rare",
+    "alias": [
+     "Deer Hunter"
+    ]
+   },
+   {
+    "a": "Annie Hall",
+    "t": "rare"
+   },
+   {
+    "a": "One Flew Over the Cuckoo's Nest",
+    "t": "rare"
+   },
+   {
+    "a": "The French Connection",
+    "t": "rare",
+    "alias": [
+     "French Connection"
+    ]
+   },
+   {
+    "a": "Patton",
+    "t": "rare"
+   },
+   {
+    "a": "Midnight Cowboy",
+    "t": "rare"
+   },
+   {
+    "a": "Oliver!",
+    "t": "rare"
+   },
+   {
+    "a": "In the Heat of the Night",
+    "t": "rare"
+   },
+   {
+    "a": "My Fair Lady",
+    "t": "rare"
+   },
+   {
+    "a": "West Side Story",
+    "t": "rare"
+   },
+   {
+    "a": "The Apartment",
+    "t": "rare"
+   },
+   {
+    "a": "On the Waterfront",
+    "t": "rare"
+   },
+   {
+    "a": "From Here to Eternity",
+    "t": "rare"
+   },
+   {
+    "a": "All About Eve",
+    "t": "rare"
+   },
+   {
+    "a": "Rebecca",
+    "t": "rare"
+   },
+   {
+    "a": "Mrs. Miniver",
+    "t": "rare"
+   },
+   {
+    "a": "Wings",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cimarron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grand Hotel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cavalcade",
+    "t": "deepcut"
+   },
+   {
+    "a": "It Happened One Night",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mutiny on the Bounty",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Great Ziegfeld",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Life of Emile Zola",
+    "t": "deepcut"
+   },
+   {
+    "a": "You Can't Take It with You",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hamlet",
+    "t": "deepcut"
+   },
+   {
+    "a": "All the King's Men",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gentleman's Agreement",
+    "t": "deepcut"
+   },
+   {
+    "a": "Going My Way",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Lost Weekend",
+    "t": "deepcut",
+    "alias": [
+     "Lost Weekend"
+    ]
+   },
+   {
+    "a": "The Best Years of Our Lives",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marty",
+    "t": "deepcut"
+   },
+   {
+    "a": "Around the World in 80 Days",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Bridge on the River Kwai",
+    "t": "deepcut",
+    "alias": [
+     "Bridge on the River Kwai"
+    ]
+   },
+   {
+    "a": "Gigi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tom Jones",
+    "t": "deepcut"
+   },
+   {
+    "a": "A Man for All Seasons",
+    "t": "deepcut"
+   },
+   {
+    "a": "An American in Paris",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Greatest Show on Earth",
+    "t": "deepcut"
+   },
+   {
+    "a": "How Green Was My Valley",
+    "t": "deepcut"
+   },
+   {
+    "a": "The Godfather Part II",
+    "t": "deepcut",
+    "alias": [
+     "Godfather Part II"
+    ]
+   },
+   {
+    "a": "The Broadway Melody",
+    "t": "krillion",
+    "alias": [
+     "Broadway Melody"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pop2-marvel-comic-heroes",
+  "text": "Name a Marvel Comics superhero",
+  "answers": [
+   {
+    "a": "Spider-Man",
+    "t": "plankton",
+    "alias": [
+     "Spiderman"
+    ]
+   },
+   {
+    "a": "Iron Man",
+    "t": "plankton",
+    "alias": [
+     "Ironman"
+    ]
+   },
+   {
+    "a": "Captain America",
+    "t": "plankton"
+   },
+   {
+    "a": "Thor",
+    "t": "plankton"
+   },
+   {
+    "a": "Hulk",
+    "t": "plankton",
+    "alias": [
+     "The Incredible Hulk"
+    ]
+   },
+   {
+    "a": "Deadpool",
+    "t": "tooclever"
+   },
+   {
+    "a": "Black Widow",
+    "t": "schooler"
+   },
+   {
+    "a": "Hawkeye",
+    "t": "schooler"
+   },
+   {
+    "a": "Black Panther",
+    "t": "schooler"
+   },
+   {
+    "a": "Doctor Strange",
+    "t": "schooler"
+   },
+   {
+    "a": "Wolverine",
+    "t": "schooler"
+   },
+   {
+    "a": "Captain Marvel",
+    "t": "schooler"
+   },
+   {
+    "a": "Ant-Man",
+    "t": "schooler"
+   },
+   {
+    "a": "Scarlet Witch",
+    "t": "schooler"
+   },
+   {
+    "a": "Vision",
+    "t": "schooler"
+   },
+   {
+    "a": "Falcon",
+    "t": "schooler"
+   },
+   {
+    "a": "Winter Soldier",
+    "t": "schooler"
+   },
+   {
+    "a": "Daredevil",
+    "t": "schooler"
+   },
+   {
+    "a": "Storm",
+    "t": "schooler"
+   },
+   {
+    "a": "Cyclops",
+    "t": "schooler"
+   },
+   {
+    "a": "Rogue",
+    "t": "schooler"
+   },
+   {
+    "a": "Gambit",
+    "t": "schooler"
+   },
+   {
+    "a": "Star-Lord",
+    "t": "schooler"
+   },
+   {
+    "a": "Groot",
+    "t": "schooler"
+   },
+   {
+    "a": "Rocket Raccoon",
+    "t": "schooler",
+    "alias": [
+     "Rocket"
+    ]
+   },
+   {
+    "a": "Gamora",
+    "t": "schooler"
+   },
+   {
+    "a": "Drax",
+    "t": "schooler"
+   },
+   {
+    "a": "Mister Fantastic",
+    "t": "schooler",
+    "alias": [
+     "Mr. Fantastic"
+    ]
+   },
+   {
+    "a": "Invisible Woman",
+    "t": "schooler"
+   },
+   {
+    "a": "Human Torch",
+    "t": "schooler"
+   },
+   {
+    "a": "The Thing",
+    "t": "schooler",
+    "alias": [
+     "Thing"
+    ]
+   },
+   {
+    "a": "Ghost Rider",
+    "t": "schooler"
+   },
+   {
+    "a": "Punisher",
+    "t": "schooler",
+    "alias": [
+     "The Punisher"
+    ]
+   },
+   {
+    "a": "Wasp",
+    "t": "schooler"
+   },
+   {
+    "a": "Beast",
+    "t": "schooler"
+   },
+   {
+    "a": "Nightcrawler",
+    "t": "schooler"
+   },
+   {
+    "a": "Jean Grey",
+    "t": "schooler"
+   },
+   {
+    "a": "Professor X",
+    "t": "schooler",
+    "alias": [
+     "Charles Xavier"
+    ]
+   },
+   {
+    "a": "Moon Knight",
+    "t": "rare"
+   },
+   {
+    "a": "Luke Cage",
+    "t": "rare"
+   },
+   {
+    "a": "Iron Fist",
+    "t": "rare"
+   },
+   {
+    "a": "Jessica Jones",
+    "t": "rare"
+   },
+   {
+    "a": "Silver Surfer",
+    "t": "rare"
+   },
+   {
+    "a": "Nova",
+    "t": "rare"
+   },
+   {
+    "a": "Quicksilver",
+    "t": "rare"
+   },
+   {
+    "a": "War Machine",
+    "t": "rare"
+   },
+   {
+    "a": "Shang-Chi",
+    "t": "rare"
+   },
+   {
+    "a": "Ms. Marvel",
+    "t": "rare",
+    "alias": [
+     "Kamala Khan"
+    ]
+   },
+   {
+    "a": "She-Hulk",
+    "t": "rare"
+   },
+   {
+    "a": "Blade",
+    "t": "rare"
+   },
+   {
+    "a": "Elektra",
+    "t": "rare"
+   },
+   {
+    "a": "Colossus",
+    "t": "rare"
+   },
+   {
+    "a": "Iceman",
+    "t": "rare"
+   },
+   {
+    "a": "Angel",
+    "t": "rare"
+   },
+   {
+    "a": "Jubilee",
+    "t": "rare"
+   },
+   {
+    "a": "Psylocke",
+    "t": "rare"
+   },
+   {
+    "a": "Cable",
+    "t": "rare"
+   },
+   {
+    "a": "Bishop",
+    "t": "rare"
+   },
+   {
+    "a": "Havok",
+    "t": "rare"
+   },
+   {
+    "a": "Polaris",
+    "t": "rare"
+   },
+   {
+    "a": "Namor",
+    "t": "rare"
+   },
+   {
+    "a": "Hercules",
+    "t": "rare"
+   },
+   {
+    "a": "Sentry",
+    "t": "rare"
+   },
+   {
+    "a": "Squirrel Girl",
+    "t": "rare"
+   },
+   {
+    "a": "Spider-Gwen",
+    "t": "rare",
+    "alias": [
+     "Ghost-Spider"
+    ]
+   },
+   {
+    "a": "Miles Morales",
+    "t": "rare"
+   },
+   {
+    "a": "Black Bolt",
+    "t": "rare"
+   },
+   {
+    "a": "Medusa",
+    "t": "rare"
+   },
+   {
+    "a": "Captain Britain",
+    "t": "rare"
+   },
+   {
+    "a": "Wonder Man",
+    "t": "rare"
+   },
+   {
+    "a": "Mockingbird",
+    "t": "rare"
+   },
+   {
+    "a": "Hellcat",
+    "t": "rare"
+   },
+   {
+    "a": "Firestar",
+    "t": "rare"
+   },
+   {
+    "a": "Dazzler",
+    "t": "rare"
+   },
+   {
+    "a": "Longshot",
+    "t": "rare"
+   },
+   {
+    "a": "Howard the Duck",
+    "t": "rare"
+   },
+   {
+    "a": "Mantis",
+    "t": "rare"
+   },
+   {
+    "a": "Adam Warlock",
+    "t": "rare"
+   },
+   {
+    "a": "Magik",
+    "t": "rare"
+   },
+   {
+    "a": "Domino",
+    "t": "rare"
+   },
+   {
+    "a": "Cannonball",
+    "t": "rare"
+   },
+   {
+    "a": "Sunspot",
+    "t": "rare"
+   },
+   {
+    "a": "Wolfsbane",
+    "t": "rare"
+   },
+   {
+    "a": "Warlock",
+    "t": "rare"
+   },
+   {
+    "a": "Banshee",
+    "t": "rare"
+   },
+   {
+    "a": "Forge",
+    "t": "rare"
+   },
+   {
+    "a": "Tigra",
+    "t": "rare"
+   },
+   {
+    "a": "Ka-Zar",
+    "t": "rare"
+   },
+   {
+    "a": "Moondragon",
+    "t": "rare"
+   },
+   {
+    "a": "Speedball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nighthawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Photon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quasar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spectrum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thunderstrike",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sleepwalker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gwenpool",
+    "t": "deepcut"
+   },
+   {
+    "a": "Justice",
+    "t": "deepcut"
+   },
+   {
+    "a": "Darkhawk",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "pop2-smash-fighters",
+  "text": "Name a Super Smash Bros. Ultimate fighter",
+  "answers": [
+   {
+    "a": "Mario",
+    "t": "plankton"
+   },
+   {
+    "a": "Link",
+    "t": "plankton"
+   },
+   {
+    "a": "Pikachu",
+    "t": "plankton"
+   },
+   {
+    "a": "Kirby",
+    "t": "plankton"
+   },
+   {
+    "a": "Donkey Kong",
+    "t": "plankton"
+   },
+   {
+    "a": "Samus",
+    "t": "plankton"
+   },
+   {
+    "a": "Sonic",
+    "t": "tooclever"
+   },
+   {
+    "a": "Yoshi",
+    "t": "schooler"
+   },
+   {
+    "a": "Fox",
+    "t": "schooler"
+   },
+   {
+    "a": "Luigi",
+    "t": "schooler"
+   },
+   {
+    "a": "Captain Falcon",
+    "t": "schooler"
+   },
+   {
+    "a": "Ness",
+    "t": "schooler"
+   },
+   {
+    "a": "Jigglypuff",
+    "t": "schooler"
+   },
+   {
+    "a": "Peach",
+    "t": "schooler"
+   },
+   {
+    "a": "Bowser",
+    "t": "schooler"
+   },
+   {
+    "a": "Zelda",
+    "t": "schooler"
+   },
+   {
+    "a": "Sheik",
+    "t": "schooler"
+   },
+   {
+    "a": "Ice Climbers",
+    "t": "schooler"
+   },
+   {
+    "a": "Marth",
+    "t": "schooler"
+   },
+   {
+    "a": "Mr. Game & Watch",
+    "t": "schooler",
+    "alias": [
+     "Game & Watch"
+    ]
+   },
+   {
+    "a": "Pit",
+    "t": "schooler"
+   },
+   {
+    "a": "Ike",
+    "t": "schooler"
+   },
+   {
+    "a": "Lucario",
+    "t": "schooler"
+   },
+   {
+    "a": "Wario",
+    "t": "schooler"
+   },
+   {
+    "a": "Meta Knight",
+    "t": "schooler"
+   },
+   {
+    "a": "Ganondorf",
+    "t": "schooler"
+   },
+   {
+    "a": "Falco",
+    "t": "schooler"
+   },
+   {
+    "a": "Bowser Jr.",
+    "t": "schooler"
+   },
+   {
+    "a": "Mega Man",
+    "t": "schooler"
+   },
+   {
+    "a": "Pac-Man",
+    "t": "schooler",
+    "alias": [
+     "Pacman"
+    ]
+   },
+   {
+    "a": "Ryu",
+    "t": "schooler"
+   },
+   {
+    "a": "Cloud",
+    "t": "schooler"
+   },
+   {
+    "a": "Snake",
+    "t": "schooler"
+   },
+   {
+    "a": "Villager",
+    "t": "schooler"
+   },
+   {
+    "a": "Inkling",
+    "t": "schooler"
+   },
+   {
+    "a": "Isabelle",
+    "t": "schooler"
+   },
+   {
+    "a": "King K. Rool",
+    "t": "schooler"
+   },
+   {
+    "a": "Ridley",
+    "t": "schooler"
+   },
+   {
+    "a": "Simon",
+    "t": "schooler"
+   },
+   {
+    "a": "Joker",
+    "t": "schooler"
+   },
+   {
+    "a": "Hero",
+    "t": "schooler"
+   },
+   {
+    "a": "Banjo & Kazooie",
+    "t": "schooler",
+    "alias": [
+     "Banjo-Kazooie"
+    ]
+   },
+   {
+    "a": "Terry",
+    "t": "schooler"
+   },
+   {
+    "a": "Byleth",
+    "t": "schooler"
+   },
+   {
+    "a": "Steve",
+    "t": "schooler"
+   },
+   {
+    "a": "Sephiroth",
+    "t": "schooler"
+   },
+   {
+    "a": "Sora",
+    "t": "schooler"
+   },
+   {
+    "a": "Little Mac",
+    "t": "schooler"
+   },
+   {
+    "a": "Greninja",
+    "t": "schooler"
+   },
+   {
+    "a": "Shulk",
+    "t": "schooler"
+   },
+   {
+    "a": "Min Min",
+    "t": "rare"
+   },
+   {
+    "a": "Pyra",
+    "t": "rare"
+   },
+   {
+    "a": "Mythra",
+    "t": "rare"
+   },
+   {
+    "a": "Kazuya",
+    "t": "rare"
+   },
+   {
+    "a": "Wii Fit Trainer",
+    "t": "rare"
+   },
+   {
+    "a": "Olimar",
+    "t": "rare",
+    "alias": [
+     "Captain Olimar"
+    ]
+   },
+   {
+    "a": "R.O.B.",
+    "t": "rare",
+    "alias": [
+     "ROB"
+    ]
+   },
+   {
+    "a": "Rosalina & Luma",
+    "t": "rare",
+    "alias": [
+     "Rosalina"
+    ]
+   },
+   {
+    "a": "Palutena",
+    "t": "rare"
+   },
+   {
+    "a": "Dark Pit",
+    "t": "rare"
+   },
+   {
+    "a": "Robin",
+    "t": "rare"
+   },
+   {
+    "a": "Lucina",
+    "t": "rare"
+   },
+   {
+    "a": "Roy",
+    "t": "rare"
+   },
+   {
+    "a": "Chrom",
+    "t": "rare"
+   },
+   {
+    "a": "Corrin",
+    "t": "rare"
+   },
+   {
+    "a": "Pokemon Trainer",
+    "t": "rare",
+    "alias": [
+     "Pokémon Trainer"
+    ]
+   },
+   {
+    "a": "Duck Hunt",
+    "t": "rare"
+   },
+   {
+    "a": "Piranha Plant",
+    "t": "rare"
+   },
+   {
+    "a": "Daisy",
+    "t": "rare"
+   },
+   {
+    "a": "Dr. Mario",
+    "t": "rare"
+   },
+   {
+    "a": "Young Link",
+    "t": "rare"
+   },
+   {
+    "a": "Toon Link",
+    "t": "rare"
+   },
+   {
+    "a": "Wolf",
+    "t": "rare"
+   },
+   {
+    "a": "Lucas",
+    "t": "rare"
+   },
+   {
+    "a": "King Dedede",
+    "t": "rare",
+    "alias": [
+     "Dedede"
+    ]
+   },
+   {
+    "a": "Zero Suit Samus",
+    "t": "rare"
+   },
+   {
+    "a": "Incineroar",
+    "t": "rare"
+   },
+   {
+    "a": "Ken",
+    "t": "rare"
+   },
+   {
+    "a": "Mii Brawler",
+    "t": "rare"
+   },
+   {
+    "a": "Mii Swordfighter",
+    "t": "rare"
+   },
+   {
+    "a": "Mii Gunner",
+    "t": "rare"
+   },
+   {
+    "a": "Pichu",
+    "t": "rare"
+   },
+   {
+    "a": "Dark Samus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mii Fighter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pyra and Mythra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Richter",
+    "t": "krillion",
+    "alias": [
+     "Richter Belmont"
+    ]
+   }
+  ]
+ }
+]

@@ -45,7 +45,7 @@ export default function Archive() {
           <ul className="archive-list">
             {list.map((r) => (
               <li key={r.n}>
-                <Link href={`/archive/${r.n}`} prefetch={false} className="archive-row">
+                <Link href={`/archive/play?day=${r.n}`} prefetch={false} className="archive-row">
                   <span className="archive-n">#{r.n}</span>
                   <span className="archive-date">{r.date}</span>
                   <span className="archive-score">{r.score === undefined ? "dive ▼" : `${r.score}${r.daily ? "" : " ⟲"}`}</span>

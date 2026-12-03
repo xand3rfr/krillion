@@ -15,6 +15,8 @@ export type DiveSet = {
   prompts: PublicPrompt[];
   /** unlimited only: signed list of prompt ids so the server can trust them */
   token?: string;
+  /** unlimited only: there weren't enough unseen prompts, so some repeat */
+  recycled?: boolean;
 };
 
 export type RoundResult = {

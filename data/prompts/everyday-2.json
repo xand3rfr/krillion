@@ -1,0 +1,5402 @@
+[
+ {
+  "id": "every2-pizza-topping",
+  "text": "Name a pizza topping",
+  "answers": [
+   {
+    "a": "Pepperoni",
+    "t": "plankton"
+   },
+   {
+    "a": "Mushrooms",
+    "t": "plankton"
+   },
+   {
+    "a": "Cheese",
+    "t": "plankton"
+   },
+   {
+    "a": "Sausage",
+    "t": "plankton"
+   },
+   {
+    "a": "Onions",
+    "t": "plankton"
+   },
+   {
+    "a": "Pineapple",
+    "t": "tooclever"
+   },
+   {
+    "a": "Anchovies",
+    "t": "tooclever"
+   },
+   {
+    "a": "Bacon",
+    "t": "schooler"
+   },
+   {
+    "a": "Green peppers",
+    "t": "schooler"
+   },
+   {
+    "a": "Black olives",
+    "t": "schooler"
+   },
+   {
+    "a": "Ham",
+    "t": "schooler"
+   },
+   {
+    "a": "Extra cheese",
+    "t": "schooler"
+   },
+   {
+    "a": "Tomato",
+    "t": "schooler"
+   },
+   {
+    "a": "Spinach",
+    "t": "schooler"
+   },
+   {
+    "a": "Jalapeños",
+    "t": "schooler"
+   },
+   {
+    "a": "Chicken",
+    "t": "schooler"
+   },
+   {
+    "a": "Basil",
+    "t": "schooler"
+   },
+   {
+    "a": "Garlic",
+    "t": "schooler"
+   },
+   {
+    "a": "Ground beef",
+    "t": "schooler"
+   },
+   {
+    "a": "Meatballs",
+    "t": "rare"
+   },
+   {
+    "a": "Sun-dried tomatoes",
+    "t": "rare"
+   },
+   {
+    "a": "Artichoke hearts",
+    "t": "rare"
+   },
+   {
+    "a": "Banana peppers",
+    "t": "rare"
+   },
+   {
+    "a": "Mozzarella",
+    "t": "rare"
+   },
+   {
+    "a": "Ricotta",
+    "t": "rare"
+   },
+   {
+    "a": "Feta",
+    "t": "rare"
+   },
+   {
+    "a": "Salami",
+    "t": "rare"
+   },
+   {
+    "a": "Prosciutto",
+    "t": "rare"
+   },
+   {
+    "a": "Arugula",
+    "t": "rare"
+   },
+   {
+    "a": "Red onion",
+    "t": "rare"
+   },
+   {
+    "a": "Broccoli",
+    "t": "rare"
+   },
+   {
+    "a": "Pesto",
+    "t": "rare"
+   },
+   {
+    "a": "BBQ sauce",
+    "t": "rare"
+   },
+   {
+    "a": "Buffalo chicken",
+    "t": "rare"
+   },
+   {
+    "a": "Oregano",
+    "t": "rare"
+   },
+   {
+    "a": "Parmesan",
+    "t": "rare"
+   },
+   {
+    "a": "Cheddar",
+    "t": "rare"
+   },
+   {
+    "a": "Goat cheese",
+    "t": "rare"
+   },
+   {
+    "a": "Capers",
+    "t": "rare"
+   },
+   {
+    "a": "Fresh basil",
+    "t": "rare"
+   },
+   {
+    "a": "Roasted red peppers",
+    "t": "rare"
+   },
+   {
+    "a": "Italian sausage",
+    "t": "rare"
+   },
+   {
+    "a": "Zucchini",
+    "t": "rare"
+   },
+   {
+    "a": "Eggplant",
+    "t": "rare"
+   },
+   {
+    "a": "Corn",
+    "t": "rare"
+   },
+   {
+    "a": "Pulled pork",
+    "t": "rare"
+   },
+   {
+    "a": "Ranch drizzle",
+    "t": "rare"
+   },
+   {
+    "a": "Hot honey",
+    "t": "rare"
+   },
+   {
+    "a": "Olive oil",
+    "t": "rare"
+   },
+   {
+    "a": "Pickles",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shrimp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Egg",
+    "t": "deepcut"
+   },
+   {
+    "a": "Potato",
+    "t": "deepcut"
+   },
+   {
+    "a": "Figs",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caramelized onions",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gorgonzola",
+    "t": "deepcut"
+   },
+   {
+    "a": "Provolone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chorizo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pancetta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Asparagus",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tuna",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clams",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mussels",
+    "t": "deepcut"
+   },
+   {
+    "a": "Calabrian chili",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nduja",
+    "t": "deepcut"
+   },
+   {
+    "a": "Soppressata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sliced almonds",
+    "t": "deepcut"
+   },
+   {
+    "a": "Truffle oil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blue cheese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brussels sprouts",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cauliflower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cranberries",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mango",
+    "t": "deepcut"
+   },
+   {
+    "a": "Peaches",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pears",
+    "t": "deepcut"
+   },
+   {
+    "a": "Walnuts",
+    "t": "deepcut"
+   },
+   {
+    "a": "Burrata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fennel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hot dogs",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sauerkraut",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sweet potato",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tofu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vegan cheese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Smoked salmon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Roast beef",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lamb",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rosemary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chili flakes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pepperoncini",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pepper jack",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lobster",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crab",
+    "t": "deepcut"
+   },
+   {
+    "a": "Squash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beets",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tater tots",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cream cheese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alfredo sauce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bolognese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Duck",
+    "t": "deepcut"
+   },
+   {
+    "a": "Quail egg",
+    "t": "deepcut"
+   },
+   {
+    "a": "Plantain",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kimchi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Avocado",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salsa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Refried beans",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carrots",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bottarga",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pistachios",
+    "t": "deepcut"
+   },
+   {
+    "a": "Honeycomb",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taleggio",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fontina",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lardo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Speck",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cotechino",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ramps",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chanterelles",
+    "t": "deepcut"
+   },
+   {
+    "a": "Squid ink",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea urchin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guanciale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dates",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cucumber",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gruyere",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anchovy paste",
+    "t": "deepcut"
+   },
+   {
+    "a": "Currants",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pine nuts",
+    "t": "deepcut"
+   },
+   {
+    "a": "Halloumi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pastrami",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pickled onion",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raclette",
+    "t": "deepcut"
+   },
+   {
+    "a": "Escargot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nutella",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marshmallows",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cotija",
+    "t": "deepcut"
+   },
+   {
+    "a": "Capicola",
+    "t": "deepcut"
+   },
+   {
+    "a": "Radicchio",
+    "t": "deepcut"
+   },
+   {
+    "a": "Baby corn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mortadella",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-vegetable",
+  "text": "Name a vegetable",
+  "answers": [
+   {
+    "a": "Carrot",
+    "t": "plankton"
+   },
+   {
+    "a": "Broccoli",
+    "t": "plankton"
+   },
+   {
+    "a": "Potato",
+    "t": "plankton"
+   },
+   {
+    "a": "Onion",
+    "t": "plankton"
+   },
+   {
+    "a": "Tomato",
+    "t": "plankton"
+   },
+   {
+    "a": "Lettuce",
+    "t": "plankton"
+   },
+   {
+    "a": "Kale",
+    "t": "tooclever"
+   },
+   {
+    "a": "Beetroot",
+    "t": "tooclever"
+   },
+   {
+    "a": "Cucumber",
+    "t": "schooler"
+   },
+   {
+    "a": "Spinach",
+    "t": "schooler"
+   },
+   {
+    "a": "Cabbage",
+    "t": "schooler"
+   },
+   {
+    "a": "Cauliflower",
+    "t": "schooler"
+   },
+   {
+    "a": "Pepper",
+    "t": "schooler"
+   },
+   {
+    "a": "Celery",
+    "t": "schooler"
+   },
+   {
+    "a": "Corn",
+    "t": "schooler"
+   },
+   {
+    "a": "Peas",
+    "t": "schooler"
+   },
+   {
+    "a": "Zucchini",
+    "t": "schooler"
+   },
+   {
+    "a": "Garlic",
+    "t": "schooler"
+   },
+   {
+    "a": "Mushroom",
+    "t": "schooler"
+   },
+   {
+    "a": "Asparagus",
+    "t": "schooler"
+   },
+   {
+    "a": "Sweet potato",
+    "t": "schooler"
+   },
+   {
+    "a": "Green beans",
+    "t": "schooler"
+   },
+   {
+    "a": "Eggplant",
+    "t": "schooler"
+   },
+   {
+    "a": "Pumpkin",
+    "t": "schooler"
+   },
+   {
+    "a": "Radish",
+    "t": "schooler"
+   },
+   {
+    "a": "Squash",
+    "t": "schooler"
+   },
+   {
+    "a": "Brussels sprouts",
+    "t": "rare"
+   },
+   {
+    "a": "Turnip",
+    "t": "rare"
+   },
+   {
+    "a": "Parsnip",
+    "t": "rare"
+   },
+   {
+    "a": "Leek",
+    "t": "rare"
+   },
+   {
+    "a": "Artichoke",
+    "t": "rare"
+   },
+   {
+    "a": "Okra",
+    "t": "rare"
+   },
+   {
+    "a": "Fennel",
+    "t": "rare"
+   },
+   {
+    "a": "Bok choy",
+    "t": "rare"
+   },
+   {
+    "a": "Rutabaga",
+    "t": "rare"
+   },
+   {
+    "a": "Kohlrabi",
+    "t": "rare"
+   },
+   {
+    "a": "Swiss chard",
+    "t": "rare"
+   },
+   {
+    "a": "Collard greens",
+    "t": "rare"
+   },
+   {
+    "a": "Arugula",
+    "t": "rare"
+   },
+   {
+    "a": "Shallot",
+    "t": "rare"
+   },
+   {
+    "a": "Scallion",
+    "t": "rare"
+   },
+   {
+    "a": "Butternut squash",
+    "t": "rare"
+   },
+   {
+    "a": "Edamame",
+    "t": "rare"
+   },
+   {
+    "a": "Cress",
+    "t": "rare"
+   },
+   {
+    "a": "Snow peas",
+    "t": "rare"
+   },
+   {
+    "a": "Avocado",
+    "t": "rare"
+   },
+   {
+    "a": "Endive",
+    "t": "rare"
+   },
+   {
+    "a": "Watercress",
+    "t": "rare"
+   },
+   {
+    "a": "Romaine",
+    "t": "rare"
+   },
+   {
+    "a": "Jalapeño",
+    "t": "rare"
+   },
+   {
+    "a": "Courgette",
+    "t": "rare"
+   },
+   {
+    "a": "Aubergine",
+    "t": "rare"
+   },
+   {
+    "a": "Spring onion",
+    "t": "rare"
+   },
+   {
+    "a": "Yam",
+    "t": "rare"
+   },
+   {
+    "a": "Rhubarb",
+    "t": "rare"
+   },
+   {
+    "a": "Bean sprouts",
+    "t": "rare"
+   },
+   {
+    "a": "Daikon",
+    "t": "rare"
+   },
+   {
+    "a": "Horseradish",
+    "t": "rare"
+   },
+   {
+    "a": "Lima beans",
+    "t": "rare"
+   },
+   {
+    "a": "Jicama",
+    "t": "rare"
+   },
+   {
+    "a": "Celeriac",
+    "t": "deepcut"
+   },
+   {
+    "a": "Radicchio",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fiddleheads",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sunchoke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salsify",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cardoon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tomatillo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chayote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Napa cabbage",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mustard greens",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taro",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cassava",
+    "t": "deepcut"
+   },
+   {
+    "a": "Plantain",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lotus root",
+    "t": "deepcut"
+   },
+   {
+    "a": "Watermelon radish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bamboo shoots",
+    "t": "deepcut"
+   },
+   {
+    "a": "Water chestnut",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pak choi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sorrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dandelion greens",
+    "t": "deepcut"
+   },
+   {
+    "a": "Samphire",
+    "t": "deepcut"
+   },
+   {
+    "a": "Seaweed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nopales",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ramps",
+    "t": "deepcut"
+   },
+   {
+    "a": "Burdock",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rapini",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pattypan squash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Delicata squash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spaghetti squash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Acorn squash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mizuna",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tatsoi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kabocha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fava beans",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jerusalem artichoke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mangetout",
+    "t": "deepcut"
+   },
+   {
+    "a": "Swede",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cavolo nero",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cucamelon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Romanesco",
+    "t": "deepcut"
+   },
+   {
+    "a": "Choy sum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Endives",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bitter melon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yardlong bean",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chicory",
+    "t": "deepcut"
+   },
+   {
+    "a": "Escarole",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lamb's lettuce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Purslane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chinese broccoli",
+    "t": "deepcut"
+   },
+   {
+    "a": "Horned melon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moringa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Malanga",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oca",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ulluco",
+    "t": "deepcut"
+   },
+   {
+    "a": "Maca",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mashua",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crosne",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wasabi root",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ramson",
+    "t": "deepcut"
+   },
+   {
+    "a": "Good King Henry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orache",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cardoon stalks",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salicornia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hamburg parsley",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yacon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black salsify",
+    "t": "deepcut"
+   },
+   {
+    "a": "Agretti",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea kale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fuki",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice plant",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kai-lan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chinese artichoke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Winged bean",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lovage",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nettles",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skirret",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-candy-bar",
+  "text": "Name a candy or chocolate bar",
+  "answers": [
+   {
+    "a": "Snickers",
+    "t": "plankton"
+   },
+   {
+    "a": "Twix",
+    "t": "plankton"
+   },
+   {
+    "a": "Kit Kat",
+    "t": "plankton"
+   },
+   {
+    "a": "Mars",
+    "t": "plankton"
+   },
+   {
+    "a": "Hershey's",
+    "t": "plankton"
+   },
+   {
+    "a": "Toblerone",
+    "t": "tooclever"
+   },
+   {
+    "a": "Crunch",
+    "t": "tooclever"
+   },
+   {
+    "a": "Milky Way",
+    "t": "schooler"
+   },
+   {
+    "a": "Reese's",
+    "t": "schooler"
+   },
+   {
+    "a": "M&Ms",
+    "t": "schooler"
+   },
+   {
+    "a": "3 Musketeers",
+    "t": "schooler"
+   },
+   {
+    "a": "Butterfinger",
+    "t": "schooler"
+   },
+   {
+    "a": "Baby Ruth",
+    "t": "schooler"
+   },
+   {
+    "a": "Dairy Milk",
+    "t": "schooler"
+   },
+   {
+    "a": "Cadbury",
+    "t": "schooler"
+   },
+   {
+    "a": "Twizzlers",
+    "t": "schooler"
+   },
+   {
+    "a": "Skittles",
+    "t": "schooler"
+   },
+   {
+    "a": "Starburst",
+    "t": "schooler"
+   },
+   {
+    "a": "Milka",
+    "t": "schooler"
+   },
+   {
+    "a": "Lindt",
+    "t": "schooler"
+   },
+   {
+    "a": "Almond Joy",
+    "t": "schooler"
+   },
+   {
+    "a": "Mounds",
+    "t": "schooler"
+   },
+   {
+    "a": "Oh Henry",
+    "t": "schooler"
+   },
+   {
+    "a": "Kinder Bueno",
+    "t": "rare"
+   },
+   {
+    "a": "Bounty",
+    "t": "rare"
+   },
+   {
+    "a": "Galaxy",
+    "t": "rare"
+   },
+   {
+    "a": "Aero",
+    "t": "rare"
+   },
+   {
+    "a": "Wispa",
+    "t": "rare"
+   },
+   {
+    "a": "Flake",
+    "t": "rare"
+   },
+   {
+    "a": "Crunchie",
+    "t": "rare"
+   },
+   {
+    "a": "Lion Bar",
+    "t": "rare"
+   },
+   {
+    "a": "Ferrero Rocher",
+    "t": "rare"
+   },
+   {
+    "a": "Mr. Goodbar",
+    "t": "rare"
+   },
+   {
+    "a": "Heath",
+    "t": "rare"
+   },
+   {
+    "a": "Payday",
+    "t": "rare"
+   },
+   {
+    "a": "Whatchamacallit",
+    "t": "rare"
+   },
+   {
+    "a": "100 Grand",
+    "t": "rare"
+   },
+   {
+    "a": "Hot Tamales",
+    "t": "rare"
+   },
+   {
+    "a": "Sour Patch Kids",
+    "t": "rare"
+   },
+   {
+    "a": "Jolly Rancher",
+    "t": "rare"
+   },
+   {
+    "a": "Nerds",
+    "t": "rare"
+   },
+   {
+    "a": "Haribo",
+    "t": "rare"
+   },
+   {
+    "a": "Smarties",
+    "t": "rare"
+   },
+   {
+    "a": "Maltesers",
+    "t": "rare"
+   },
+   {
+    "a": "Twirl",
+    "t": "rare"
+   },
+   {
+    "a": "Yorkie",
+    "t": "rare"
+   },
+   {
+    "a": "Picnic",
+    "t": "rare"
+   },
+   {
+    "a": "Topic",
+    "t": "rare"
+   },
+   {
+    "a": "Double Decker",
+    "t": "rare"
+   },
+   {
+    "a": "Ritter Sport",
+    "t": "rare"
+   },
+   {
+    "a": "Hershey's Kisses",
+    "t": "rare"
+   },
+   {
+    "a": "Rolo",
+    "t": "rare"
+   },
+   {
+    "a": "York Peppermint Patty",
+    "t": "rare"
+   },
+   {
+    "a": "Whoppers",
+    "t": "rare"
+   },
+   {
+    "a": "Milk Duds",
+    "t": "rare"
+   },
+   {
+    "a": "Junior Mints",
+    "t": "rare"
+   },
+   {
+    "a": "Swedish Fish",
+    "t": "rare"
+   },
+   {
+    "a": "Dots",
+    "t": "rare"
+   },
+   {
+    "a": "Tootsie Roll",
+    "t": "rare"
+   },
+   {
+    "a": "Reese's Pieces",
+    "t": "rare"
+   },
+   {
+    "a": "Peeps",
+    "t": "rare"
+   },
+   {
+    "a": "Laffy Taffy",
+    "t": "rare"
+   },
+   {
+    "a": "Airheads",
+    "t": "rare"
+   },
+   {
+    "a": "Mike and Ike",
+    "t": "rare"
+   },
+   {
+    "a": "Werther's Original",
+    "t": "rare"
+   },
+   {
+    "a": "Cadbury Creme Egg",
+    "t": "rare"
+   },
+   {
+    "a": "Caramac",
+    "t": "rare"
+   },
+   {
+    "a": "Fudge",
+    "t": "rare"
+   },
+   {
+    "a": "Curly Wurly",
+    "t": "rare"
+   },
+   {
+    "a": "Freddo",
+    "t": "rare"
+   },
+   {
+    "a": "Fruit Pastilles",
+    "t": "rare"
+   },
+   {
+    "a": "Wine Gums",
+    "t": "rare"
+   },
+   {
+    "a": "Jelly Babies",
+    "t": "rare"
+   },
+   {
+    "a": "Zagnut",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chunky",
+    "t": "deepcut"
+   },
+   {
+    "a": "Charleston Chew",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clark Bar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Idaho Spud",
+    "t": "deepcut"
+   },
+   {
+    "a": "Look Bar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Abba-Zaba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Big Hunk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Valomilk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cherry Mash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Squirrel Nut Zippers",
+    "t": "deepcut"
+   },
+   {
+    "a": "Goobers",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raisinets",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sweetarts",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bit-O-Honey",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mallo Cup",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rocky Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Violet Crumble",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cherry Ripe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Picnic bar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tunnock's Caramel Wafer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fry's Chocolate Cream",
+    "t": "deepcut"
+   },
+   {
+    "a": "Turkish Delight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lion",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boost",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chomp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Time Out",
+    "t": "deepcut"
+   },
+   {
+    "a": "Drifter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marathon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spira",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fuse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Texan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wagon Wheel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tim Tam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Crispello",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Daim",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marabou",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fazer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tony's Chocolonely",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pocky",
+    "t": "deepcut"
+   },
+   {
+    "a": "Meiji",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghirardelli",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hello Panda",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lucky Me",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bubbaloo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Perugina Baci",
+    "t": "deepcut"
+   },
+   {
+    "a": "Reese's Fast Break",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jawbreaker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cow Tales",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pixy Stix",
+    "t": "deepcut"
+   },
+   {
+    "a": "Necco Wafers",
+    "t": "deepcut"
+   },
+   {
+    "a": "Slo Poke",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chick-O-Stick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Atomic Fireball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mary Jane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sugar Daddy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Candy necklace",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lemonheads",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pop Rocks",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice Breakers",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zotz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Smith's Wizz Fizz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fizzers",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nestle Milkybar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yorkie Raisin & Biscuit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cadbury Fuse",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-herb-spice",
+  "text": "Name an herb or spice",
+  "answers": [
+   {
+    "a": "Basil",
+    "t": "plankton"
+   },
+   {
+    "a": "Cinnamon",
+    "t": "plankton"
+   },
+   {
+    "a": "Pepper",
+    "t": "plankton"
+   },
+   {
+    "a": "Oregano",
+    "t": "plankton"
+   },
+   {
+    "a": "Parsley",
+    "t": "plankton"
+   },
+   {
+    "a": "Garlic",
+    "t": "plankton"
+   },
+   {
+    "a": "Saffron",
+    "t": "tooclever"
+   },
+   {
+    "a": "Wasabi",
+    "t": "tooclever"
+   },
+   {
+    "a": "Thyme",
+    "t": "schooler"
+   },
+   {
+    "a": "Rosemary",
+    "t": "schooler"
+   },
+   {
+    "a": "Paprika",
+    "t": "schooler"
+   },
+   {
+    "a": "Cumin",
+    "t": "schooler"
+   },
+   {
+    "a": "Ginger",
+    "t": "schooler"
+   },
+   {
+    "a": "Nutmeg",
+    "t": "schooler"
+   },
+   {
+    "a": "Turmeric",
+    "t": "schooler"
+   },
+   {
+    "a": "Dill",
+    "t": "schooler"
+   },
+   {
+    "a": "Mint",
+    "t": "schooler"
+   },
+   {
+    "a": "Sage",
+    "t": "schooler"
+   },
+   {
+    "a": "Cloves",
+    "t": "schooler"
+   },
+   {
+    "a": "Cilantro",
+    "t": "schooler"
+   },
+   {
+    "a": "Coriander",
+    "t": "schooler"
+   },
+   {
+    "a": "Chili powder",
+    "t": "schooler"
+   },
+   {
+    "a": "Cayenne",
+    "t": "schooler"
+   },
+   {
+    "a": "Bay leaf",
+    "t": "schooler"
+   },
+   {
+    "a": "Vanilla",
+    "t": "schooler"
+   },
+   {
+    "a": "Chives",
+    "t": "schooler"
+   },
+   {
+    "a": "Tarragon",
+    "t": "schooler"
+   },
+   {
+    "a": "Cardamom",
+    "t": "schooler"
+   },
+   {
+    "a": "Allspice",
+    "t": "rare"
+   },
+   {
+    "a": "Fennel seed",
+    "t": "rare"
+   },
+   {
+    "a": "Mustard seed",
+    "t": "rare"
+   },
+   {
+    "a": "Star anise",
+    "t": "rare"
+   },
+   {
+    "a": "Marjoram",
+    "t": "rare"
+   },
+   {
+    "a": "Lavender",
+    "t": "rare"
+   },
+   {
+    "a": "Lemongrass",
+    "t": "rare"
+   },
+   {
+    "a": "Fenugreek",
+    "t": "rare"
+   },
+   {
+    "a": "Caraway",
+    "t": "rare"
+   },
+   {
+    "a": "Curry powder",
+    "t": "rare"
+   },
+   {
+    "a": "Garam masala",
+    "t": "rare"
+   },
+   {
+    "a": "Anise",
+    "t": "rare"
+   },
+   {
+    "a": "Cayenne pepper",
+    "t": "rare"
+   },
+   {
+    "a": "Black pepper",
+    "t": "rare"
+   },
+   {
+    "a": "Smoked paprika",
+    "t": "rare"
+   },
+   {
+    "a": "Chili flakes",
+    "t": "rare"
+   },
+   {
+    "a": "Onion powder",
+    "t": "rare"
+   },
+   {
+    "a": "Garlic powder",
+    "t": "rare"
+   },
+   {
+    "a": "Celery seed",
+    "t": "rare"
+   },
+   {
+    "a": "Poppy seed",
+    "t": "rare"
+   },
+   {
+    "a": "Sesame seed",
+    "t": "rare"
+   },
+   {
+    "a": "Juniper berries",
+    "t": "rare"
+   },
+   {
+    "a": "Lemon balm",
+    "t": "rare"
+   },
+   {
+    "a": "Sumac",
+    "t": "rare"
+   },
+   {
+    "a": "Za'atar",
+    "t": "rare"
+   },
+   {
+    "a": "Old Bay",
+    "t": "rare"
+   },
+   {
+    "a": "Italian seasoning",
+    "t": "rare"
+   },
+   {
+    "a": "Herbes de Provence",
+    "t": "rare"
+   },
+   {
+    "a": "Five spice",
+    "t": "rare"
+   },
+   {
+    "a": "Chervil",
+    "t": "rare"
+   },
+   {
+    "a": "Savory",
+    "t": "rare"
+   },
+   {
+    "a": "Lovage",
+    "t": "rare"
+   },
+   {
+    "a": "Mace",
+    "t": "rare"
+   },
+   {
+    "a": "Peppercorn",
+    "t": "rare"
+   },
+   {
+    "a": "Capers",
+    "t": "rare"
+   },
+   {
+    "a": "Lemon verbena",
+    "t": "rare"
+   },
+   {
+    "a": "Borage",
+    "t": "rare"
+   },
+   {
+    "a": "Basil leaves",
+    "t": "rare"
+   },
+   {
+    "a": "Curry leaves",
+    "t": "rare"
+   },
+   {
+    "a": "Tamarind",
+    "t": "rare"
+   },
+   {
+    "a": "Szechuan pepper",
+    "t": "rare"
+   },
+   {
+    "a": "Pink peppercorn",
+    "t": "rare"
+   },
+   {
+    "a": "Ras el hanout",
+    "t": "rare"
+   },
+   {
+    "a": "Jerk seasoning",
+    "t": "rare"
+   },
+   {
+    "a": "Adobo",
+    "t": "rare"
+   },
+   {
+    "a": "Cajun seasoning",
+    "t": "rare"
+   },
+   {
+    "a": "Pumpkin pie spice",
+    "t": "rare"
+   },
+   {
+    "a": "Annatto",
+    "t": "rare"
+   },
+   {
+    "a": "Asafoetida",
+    "t": "deepcut"
+   },
+   {
+    "a": "Galangal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Epazote",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sichuan peppercorn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grains of paradise",
+    "t": "deepcut"
+   },
+   {
+    "a": "Long pepper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nigella seeds",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ajwain",
+    "t": "deepcut"
+   },
+   {
+    "a": "Amchur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kaffir lime leaf",
+    "t": "deepcut"
+   },
+   {
+    "a": "Makrut lime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black cardamom",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cubeb",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hyssop",
+    "t": "deepcut"
+   },
+   {
+    "a": "Angelica",
+    "t": "deepcut"
+   },
+   {
+    "a": "Woodruff",
+    "t": "deepcut"
+   },
+   {
+    "a": "Culantro",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shiso",
+    "t": "deepcut"
+   },
+   {
+    "a": "Perilla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mahleb",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mastic",
+    "t": "deepcut"
+   },
+   {
+    "a": "Annatto seed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Urfa biber",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aleppo pepper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Berbere",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dukkah",
+    "t": "deepcut"
+   },
+   {
+    "a": "Harissa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Panch phoron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zhoug",
+    "t": "deepcut"
+   },
+   {
+    "a": "Turkish oregano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lemon myrtle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wattleseed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pandan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rue",
+    "t": "deepcut"
+   },
+   {
+    "a": "Costmary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sweet cicely",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salad burnet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tansy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cassia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alligator pepper",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grains of selim",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hoja santa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ancho",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chipotle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mexican oregano",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vadouvan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kala namak",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gochugaru",
+    "t": "deepcut"
+   },
+   {
+    "a": "Togarashi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ume",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sansho",
+    "t": "deepcut"
+   },
+   {
+    "a": "Uzazi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dried limes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loomi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salt bush",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pepperberry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Davidson plum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sweet woodruff",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mugwort",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zedoary",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lesser galangal",
+    "t": "deepcut"
+   },
+   {
+    "a": "Black lime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jimbu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Timur",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tonka bean",
+    "t": "deepcut"
+   },
+   {
+    "a": "Safflower",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mitmita",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sassafras",
+    "t": "deepcut"
+   },
+   {
+    "a": "Filé powder",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marigold",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sorrel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chicory root",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bergamot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Melegueta",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-dessert",
+  "text": "Name a dessert",
+  "answers": [
+   {
+    "a": "Ice cream",
+    "t": "plankton"
+   },
+   {
+    "a": "Cake",
+    "t": "plankton"
+   },
+   {
+    "a": "Cheesecake",
+    "t": "plankton"
+   },
+   {
+    "a": "Brownie",
+    "t": "plankton"
+   },
+   {
+    "a": "Apple pie",
+    "t": "plankton"
+   },
+   {
+    "a": "Tiramisu",
+    "t": "tooclever"
+   },
+   {
+    "a": "Crème brûlée",
+    "t": "tooclever"
+   },
+   {
+    "a": "Cookies",
+    "t": "schooler"
+   },
+   {
+    "a": "Pudding",
+    "t": "schooler"
+   },
+   {
+    "a": "Pie",
+    "t": "schooler"
+   },
+   {
+    "a": "Cupcake",
+    "t": "schooler"
+   },
+   {
+    "a": "Donut",
+    "t": "schooler"
+   },
+   {
+    "a": "Pancakes",
+    "t": "schooler"
+   },
+   {
+    "a": "Chocolate mousse",
+    "t": "schooler"
+   },
+   {
+    "a": "Flan",
+    "t": "schooler"
+   },
+   {
+    "a": "Sundae",
+    "t": "schooler"
+   },
+   {
+    "a": "Cobbler",
+    "t": "schooler"
+   },
+   {
+    "a": "Banana split",
+    "t": "schooler"
+   },
+   {
+    "a": "Strawberry shortcake",
+    "t": "schooler"
+   },
+   {
+    "a": "Trifle",
+    "t": "schooler"
+   },
+   {
+    "a": "Fudge",
+    "t": "schooler"
+   },
+   {
+    "a": "Pumpkin pie",
+    "t": "schooler"
+   },
+   {
+    "a": "Macarons",
+    "t": "schooler"
+   },
+   {
+    "a": "Cannoli",
+    "t": "schooler"
+   },
+   {
+    "a": "Baklava",
+    "t": "schooler"
+   },
+   {
+    "a": "Churros",
+    "t": "schooler"
+   },
+   {
+    "a": "Carrot cake",
+    "t": "schooler"
+   },
+   {
+    "a": "Lemon tart",
+    "t": "schooler"
+   },
+   {
+    "a": "Panna cotta",
+    "t": "rare"
+   },
+   {
+    "a": "Éclair",
+    "t": "rare"
+   },
+   {
+    "a": "Profiteroles",
+    "t": "rare"
+   },
+   {
+    "a": "Gelato",
+    "t": "rare"
+   },
+   {
+    "a": "Sorbet",
+    "t": "rare"
+   },
+   {
+    "a": "Key lime pie",
+    "t": "rare"
+   },
+   {
+    "a": "Pecan pie",
+    "t": "rare"
+   },
+   {
+    "a": "Cream puff",
+    "t": "rare"
+   },
+   {
+    "a": "Rice pudding",
+    "t": "rare"
+   },
+   {
+    "a": "Bread pudding",
+    "t": "rare"
+   },
+   {
+    "a": "Baked Alaska",
+    "t": "rare"
+   },
+   {
+    "a": "Black forest cake",
+    "t": "rare"
+   },
+   {
+    "a": "Red velvet cake",
+    "t": "rare"
+   },
+   {
+    "a": "Pavlova",
+    "t": "rare"
+   },
+   {
+    "a": "Apple crumble",
+    "t": "rare"
+   },
+   {
+    "a": "Peach cobbler",
+    "t": "rare"
+   },
+   {
+    "a": "Sticky toffee pudding",
+    "t": "rare"
+   },
+   {
+    "a": "Gulab jamun",
+    "t": "rare"
+   },
+   {
+    "a": "Mochi",
+    "t": "rare"
+   },
+   {
+    "a": "Crepes",
+    "t": "rare"
+   },
+   {
+    "a": "Waffles",
+    "t": "rare"
+   },
+   {
+    "a": "Mille-feuille",
+    "t": "rare"
+   },
+   {
+    "a": "Lava cake",
+    "t": "rare"
+   },
+   {
+    "a": "Cinnamon roll",
+    "t": "rare"
+   },
+   {
+    "a": "Danish",
+    "t": "rare"
+   },
+   {
+    "a": "Tres leches",
+    "t": "rare"
+   },
+   {
+    "a": "Zabaglione",
+    "t": "rare"
+   },
+   {
+    "a": "Churro",
+    "t": "rare"
+   },
+   {
+    "a": "Truffles",
+    "t": "rare"
+   },
+   {
+    "a": "Fruit salad",
+    "t": "rare"
+   },
+   {
+    "a": "Jelly",
+    "t": "rare"
+   },
+   {
+    "a": "Custard",
+    "t": "rare"
+   },
+   {
+    "a": "Cherry pie",
+    "t": "rare"
+   },
+   {
+    "a": "Banoffee pie",
+    "t": "rare"
+   },
+   {
+    "a": "Eton mess",
+    "t": "rare"
+   },
+   {
+    "a": "Spotted dick",
+    "t": "rare"
+   },
+   {
+    "a": "Syllabub",
+    "t": "rare"
+   },
+   {
+    "a": "Rum baba",
+    "t": "rare"
+   },
+   {
+    "a": "Biscotti",
+    "t": "rare"
+   },
+   {
+    "a": "Madeleine",
+    "t": "rare"
+   },
+   {
+    "a": "Napoleon",
+    "t": "rare"
+   },
+   {
+    "a": "S'mores",
+    "t": "rare"
+   },
+   {
+    "a": "Tarte tatin",
+    "t": "rare"
+   },
+   {
+    "a": "Lemon meringue pie",
+    "t": "rare"
+   },
+   {
+    "a": "Angel food cake",
+    "t": "rare"
+   },
+   {
+    "a": "Pound cake",
+    "t": "rare"
+   },
+   {
+    "a": "Shortbread",
+    "t": "rare"
+   },
+   {
+    "a": "Rocky road",
+    "t": "rare"
+   },
+   {
+    "a": "Frozen yogurt",
+    "t": "rare"
+   },
+   {
+    "a": "Affogato",
+    "t": "rare"
+   },
+   {
+    "a": "Cotton candy",
+    "t": "rare"
+   },
+   {
+    "a": "Funnel cake",
+    "t": "rare"
+   },
+   {
+    "a": "Halva",
+    "t": "rare"
+   },
+   {
+    "a": "Kulfi",
+    "t": "rare"
+   },
+   {
+    "a": "Rugelach",
+    "t": "rare"
+   },
+   {
+    "a": "Creme caramel",
+    "t": "rare"
+   },
+   {
+    "a": "Clafoutis",
+    "t": "rare"
+   },
+   {
+    "a": "Bakewell tart",
+    "t": "rare"
+   },
+   {
+    "a": "Cranachan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Knickerbocker glory",
+    "t": "deepcut"
+   },
+   {
+    "a": "Arroz con leche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Semifreddo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zeppole",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sfogliatella",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kheer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rasmalai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jalebi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mont Blanc",
+    "t": "deepcut"
+   },
+   {
+    "a": "Floating island",
+    "t": "deepcut"
+   },
+   {
+    "a": "Charlotte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bananas Foster",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cherries jubilee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarte au citron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kouign-amann",
+    "t": "deepcut"
+   },
+   {
+    "a": "Paris-Brest",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dulce de leche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brigadeiro",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alfajores",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pastel de nata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tiramisu cake",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kunafa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Basbousa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loukoumades",
+    "t": "deepcut"
+   },
+   {
+    "a": "Galaktoboureko",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mille crêpe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dango",
+    "t": "deepcut"
+   },
+   {
+    "a": "Taiyaki",
+    "t": "deepcut"
+   },
+   {
+    "a": "Halo-halo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bubur cha cha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sticky rice with mango",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cassata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spumoni",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bûche de Noël",
+    "t": "deepcut"
+   },
+   {
+    "a": "Panettone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stollen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lamington",
+    "t": "deepcut"
+   },
+   {
+    "a": "Anzac biscuits",
+    "t": "deepcut"
+   },
+   {
+    "a": "Treacle tart",
+    "t": "deepcut"
+   },
+   {
+    "a": "Queen of puddings",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jam roly-poly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Apple strudel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sachertorte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linzer torte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dobos torte",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kolache",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bienenstich",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tarte flambée",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gateau basque",
+    "t": "deepcut"
+   },
+   {
+    "a": "Canelé",
+    "t": "deepcut"
+   },
+   {
+    "a": "Financier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tuile",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oeufs à la neige",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hasselback apple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Whoopie pie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boston cream pie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grunt",
+    "t": "deepcut"
+   },
+   {
+    "a": "Slump",
+    "t": "deepcut"
+   },
+   {
+    "a": "Buckle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brown betty",
+    "t": "deepcut"
+   },
+   {
+    "a": "Snickerdoodle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pots de crème",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tavuk göğsü",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-dance",
+  "text": "Name a type of dance",
+  "answers": [
+   {
+    "a": "Ballet",
+    "t": "plankton"
+   },
+   {
+    "a": "Salsa",
+    "t": "plankton"
+   },
+   {
+    "a": "Tango",
+    "t": "plankton"
+   },
+   {
+    "a": "Waltz",
+    "t": "plankton"
+   },
+   {
+    "a": "Hip hop",
+    "t": "plankton"
+   },
+   {
+    "a": "Breakdancing",
+    "t": "tooclever"
+   },
+   {
+    "a": "Moonwalk",
+    "t": "tooclever"
+   },
+   {
+    "a": "Tap",
+    "t": "schooler"
+   },
+   {
+    "a": "Jazz",
+    "t": "schooler"
+   },
+   {
+    "a": "Swing",
+    "t": "schooler"
+   },
+   {
+    "a": "Line dancing",
+    "t": "schooler"
+   },
+   {
+    "a": "Square dance",
+    "t": "schooler"
+   },
+   {
+    "a": "Foxtrot",
+    "t": "schooler"
+   },
+   {
+    "a": "Cha-cha",
+    "t": "schooler"
+   },
+   {
+    "a": "Rumba",
+    "t": "schooler"
+   },
+   {
+    "a": "Polka",
+    "t": "schooler"
+   },
+   {
+    "a": "Flamenco",
+    "t": "schooler"
+   },
+   {
+    "a": "Samba",
+    "t": "schooler"
+   },
+   {
+    "a": "Quickstep",
+    "t": "schooler"
+   },
+   {
+    "a": "Twist",
+    "t": "schooler"
+   },
+   {
+    "a": "Macarena",
+    "t": "schooler"
+   },
+   {
+    "a": "Charleston",
+    "t": "schooler"
+   },
+   {
+    "a": "Disco",
+    "t": "schooler"
+   },
+   {
+    "a": "Contemporary",
+    "t": "schooler"
+   },
+   {
+    "a": "Belly dancing",
+    "t": "schooler"
+   },
+   {
+    "a": "Folk dance",
+    "t": "schooler"
+   },
+   {
+    "a": "Irish dance",
+    "t": "schooler"
+   },
+   {
+    "a": "Ballroom",
+    "t": "schooler"
+   },
+   {
+    "a": "Lindy hop",
+    "t": "schooler"
+   },
+   {
+    "a": "Jive",
+    "t": "schooler"
+   },
+   {
+    "a": "Mambo",
+    "t": "schooler"
+   },
+   {
+    "a": "Bachata",
+    "t": "schooler"
+   },
+   {
+    "a": "Merengue",
+    "t": "schooler"
+   },
+   {
+    "a": "Paso doble",
+    "t": "rare"
+   },
+   {
+    "a": "Bossa nova",
+    "t": "rare"
+   },
+   {
+    "a": "Hustle",
+    "t": "rare"
+   },
+   {
+    "a": "Electric slide",
+    "t": "rare"
+   },
+   {
+    "a": "Cha cha slide",
+    "t": "rare"
+   },
+   {
+    "a": "Conga",
+    "t": "rare"
+   },
+   {
+    "a": "Limbo",
+    "t": "rare"
+   },
+   {
+    "a": "Hula",
+    "t": "rare"
+   },
+   {
+    "a": "Haka",
+    "t": "rare"
+   },
+   {
+    "a": "Bollywood",
+    "t": "rare"
+   },
+   {
+    "a": "Bhangra",
+    "t": "rare"
+   },
+   {
+    "a": "Kathak",
+    "t": "rare"
+   },
+   {
+    "a": "Bharatanatyam",
+    "t": "rare"
+   },
+   {
+    "a": "Zumba",
+    "t": "rare"
+   },
+   {
+    "a": "Pole dancing",
+    "t": "rare"
+   },
+   {
+    "a": "Cancan",
+    "t": "rare"
+   },
+   {
+    "a": "Can-can",
+    "t": "rare"
+   },
+   {
+    "a": "Gavotte",
+    "t": "rare"
+   },
+   {
+    "a": "Minuet",
+    "t": "rare"
+   },
+   {
+    "a": "Mazurka",
+    "t": "rare"
+   },
+   {
+    "a": "Bolero",
+    "t": "rare"
+   },
+   {
+    "a": "Jig",
+    "t": "rare"
+   },
+   {
+    "a": "Hornpipe",
+    "t": "rare"
+   },
+   {
+    "a": "Highland fling",
+    "t": "rare"
+   },
+   {
+    "a": "Morris dancing",
+    "t": "rare"
+   },
+   {
+    "a": "Maypole dance",
+    "t": "rare"
+   },
+   {
+    "a": "Krumping",
+    "t": "rare"
+   },
+   {
+    "a": "Voguing",
+    "t": "rare"
+   },
+   {
+    "a": "Popping",
+    "t": "rare"
+   },
+   {
+    "a": "Locking",
+    "t": "rare"
+   },
+   {
+    "a": "Twerking",
+    "t": "rare"
+   },
+   {
+    "a": "Dabbing",
+    "t": "rare"
+   },
+   {
+    "a": "Floss",
+    "t": "rare"
+   },
+   {
+    "a": "Running man",
+    "t": "rare"
+   },
+   {
+    "a": "Sprinkler",
+    "t": "rare"
+   },
+   {
+    "a": "Robot",
+    "t": "rare"
+   },
+   {
+    "a": "Worm",
+    "t": "rare"
+   },
+   {
+    "a": "Shuffle",
+    "t": "rare"
+   },
+   {
+    "a": "Cabaret",
+    "t": "rare"
+   },
+   {
+    "a": "Burlesque",
+    "t": "rare"
+   },
+   {
+    "a": "Ceilidh",
+    "t": "rare"
+   },
+   {
+    "a": "Reel",
+    "t": "rare"
+   },
+   {
+    "a": "Kizomba",
+    "t": "rare"
+   },
+   {
+    "a": "Zouk",
+    "t": "rare"
+   },
+   {
+    "a": "Capoeira",
+    "t": "rare"
+   },
+   {
+    "a": "Lambada",
+    "t": "rare"
+   },
+   {
+    "a": "Fandango",
+    "t": "rare"
+   },
+   {
+    "a": "Jitterbug",
+    "t": "rare"
+   },
+   {
+    "a": "Mashed potato",
+    "t": "rare"
+   },
+   {
+    "a": "Watusi",
+    "t": "rare"
+   },
+   {
+    "a": "Hokey pokey",
+    "t": "rare"
+   },
+   {
+    "a": "Bunny hop",
+    "t": "rare"
+   },
+   {
+    "a": "Chicken dance",
+    "t": "rare"
+   },
+   {
+    "a": "YMCA",
+    "t": "rare"
+   },
+   {
+    "a": "Monkey",
+    "t": "rare"
+   },
+   {
+    "a": "Frug",
+    "t": "rare"
+   },
+   {
+    "a": "Locomotion",
+    "t": "rare"
+   },
+   {
+    "a": "Pony",
+    "t": "rare"
+   },
+   {
+    "a": "Hitch hike",
+    "t": "rare"
+   },
+   {
+    "a": "Gangnam Style",
+    "t": "rare"
+   },
+   {
+    "a": "Harlem Shake",
+    "t": "rare"
+   },
+   {
+    "a": "Tango argentino",
+    "t": "rare"
+   },
+   {
+    "a": "Lyrical",
+    "t": "rare"
+   },
+   {
+    "a": "Modern dance",
+    "t": "rare"
+   },
+   {
+    "a": "Acro",
+    "t": "rare"
+   },
+   {
+    "a": "Clogging",
+    "t": "rare"
+   },
+   {
+    "a": "Stepping",
+    "t": "rare"
+   },
+   {
+    "a": "Waacking",
+    "t": "rare"
+   },
+   {
+    "a": "Jookin",
+    "t": "rare"
+   },
+   {
+    "a": "Salsa casino",
+    "t": "rare"
+   },
+   {
+    "a": "Cumbia",
+    "t": "rare"
+   },
+   {
+    "a": "Tarantella",
+    "t": "rare"
+   },
+   {
+    "a": "Hora",
+    "t": "rare"
+   },
+   {
+    "a": "Kolo",
+    "t": "rare"
+   },
+   {
+    "a": "Sirtaki",
+    "t": "rare"
+   },
+   {
+    "a": "Zorba",
+    "t": "rare"
+   },
+   {
+    "a": "Cossack dance",
+    "t": "rare"
+   },
+   {
+    "a": "Hopak",
+    "t": "rare"
+   },
+   {
+    "a": "Kalinka",
+    "t": "rare"
+   },
+   {
+    "a": "Barn dance",
+    "t": "rare"
+   },
+   {
+    "a": "Lap dance",
+    "t": "rare"
+   },
+   {
+    "a": "Bharata natyam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Odissi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kuchipudi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Garba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dandiya",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lavani",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ghoomar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gopak",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kazachok",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cariñosa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dougie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Whip Nae Nae",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tutting",
+    "t": "deepcut"
+   },
+   {
+    "a": "Boogaloo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Turfing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gumboot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pantsula",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kwaito",
+    "t": "deepcut"
+   },
+   {
+    "a": "Azonto",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gwara gwara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shaku shaku",
+    "t": "deepcut"
+   },
+   {
+    "a": "Soca",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dancehall",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wining",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zumba Gold",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jerkin",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shag",
+    "t": "deepcut"
+   },
+   {
+    "a": "Balboa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Collegiate shag",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carolina shag",
+    "t": "deepcut"
+   },
+   {
+    "a": "Peabody",
+    "t": "deepcut"
+   },
+   {
+    "a": "Texas two-step",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cotton-eyed Joe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Schottische",
+    "t": "deepcut"
+   },
+   {
+    "a": "Varsouvienne",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tinikling",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-martial-art",
+  "text": "Name a martial art or combat sport",
+  "answers": [
+   {
+    "a": "Karate",
+    "t": "plankton"
+   },
+   {
+    "a": "Judo",
+    "t": "plankton"
+   },
+   {
+    "a": "Taekwondo",
+    "t": "plankton"
+   },
+   {
+    "a": "Boxing",
+    "t": "plankton"
+   },
+   {
+    "a": "Kung fu",
+    "t": "plankton"
+   },
+   {
+    "a": "Capoeira",
+    "t": "tooclever"
+   },
+   {
+    "a": "Krav Maga",
+    "t": "tooclever"
+   },
+   {
+    "a": "Jiu-jitsu",
+    "t": "schooler"
+   },
+   {
+    "a": "Wrestling",
+    "t": "schooler"
+   },
+   {
+    "a": "Muay Thai",
+    "t": "schooler"
+   },
+   {
+    "a": "Aikido",
+    "t": "schooler"
+   },
+   {
+    "a": "Kickboxing",
+    "t": "schooler"
+   },
+   {
+    "a": "Sumo",
+    "t": "schooler"
+   },
+   {
+    "a": "Fencing",
+    "t": "schooler"
+   },
+   {
+    "a": "Brazilian jiu-jitsu",
+    "t": "schooler"
+   },
+   {
+    "a": "Mixed martial arts",
+    "t": "schooler"
+   },
+   {
+    "a": "Tai chi",
+    "t": "schooler"
+   },
+   {
+    "a": "Kendo",
+    "t": "schooler"
+   },
+   {
+    "a": "Wing Chun",
+    "t": "schooler"
+   },
+   {
+    "a": "Sambo",
+    "t": "rare"
+   },
+   {
+    "a": "Hapkido",
+    "t": "rare"
+   },
+   {
+    "a": "Savate",
+    "t": "rare"
+   },
+   {
+    "a": "Jeet Kune Do",
+    "t": "rare"
+   },
+   {
+    "a": "Kenpo",
+    "t": "rare"
+   },
+   {
+    "a": "Ninjutsu",
+    "t": "rare"
+   },
+   {
+    "a": "Iaido",
+    "t": "rare"
+   },
+   {
+    "a": "Kyudo",
+    "t": "rare"
+   },
+   {
+    "a": "Escrima",
+    "t": "rare"
+   },
+   {
+    "a": "Kali",
+    "t": "rare"
+   },
+   {
+    "a": "Arnis",
+    "t": "rare"
+   },
+   {
+    "a": "Silat",
+    "t": "rare"
+   },
+   {
+    "a": "Sanda",
+    "t": "rare"
+   },
+   {
+    "a": "Shaolin kung fu",
+    "t": "rare"
+   },
+   {
+    "a": "Greco-Roman wrestling",
+    "t": "rare"
+   },
+   {
+    "a": "Freestyle wrestling",
+    "t": "rare"
+   },
+   {
+    "a": "Pankration",
+    "t": "rare"
+   },
+   {
+    "a": "Glima",
+    "t": "rare"
+   },
+   {
+    "a": "Vale tudo",
+    "t": "rare"
+   },
+   {
+    "a": "Lethwei",
+    "t": "rare"
+   },
+   {
+    "a": "Kalaripayattu",
+    "t": "rare"
+   },
+   {
+    "a": "Bojutsu",
+    "t": "rare"
+   },
+   {
+    "a": "Kobudo",
+    "t": "rare"
+   },
+   {
+    "a": "Shorinji Kempo",
+    "t": "rare"
+   },
+   {
+    "a": "Goju-ryu",
+    "t": "rare"
+   },
+   {
+    "a": "Shotokan",
+    "t": "rare"
+   },
+   {
+    "a": "Kyokushin",
+    "t": "rare"
+   },
+   {
+    "a": "Wushu",
+    "t": "rare"
+   },
+   {
+    "a": "Systema",
+    "t": "rare"
+   },
+   {
+    "a": "Eskrima",
+    "t": "rare"
+   },
+   {
+    "a": "Aiki-jujutsu",
+    "t": "rare"
+   },
+   {
+    "a": "Judo throws",
+    "t": "rare"
+   },
+   {
+    "a": "Taekkyeon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hwa rang do",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tang Soo Do",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bartitsu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bokator",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pencak silat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kuk Sool Won",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shootfighting",
+    "t": "deepcut"
+   },
+   {
+    "a": "Catch wrestling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lucha libre",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sumo wrestling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bando",
+    "t": "deepcut"
+   },
+   {
+    "a": "Banshay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Muay Boran",
+    "t": "deepcut"
+   },
+   {
+    "a": "Naginata",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kenjutsu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Battojutsu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jujutsu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shuai jiao",
+    "t": "deepcut"
+   },
+   {
+    "a": "Baguazhang",
+    "t": "deepcut"
+   },
+   {
+    "a": "Xingyiquan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hung Gar",
+    "t": "deepcut"
+   },
+   {
+    "a": "Choy Li Fut",
+    "t": "deepcut"
+   },
+   {
+    "a": "Praying mantis kung fu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Drunken boxing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Davidson-style Kajukenbo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kajukenbo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Combat sambo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pehlwani",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gatka",
+    "t": "deepcut"
+   },
+   {
+    "a": "Musti yuddha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dambe",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ssireum",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yaw-Yan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zui quan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hsing-I",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shin-kicking",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cornish wrestling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Backhold",
+    "t": "deepcut"
+   },
+   {
+    "a": "Schwingen",
+    "t": "deepcut"
+   },
+   {
+    "a": "Yağlı güreş",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kurash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Koshti",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bokh",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kokebi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bahala na",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lerdrit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kuttu varisai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dumog",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sikaran",
+    "t": "deepcut"
+   },
+   {
+    "a": "Panantukan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dambe boxing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Engolo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Laamb",
+    "t": "deepcut"
+   },
+   {
+    "a": "Evala",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nguni stick fighting",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mukna",
+    "t": "deepcut"
+   },
+   {
+    "a": "Thang-ta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sqay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Varma kalai",
+    "t": "deepcut"
+   },
+   {
+    "a": "Silambam",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vajra mushti",
+    "t": "deepcut"
+   },
+   {
+    "a": "Malla-yuddha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bataireacht",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-coffee-drink",
+  "text": "Name a coffee drink",
+  "answers": [
+   {
+    "a": "Espresso",
+    "t": "plankton"
+   },
+   {
+    "a": "Latte",
+    "t": "plankton"
+   },
+   {
+    "a": "Cappuccino",
+    "t": "plankton"
+   },
+   {
+    "a": "Americano",
+    "t": "plankton"
+   },
+   {
+    "a": "Mocha",
+    "t": "plankton"
+   },
+   {
+    "a": "Flat white",
+    "t": "tooclever"
+   },
+   {
+    "a": "Macchiato",
+    "t": "schooler"
+   },
+   {
+    "a": "Cold brew",
+    "t": "schooler"
+   },
+   {
+    "a": "Iced coffee",
+    "t": "schooler"
+   },
+   {
+    "a": "Frappuccino",
+    "t": "schooler"
+   },
+   {
+    "a": "Drip coffee",
+    "t": "schooler"
+   },
+   {
+    "a": "Black coffee",
+    "t": "schooler"
+   },
+   {
+    "a": "Decaf",
+    "t": "schooler"
+   },
+   {
+    "a": "Cortado",
+    "t": "schooler"
+   },
+   {
+    "a": "Irish coffee",
+    "t": "schooler"
+   },
+   {
+    "a": "Affogato",
+    "t": "schooler"
+   },
+   {
+    "a": "Doppio",
+    "t": "schooler"
+   },
+   {
+    "a": "Ristretto",
+    "t": "schooler"
+   },
+   {
+    "a": "Lungo",
+    "t": "schooler"
+   },
+   {
+    "a": "Breve",
+    "t": "schooler"
+   },
+   {
+    "a": "Café au lait",
+    "t": "rare"
+   },
+   {
+    "a": "Turkish coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Vienna coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Café con leche",
+    "t": "rare"
+   },
+   {
+    "a": "Nitro cold brew",
+    "t": "rare"
+   },
+   {
+    "a": "French press",
+    "t": "rare"
+   },
+   {
+    "a": "Pour-over",
+    "t": "rare"
+   },
+   {
+    "a": "Red eye",
+    "t": "rare"
+   },
+   {
+    "a": "Cafe Bombon",
+    "t": "rare"
+   },
+   {
+    "a": "Café cubano",
+    "t": "rare"
+   },
+   {
+    "a": "Cubano",
+    "t": "rare"
+   },
+   {
+    "a": "Dalgona coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Iced latte",
+    "t": "rare"
+   },
+   {
+    "a": "Vanilla latte",
+    "t": "rare"
+   },
+   {
+    "a": "Caramel macchiato",
+    "t": "rare"
+   },
+   {
+    "a": "Pumpkin spice latte",
+    "t": "rare"
+   },
+   {
+    "a": "Pumpkin spice",
+    "t": "rare"
+   },
+   {
+    "a": "Chai latte",
+    "t": "rare"
+   },
+   {
+    "a": "Long black",
+    "t": "rare"
+   },
+   {
+    "a": "Magic",
+    "t": "rare"
+   },
+   {
+    "a": "Piccolo",
+    "t": "rare"
+   },
+   {
+    "a": "Café crema",
+    "t": "rare"
+   },
+   {
+    "a": "Espresso con panna",
+    "t": "rare"
+   },
+   {
+    "a": "Espresso romano",
+    "t": "rare"
+   },
+   {
+    "a": "Frappe",
+    "t": "rare"
+   },
+   {
+    "a": "Greek coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Egg coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Cafe de olla",
+    "t": "rare"
+   },
+   {
+    "a": "Bulletproof coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Instant coffee",
+    "t": "rare"
+   },
+   {
+    "a": "Mazagran",
+    "t": "rare"
+   },
+   {
+    "a": "Gibraltar",
+    "t": "rare"
+   },
+   {
+    "a": "Antoccino",
+    "t": "rare"
+   },
+   {
+    "a": "Marochino",
+    "t": "rare"
+   },
+   {
+    "a": "Bicerin",
+    "t": "rare"
+   },
+   {
+    "a": "Cafe noisette",
+    "t": "rare"
+   },
+   {
+    "a": "Einspänner",
+    "t": "rare"
+   },
+   {
+    "a": "Melange",
+    "t": "rare"
+   },
+   {
+    "a": "Kopi luwak",
+    "t": "rare"
+   },
+   {
+    "a": "Café mocha",
+    "t": "rare"
+   },
+   {
+    "a": "Iced mocha",
+    "t": "rare"
+   },
+   {
+    "a": "White mocha",
+    "t": "rare"
+   },
+   {
+    "a": "Cafe Zorro",
+    "t": "rare"
+   },
+   {
+    "a": "Shakerato",
+    "t": "rare"
+   },
+   {
+    "a": "Eiskaffee",
+    "t": "rare"
+   },
+   {
+    "a": "Yuanyang",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kopi tubruk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kopi susu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ca phe sua da",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café bombón",
+    "t": "deepcut"
+   },
+   {
+    "a": "Corretto",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caffè sospeso",
+    "t": "deepcut"
+   },
+   {
+    "a": "Marocchino",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe Borgia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe cortadito",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café touba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Qahwa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sanka",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe Pharisäer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pharisäer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rüdesheimer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caffè leccese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Caffè d'orzo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe tinto",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café de olla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eiswein coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raf coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flat black",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mocaccino",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café brûlot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kaapi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Filter coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Frothy coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafezinho",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carajillo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe miel",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café alemán",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barraquito",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café Bombón de Valencia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café suisse",
+    "t": "deepcut"
+   },
+   {
+    "a": "Moka pot coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cezve coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ibrik",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pharisee coffee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kopi joss",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kopi gloo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Café de Cuba",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wiener Melange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mocha Valencia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe Bavarese",
+    "t": "deepcut"
+   },
+   {
+    "a": "Espresso tonic",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cafe Anselmo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kaffeost",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-winter-olympic",
+  "text": "Name a Winter Olympic sport or event",
+  "answers": [
+   {
+    "a": "Skiing",
+    "t": "plankton"
+   },
+   {
+    "a": "Figure skating",
+    "t": "plankton"
+   },
+   {
+    "a": "Ice hockey",
+    "t": "plankton"
+   },
+   {
+    "a": "Snowboarding",
+    "t": "plankton"
+   },
+   {
+    "a": "Bobsled",
+    "t": "plankton"
+   },
+   {
+    "a": "Curling",
+    "t": "tooclever"
+   },
+   {
+    "a": "Luge",
+    "t": "tooclever"
+   },
+   {
+    "a": "Speed skating",
+    "t": "schooler"
+   },
+   {
+    "a": "Slalom",
+    "t": "schooler"
+   },
+   {
+    "a": "Downhill",
+    "t": "schooler"
+   },
+   {
+    "a": "Biathlon",
+    "t": "schooler"
+   },
+   {
+    "a": "Ski jumping",
+    "t": "schooler"
+   },
+   {
+    "a": "Skeleton",
+    "t": "schooler"
+   },
+   {
+    "a": "Cross-country skiing",
+    "t": "schooler"
+   },
+   {
+    "a": "Freestyle skiing",
+    "t": "schooler"
+   },
+   {
+    "a": "Alpine skiing",
+    "t": "schooler"
+   },
+   {
+    "a": "Nordic combined",
+    "t": "schooler"
+   },
+   {
+    "a": "Short track",
+    "t": "schooler"
+   },
+   {
+    "a": "Giant slalom",
+    "t": "schooler"
+   },
+   {
+    "a": "Halfpipe",
+    "t": "schooler"
+   },
+   {
+    "a": "Moguls",
+    "t": "schooler"
+   },
+   {
+    "a": "Ice dance",
+    "t": "schooler"
+   },
+   {
+    "a": "Slopestyle",
+    "t": "schooler"
+   },
+   {
+    "a": "Super-G",
+    "t": "schooler"
+   },
+   {
+    "a": "Aerials",
+    "t": "schooler"
+   },
+   {
+    "a": "Big air",
+    "t": "schooler"
+   },
+   {
+    "a": "Ski cross",
+    "t": "rare"
+   },
+   {
+    "a": "Snowboard cross",
+    "t": "rare"
+   },
+   {
+    "a": "Parallel giant slalom",
+    "t": "rare"
+   },
+   {
+    "a": "Pairs skating",
+    "t": "rare"
+   },
+   {
+    "a": "Team pursuit",
+    "t": "rare"
+   },
+   {
+    "a": "Mass start",
+    "t": "rare"
+   },
+   {
+    "a": "Sprint",
+    "t": "rare"
+   },
+   {
+    "a": "Pursuit",
+    "t": "rare"
+   },
+   {
+    "a": "Relay",
+    "t": "rare"
+   },
+   {
+    "a": "Normal hill",
+    "t": "rare"
+   },
+   {
+    "a": "Large hill",
+    "t": "rare"
+   },
+   {
+    "a": "Combined",
+    "t": "rare"
+   },
+   {
+    "a": "Ice dancing",
+    "t": "rare"
+   },
+   {
+    "a": "Mixed doubles curling",
+    "t": "rare"
+   },
+   {
+    "a": "Two-man bobsled",
+    "t": "rare"
+   },
+   {
+    "a": "Four-man bobsled",
+    "t": "rare"
+   },
+   {
+    "a": "Monobob",
+    "t": "rare"
+   },
+   {
+    "a": "Aerial skiing",
+    "t": "rare"
+   },
+   {
+    "a": "Ski ballet",
+    "t": "rare"
+   },
+   {
+    "a": "Mass start biathlon",
+    "t": "rare"
+   },
+   {
+    "a": "Individual biathlon",
+    "t": "rare"
+   },
+   {
+    "a": "Team sprint",
+    "t": "rare"
+   },
+   {
+    "a": "Skiathlon",
+    "t": "rare"
+   },
+   {
+    "a": "Short track relay",
+    "t": "rare"
+   },
+   {
+    "a": "Men's singles",
+    "t": "rare"
+   },
+   {
+    "a": "Women's singles",
+    "t": "rare"
+   },
+   {
+    "a": "Team event",
+    "t": "rare"
+   },
+   {
+    "a": "Alpine combined",
+    "t": "rare"
+   },
+   {
+    "a": "Snowboard halfpipe",
+    "t": "rare"
+   },
+   {
+    "a": "Ski halfpipe",
+    "t": "rare"
+   },
+   {
+    "a": "Snowboard slopestyle",
+    "t": "rare"
+   },
+   {
+    "a": "Ski slopestyle",
+    "t": "rare"
+   },
+   {
+    "a": "Snowboard big air",
+    "t": "rare"
+   },
+   {
+    "a": "Ski big air",
+    "t": "rare"
+   },
+   {
+    "a": "Mixed team relay",
+    "t": "rare"
+   },
+   {
+    "a": "Ski mountaineering",
+    "t": "rare"
+   },
+   {
+    "a": "Team luge relay",
+    "t": "rare"
+   },
+   {
+    "a": "Doubles luge",
+    "t": "rare"
+   },
+   {
+    "a": "Slalom skiing",
+    "t": "rare"
+   },
+   {
+    "a": "Dual moguls",
+    "t": "rare"
+   },
+   {
+    "a": "Super combined",
+    "t": "rare"
+   },
+   {
+    "a": "Speed skiing",
+    "t": "rare"
+   },
+   {
+    "a": "Hockey",
+    "t": "rare"
+   },
+   {
+    "a": "Women's ice hockey",
+    "t": "rare"
+   },
+   {
+    "a": "Free skate",
+    "t": "rare"
+   },
+   {
+    "a": "Short program",
+    "t": "rare"
+   },
+   {
+    "a": "Synchronized skating",
+    "t": "rare"
+   },
+   {
+    "a": "Military patrol",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skikjoring",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bandy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ski flying",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dog sledding",
+    "t": "deepcut"
+   },
+   {
+    "a": "Winter pentathlon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Demonstration curling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sled dog racing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Team ski jumping",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mixed team normal hill",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ski mountaineering sprint",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skeleton mixed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice stock sport",
+    "t": "deepcut"
+   },
+   {
+    "a": "Figure skating team event",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hot dog skiing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tailgating",
+    "t": "deepcut"
+   },
+   {
+    "a": "Telemark",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wheelchair curling",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skijoring",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "every2-furniture",
+  "text": "Name a piece of furniture",
+  "answers": [
+   {
+    "a": "Chair",
+    "t": "plankton"
+   },
+   {
+    "a": "Table",
+    "t": "plankton"
+   },
+   {
+    "a": "Sofa",
+    "t": "plankton"
+   },
+   {
+    "a": "Bed",
+    "t": "plankton"
+   },
+   {
+    "a": "Desk",
+    "t": "plankton"
+   },
+   {
+    "a": "Ottoman",
+    "t": "tooclever"
+   },
+   {
+    "a": "Chaise lounge",
+    "t": "tooclever"
+   },
+   {
+    "a": "Couch",
+    "t": "schooler"
+   },
+   {
+    "a": "Bookshelf",
+    "t": "schooler"
+   },
+   {
+    "a": "Dresser",
+    "t": "schooler"
+   },
+   {
+    "a": "Wardrobe",
+    "t": "schooler"
+   },
+   {
+    "a": "Nightstand",
+    "t": "schooler"
+   },
+   {
+    "a": "Stool",
+    "t": "schooler"
+   },
+   {
+    "a": "Coffee table",
+    "t": "schooler"
+   },
+   {
+    "a": "Armchair",
+    "t": "schooler"
+   },
+   {
+    "a": "Bench",
+    "t": "schooler"
+   },
+   {
+    "a": "Cabinet",
+    "t": "schooler"
+   },
+   {
+    "a": "Recliner",
+    "t": "schooler"
+   },
+   {
+    "a": "Loveseat",
+    "t": "schooler"
+   },
+   {
+    "a": "Bunk bed",
+    "t": "schooler"
+   },
+   {
+    "a": "Futon",
+    "t": "schooler"
+   },
+   {
+    "a": "Dining table",
+    "t": "schooler"
+   },
+   {
+    "a": "Sideboard",
+    "t": "schooler"
+   },
+   {
+    "a": "Crib",
+    "t": "schooler"
+   },
+   {
+    "a": "Rocking chair",
+    "t": "schooler"
+   },
+   {
+    "a": "Filing cabinet",
+    "t": "schooler"
+   },
+   {
+    "a": "Chest of drawers",
+    "t": "schooler"
+   },
+   {
+    "a": "TV stand",
+    "t": "schooler"
+   },
+   {
+    "a": "Credenza",
+    "t": "rare"
+   },
+   {
+    "a": "Hutch",
+    "t": "rare"
+   },
+   {
+    "a": "Armoire",
+    "t": "rare"
+   },
+   {
+    "a": "Vanity",
+    "t": "rare"
+   },
+   {
+    "a": "Footstool",
+    "t": "rare"
+   },
+   {
+    "a": "Settee",
+    "t": "rare"
+   },
+   {
+    "a": "Divan",
+    "t": "rare"
+   },
+   {
+    "a": "Daybed",
+    "t": "rare"
+   },
+   {
+    "a": "Hammock",
+    "t": "rare"
+   },
+   {
+    "a": "Pouf",
+    "t": "rare"
+   },
+   {
+    "a": "Bean bag",
+    "t": "rare"
+   },
+   {
+    "a": "Hat stand",
+    "t": "rare"
+   },
+   {
+    "a": "Coat rack",
+    "t": "rare"
+   },
+   {
+    "a": "Bar stool",
+    "t": "rare"
+   },
+   {
+    "a": "Console table",
+    "t": "rare"
+   },
+   {
+    "a": "End table",
+    "t": "rare"
+   },
+   {
+    "a": "Side table",
+    "t": "rare"
+   },
+   {
+    "a": "Dressing table",
+    "t": "rare"
+   },
+   {
+    "a": "Trunk",
+    "t": "rare"
+   },
+   {
+    "a": "Chest",
+    "t": "rare"
+   },
+   {
+    "a": "Bureau",
+    "t": "rare"
+   },
+   {
+    "a": "Highchair",
+    "t": "rare"
+   },
+   {
+    "a": "Cot",
+    "t": "rare"
+   },
+   {
+    "a": "Bassinet",
+    "t": "rare"
+   },
+   {
+    "a": "Chaise",
+    "t": "rare"
+   },
+   {
+    "a": "Lounger",
+    "t": "rare"
+   },
+   {
+    "a": "Folding chair",
+    "t": "rare"
+   },
+   {
+    "a": "Sectional",
+    "t": "rare"
+   },
+   {
+    "a": "Barcaloungers",
+    "t": "rare"
+   },
+   {
+    "a": "Entertainment center",
+    "t": "rare"
+   },
+   {
+    "a": "Shoe rack",
+    "t": "rare"
+   },
+   {
+    "a": "Room divider",
+    "t": "rare"
+   },
+   {
+    "a": "Display case",
+    "t": "rare"
+   },
+   {
+    "a": "China cabinet",
+    "t": "rare"
+   },
+   {
+    "a": "Bar cart",
+    "t": "rare"
+   },
+   {
+    "a": "Kitchen island",
+    "t": "rare"
+   },
+   {
+    "a": "Pantry cabinet",
+    "t": "rare"
+   },
+   {
+    "a": "Mattress",
+    "t": "rare"
+   },
+   {
+    "a": "Headboard",
+    "t": "rare"
+   },
+   {
+    "a": "Murphy bed",
+    "t": "rare"
+   },
+   {
+    "a": "Sofa bed",
+    "t": "rare"
+   },
+   {
+    "a": "Trundle bed",
+    "t": "rare"
+   },
+   {
+    "a": "Four-poster bed",
+    "t": "rare"
+   },
+   {
+    "a": "Canopy bed",
+    "t": "rare"
+   },
+   {
+    "a": "Waterbed",
+    "t": "rare"
+   },
+   {
+    "a": "Rocker",
+    "t": "rare"
+   },
+   {
+    "a": "Glider",
+    "t": "rare"
+   },
+   {
+    "a": "Swivel chair",
+    "t": "rare"
+   },
+   {
+    "a": "Office chair",
+    "t": "rare"
+   },
+   {
+    "a": "Folding table",
+    "t": "rare"
+   },
+   {
+    "a": "Card table",
+    "t": "rare"
+   },
+   {
+    "a": "Drop-leaf table",
+    "t": "rare"
+   },
+   {
+    "a": "Gateleg table",
+    "t": "rare"
+   },
+   {
+    "a": "Nesting tables",
+    "t": "rare"
+   },
+   {
+    "a": "Writing desk",
+    "t": "rare"
+   },
+   {
+    "a": "Standing desk",
+    "t": "rare"
+   },
+   {
+    "a": "Lectern",
+    "t": "rare"
+   },
+   {
+    "a": "Bookcase",
+    "t": "rare"
+   },
+   {
+    "a": "Etagere",
+    "t": "rare"
+   },
+   {
+    "a": "Shelving unit",
+    "t": "rare"
+   },
+   {
+    "a": "Cube shelf",
+    "t": "rare"
+   },
+   {
+    "a": "Wine rack",
+    "t": "rare"
+   },
+   {
+    "a": "Magazine rack",
+    "t": "rare"
+   },
+   {
+    "a": "Umbrella stand",
+    "t": "rare"
+   },
+   {
+    "a": "Plant stand",
+    "t": "rare"
+   },
+   {
+    "a": "Piano bench",
+    "t": "rare"
+   },
+   {
+    "a": "Vanity stool",
+    "t": "rare"
+   },
+   {
+    "a": "Chesterfield",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chiffonier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Escritoire",
+    "t": "deepcut"
+   },
+   {
+    "a": "Davenport",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tallboy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lowboy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Highboy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Whatnot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wingback chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Windsor chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Morris chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Adirondack chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barcelona chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eames lounge chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Egg chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ladderback chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fainting couch",
+    "t": "deepcut"
+   },
+   {
+    "a": "Canterbury",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cheval mirror",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dumbwaiter",
+    "t": "deepcut"
+   },
+   {
+    "a": "Davenport desk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Secretary desk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rolltop desk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pedestal table",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tilt-top table",
+    "t": "deepcut"
+   },
+   {
+    "a": "Butler's tray",
+    "t": "deepcut"
+   },
+   {
+    "a": "Commode",
+    "t": "deepcut"
+   },
+   {
+    "a": "Washstand",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pier table",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tabouret",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tuffet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hassock",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sleigh bed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Platform bed",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loveseat swing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Porch swing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Papasan chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Butterfly chair",
+    "t": "deepcut"
+   },
+   {
+    "a": "Klismos",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bergère",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fauteuil",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chaise longue",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tête-à-tête",
+    "t": "deepcut"
+   },
+   {
+    "a": "Love seat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Corner cabinet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Curio cabinet",
+    "t": "deepcut"
+   },
+   {
+    "a": "Linen press",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blanket chest",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hope chest",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cedar chest",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coffer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Settle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pew",
+    "t": "deepcut"
+   },
+   {
+    "a": "Throne",
+    "t": "deepcut"
+   },
+   {
+    "a": "Girandole",
+    "t": "krillion"
+   }
+  ]
+ }
+]

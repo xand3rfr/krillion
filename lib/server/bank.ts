@@ -1,9 +1,14 @@
-import "server-only";
-import geography from "@/data/prompts/geography.json";
-import everyday from "@/data/prompts/everyday.json";
-import popculture from "@/data/prompts/popculture.json";
-import nature from "@/data/prompts/nature.json";
-import { ROUNDS_PER_DAY, isTierId, type TierId } from "@/lib/game/tiers";
+// Relative imports: this file is also bundled by Cloudflare Pages Functions.
+import geography from "../../data/prompts/geography.json";
+import everyday from "../../data/prompts/everyday.json";
+import popculture from "../../data/prompts/popculture.json";
+import nature from "../../data/prompts/nature.json";
+import geography2 from "../../data/prompts/geography-2.json";
+import everyday2 from "../../data/prompts/everyday-2.json";
+import popculture2 from "../../data/prompts/popculture-2.json";
+import nature2 from "../../data/prompts/nature-2.json";
+import type { CategoryId } from "../game/categories";
+import { ROUNDS_PER_DAY, isTierId, type TierId } from "../game/tiers";
 import { editDistance, looseKey, normalize, typoBudget } from "./match";
 
 type RawAnswer = { a: string; t: string; alias?: string[] };
@@ -13,6 +18,7 @@ export type BankAnswer = { answer: string; tier: TierId };
 export type BankPrompt = {
   id: string;
   text: string;
+  category: Exclude<CategoryId, "mixed">;
   answers: BankAnswer[];
   exact: Map<string, BankAnswer>;
   loose: Map<string, BankAnswer>;
@@ -20,7 +26,7 @@ export type BankPrompt = {
   keys: { key: string; answer: BankAnswer }[];
 };
 
-function build(raw: RawPrompt): BankPrompt {
+function build(raw: RawPrompt, category: BankPrompt["category"]): BankPrompt {
   const answers: BankAnswer[] = [];
   const exact = new Map<string, BankAnswer>();
   const loose = new Map<string, BankAnswer>();
@@ -40,15 +46,36 @@ function build(raw: RawPrompt): BankPrompt {
       }
     }
   }
-  return { id: raw.id, text: raw.text, answers, exact, loose, keys };
+  return { id: raw.id, text: raw.text, category, answers, exact, loose, keys };
 }
 
-const ALL: BankPrompt[] = (
-  [geography, everyday, popculture, nature] as unknown as RawPrompt[][]
-)
-  .flat()
-  .map(build)
-  .filter((p) => p.answers.length > 0);
+const SOURCES: [BankPrompt["category"], unknown][] = [
+  ["geography", geography],
+  ["everyday", everyday],
+  ["popculture", popculture],
+  ["nature", nature],
+  ["geography", geography2],
+  ["everyday", everyday2],
+  ["popculture", popculture2],
+  ["nature", nature2],
+];
+
+const ALL: BankPrompt[] = [];
+{
+  const seenText = new Set<string>();
+  const seenId = new Set<string>();
+  for (const [category, list] of SOURCES) {
+    for (const raw of list as RawPrompt[]) {
+      const t = normalize(raw.text);
+      if (seenText.has(t) || seenId.has(raw.id)) continue;
+      const p = build(raw, category);
+      if (!p.answers.length) continue;
+      seenText.add(t);
+      seenId.add(raw.id);
+      ALL.push(p);
+    }
+  }
+}
 
 const BY_ID = new Map(ALL.map((p) => [p.id, p]));
 
@@ -141,7 +168,15 @@ export function dailyPromptIds(dayNumber: number): string[] {
   return out;
 }
 
-export function randomPromptIds(count: number, exclude: string[]): string[] {
-  const pool = ALL.map((p) => p.id).filter((id) => !exclude.includes(id));
-  return shuffled(pool, Math.floor(Math.random() * 2 ** 31)).slice(0, count);
+/**
+ * Random prompts for unlimited: never today's daily prompts, unseen ones first.
+ * `recycled` is true when there weren't enough unseen prompts left.
+ */
+export function randomPromptIds(count: number, category: CategoryId, exclude: string[], seen: string[]) {
+  const pool = ALL.filter((p) => (category === "mixed" || p.category === category) && !exclude.includes(p.id)).map((p) => p.id);
+  const seed = () => Math.floor(Math.random() * 2 ** 31);
+  const fresh = shuffled(pool.filter((id) => !seen.includes(id)), seed());
+  const old = shuffled(pool.filter((id) => seen.includes(id)), seed());
+  const ids = [...fresh, ...old].slice(0, count);
+  return { ids, recycled: fresh.length < count };
 }
