@@ -4,7 +4,9 @@ import { dateForDayNumber, dayNumberFor, etDateString, isValidDateString } from 
 import { MAX_ANSWER_LENGTH, ROUNDS_PER_DAY, TIERS } from "../game/tiers";
 import type { AnswerSheetEntry, SubmitResponse } from "../game/types";
 import { matchAnswer } from "./bank";
-import { dailySet, isError, resolvePrompt, unlimitedSet } from "./sets";
+import { PACKS, parsePackGameKey } from "../game/packs";
+import { packDiveCount } from "./bank";
+import { dailySet, isError, packSet, resolvePrompt, unlimitedSet } from "./sets";
 import { sign, verify, type Receipt, type RevealToken } from "./sign";
 
 export type Env = { KRILLION_SECRET?: string };
@@ -41,6 +43,15 @@ export async function archive(day: string) {
     return json({ error: "That dive isn't in the archive." }, 404);
   }
   return json(dailySet(dateForDayNumber(n), "archive"));
+}
+
+export async function packs() {
+  return json(PACKS.map((p) => ({ ...p, dives: packDiveCount(p.id) })));
+}
+
+export async function packDive(pack: string, dive: string) {
+  const set = packSet(pack, Number(dive));
+  return set ? json(set) : json({ error: "That pack dive doesn't exist." }, 404);
 }
 
 export async function unlimited(req: Request, secret: string) {
@@ -104,6 +115,7 @@ export async function complete(req: Request, secret: string) {
   let game: string;
   if (mode === "unlimited" && typeof setToken === "string") game = setToken.split(".")[1];
   else if ((mode === "daily" || mode === "archive") && isValidDateString(date)) game = date;
+  else if (mode === "pack" && parsePackGameKey(date)) game = date as string;
   else return json({ error: "bad request" }, 400);
 
   const best = new Map<string, number>();

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getPlayerId, setReveal, type HistoryEntry, type Stats } from "@/lib/client/storage";
-import { buildArchiveShareText, buildShareText, buildUnlimitedShareText, withShareLink } from "@/lib/game/share";
+import { buildArchiveShareText, buildPackShareText, buildShareText, buildUnlimitedShareText, withShareLink } from "@/lib/game/share";
 import { SCORE_BANDS, TIERS, TIER_IDS, bandFor, type TierId } from "@/lib/game/tiers";
 import type { AnswerSheetEntry, DiveSet, Mode, RoundResult } from "@/lib/game/types";
 import TierIcon from "./TierIcon";
@@ -81,8 +81,18 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
         ? buildShareText(set.dayNumber, score, tiers)
         : mode === "archive"
           ? buildArchiveShareText(set.dayNumber, score, tiers)
-          : buildUnlimitedShareText(set.dayNumber, score, tiers);
-    return withShareLink(text, location.origin, mode === "archive" ? `/archive/play?day=${set.dayNumber}` : mode === "unlimited" ? "/unlimited/classic" : "");
+          : mode === "pack"
+            ? buildPackShareText(set.pack?.title ?? "Pack", set.dayNumber, score, tiers)
+            : buildUnlimitedShareText(set.dayNumber, score, tiers);
+    const path =
+      mode === "archive"
+        ? `/archive/play?day=${set.dayNumber}`
+        : mode === "unlimited"
+          ? "/unlimited/classic"
+          : mode === "pack"
+            ? `/packs/play?pack=${set.pack?.id}&dive=${set.dayNumber}`
+            : "";
+    return withShareLink(text, location.origin, path);
   };
   const copy = async () => {
     try {
@@ -97,7 +107,7 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
     } catch {}
   };
   const avg = stats.gamesPlayed ? Math.round(stats.totalScore / stats.gamesPlayed) : 0;
-  const heading = mode === "unlimited" ? `Unlimited #${set.dayNumber}` : mode === "archive" ? `Archive dive #${set.dayNumber}` : `Dive #${set.dayNumber} complete`;
+  const heading = mode === "pack" ? `${set.pack?.title} pack · dive #${set.dayNumber}` : mode === "unlimited" ? `Unlimited #${set.dayNumber}` : mode === "archive" ? `Archive dive #${set.dayNumber}` : `Dive #${set.dayNumber} complete`;
 
   return (
     <div className="results">
@@ -146,6 +156,16 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           <button className="keep-diving" onClick={onReplay}>
             DIVE AGAIN ∞
           </button>
+        ) : mode === "pack" && set.pack ? (
+          set.dayNumber < set.pack.dives ? (
+            <Link href={`/packs/play?pack=${set.pack.id}&dive=${set.dayNumber + 1}`} prefetch={false} className="keep-diving">
+              NEXT DIVE #{set.dayNumber + 1} ▼
+            </Link>
+          ) : (
+            <Link href="/packs" prefetch={false} className="keep-diving">
+              PACK COMPLETE · ALL PACKS
+            </Link>
+          )
         ) : (
           <Link href="/unlimited/classic" prefetch={false} className="keep-diving">
             KEEP DIVING ∞
@@ -159,6 +179,9 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           )}
           <Link href="/archive" prefetch={false} className="btn-quiet results-self-start">
             ARCHIVE ⟲
+          </Link>
+          <Link href="/packs" prefetch={false} className="btn-quiet results-self-start">
+            THEMED PACKS →
           </Link>
         </div>
       </div>

@@ -7,6 +7,7 @@ const LINKS = [
   { href: "/", label: "Daily dive" },
   { href: "/unlimited/classic", label: "Unlimited" },
   { href: "/archive", label: "Archive" },
+  { href: "/packs", label: "Themed packs" },
   { href: "/faq", label: "FAQ" },
 ];
 

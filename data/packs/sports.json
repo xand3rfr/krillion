@@ -1,0 +1,7604 @@
+[
+ {
+  "id": "sports-nba-teams",
+  "text": "Name an NBA team",
+  "answers": [
+   {
+    "a": "Los Angeles Lakers",
+    "t": "plankton",
+    "alias": [
+     "Lakers",
+     "LA Lakers"
+    ]
+   },
+   {
+    "a": "Chicago Bulls",
+    "t": "plankton",
+    "alias": [
+     "Bulls"
+    ]
+   },
+   {
+    "a": "Golden State Warriors",
+    "t": "plankton",
+    "alias": [
+     "Warriors"
+    ]
+   },
+   {
+    "a": "Boston Celtics",
+    "t": "plankton",
+    "alias": [
+     "Celtics"
+    ]
+   },
+   {
+    "a": "Miami Heat",
+    "t": "plankton",
+    "alias": [
+     "Heat"
+    ]
+   },
+   {
+    "a": "New York Knicks",
+    "t": "tooclever",
+    "alias": [
+     "Knicks"
+    ]
+   },
+   {
+    "a": "Brooklyn Nets",
+    "t": "schooler",
+    "alias": [
+     "Nets"
+    ]
+   },
+   {
+    "a": "Dallas Mavericks",
+    "t": "schooler",
+    "alias": [
+     "Mavericks",
+     "Mavs"
+    ]
+   },
+   {
+    "a": "Phoenix Suns",
+    "t": "schooler",
+    "alias": [
+     "Suns"
+    ]
+   },
+   {
+    "a": "Milwaukee Bucks",
+    "t": "schooler",
+    "alias": [
+     "Bucks"
+    ]
+   },
+   {
+    "a": "Philadelphia 76ers",
+    "t": "schooler",
+    "alias": [
+     "76ers",
+     "Sixers"
+    ]
+   },
+   {
+    "a": "San Antonio Spurs",
+    "t": "schooler",
+    "alias": [
+     "Spurs"
+    ]
+   },
+   {
+    "a": "Houston Rockets",
+    "t": "schooler",
+    "alias": [
+     "Rockets"
+    ]
+   },
+   {
+    "a": "Toronto Raptors",
+    "t": "schooler",
+    "alias": [
+     "Raptors"
+    ]
+   },
+   {
+    "a": "Denver Nuggets",
+    "t": "schooler",
+    "alias": [
+     "Nuggets"
+    ]
+   },
+   {
+    "a": "LA Clippers",
+    "t": "schooler",
+    "alias": [
+     "Clippers",
+     "Los Angeles Clippers"
+    ]
+   },
+   {
+    "a": "Atlanta Hawks",
+    "t": "rare",
+    "alias": [
+     "Hawks"
+    ]
+   },
+   {
+    "a": "Cleveland Cavaliers",
+    "t": "rare",
+    "alias": [
+     "Cavaliers",
+     "Cavs"
+    ]
+   },
+   {
+    "a": "Oklahoma City Thunder",
+    "t": "rare",
+    "alias": [
+     "Thunder",
+     "OKC"
+    ]
+   },
+   {
+    "a": "Utah Jazz",
+    "t": "rare",
+    "alias": [
+     "Jazz"
+    ]
+   },
+   {
+    "a": "Portland Trail Blazers",
+    "t": "rare",
+    "alias": [
+     "Trail Blazers",
+     "Blazers"
+    ]
+   },
+   {
+    "a": "Sacramento Kings",
+    "t": "rare",
+    "alias": [
+     "Kings"
+    ]
+   },
+   {
+    "a": "Indiana Pacers",
+    "t": "rare",
+    "alias": [
+     "Pacers"
+    ]
+   },
+   {
+    "a": "Detroit Pistons",
+    "t": "rare",
+    "alias": [
+     "Pistons"
+    ]
+   },
+   {
+    "a": "Orlando Magic",
+    "t": "rare",
+    "alias": [
+     "Magic"
+    ]
+   },
+   {
+    "a": "Washington Wizards",
+    "t": "rare",
+    "alias": [
+     "Wizards"
+    ]
+   },
+   {
+    "a": "Charlotte Hornets",
+    "t": "deepcut",
+    "alias": [
+     "Hornets"
+    ]
+   },
+   {
+    "a": "Memphis Grizzlies",
+    "t": "deepcut",
+    "alias": [
+     "Grizzlies"
+    ]
+   },
+   {
+    "a": "Minnesota Timberwolves",
+    "t": "deepcut",
+    "alias": [
+     "Timberwolves",
+     "Wolves",
+     "T-Wolves"
+    ]
+   },
+   {
+    "a": "New Orleans Pelicans",
+    "t": "krillion",
+    "alias": [
+     "Pelicans"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-f1-champions",
+  "text": "Name a Formula 1 World Drivers' Champion (through 2024)",
+  "answers": [
+   {
+    "a": "Lewis Hamilton",
+    "t": "plankton",
+    "alias": [
+     "Hamilton"
+    ]
+   },
+   {
+    "a": "Michael Schumacher",
+    "t": "plankton",
+    "alias": [
+     "Schumacher"
+    ]
+   },
+   {
+    "a": "Max Verstappen",
+    "t": "plankton",
+    "alias": [
+     "Verstappen"
+    ]
+   },
+   {
+    "a": "Ayrton Senna",
+    "t": "plankton",
+    "alias": [
+     "Senna"
+    ]
+   },
+   {
+    "a": "Sebastian Vettel",
+    "t": "plankton",
+    "alias": [
+     "Vettel"
+    ]
+   },
+   {
+    "a": "Fernando Alonso",
+    "t": "plankton",
+    "alias": [
+     "Alonso"
+    ]
+   },
+   {
+    "a": "Niki Lauda",
+    "t": "schooler",
+    "alias": [
+     "Lauda"
+    ]
+   },
+   {
+    "a": "Alain Prost",
+    "t": "schooler",
+    "alias": [
+     "Prost"
+    ]
+   },
+   {
+    "a": "Jackie Stewart",
+    "t": "schooler"
+   },
+   {
+    "a": "Juan Manuel Fangio",
+    "t": "schooler",
+    "alias": [
+     "Fangio"
+    ]
+   },
+   {
+    "a": "Kimi Räikkönen",
+    "t": "schooler",
+    "alias": [
+     "Kimi Raikkonen",
+     "Raikkonen",
+     "Kimi"
+    ]
+   },
+   {
+    "a": "Jenson Button",
+    "t": "schooler",
+    "alias": [
+     "Button"
+    ]
+   },
+   {
+    "a": "Nigel Mansell",
+    "t": "schooler",
+    "alias": [
+     "Mansell"
+    ]
+   },
+   {
+    "a": "Nelson Piquet",
+    "t": "schooler",
+    "alias": [
+     "Piquet"
+    ]
+   },
+   {
+    "a": "Jim Clark",
+    "t": "schooler"
+   },
+   {
+    "a": "Damon Hill",
+    "t": "rare"
+   },
+   {
+    "a": "Mika Häkkinen",
+    "t": "rare",
+    "alias": [
+     "Mika Hakkinen",
+     "Hakkinen"
+    ]
+   },
+   {
+    "a": "Nico Rosberg",
+    "t": "rare"
+   },
+   {
+    "a": "James Hunt",
+    "t": "rare",
+    "alias": [
+     "Hunt"
+    ]
+   },
+   {
+    "a": "Emerson Fittipaldi",
+    "t": "rare",
+    "alias": [
+     "Fittipaldi"
+    ]
+   },
+   {
+    "a": "Jacques Villeneuve",
+    "t": "rare"
+   },
+   {
+    "a": "Jack Brabham",
+    "t": "rare",
+    "alias": [
+     "Brabham"
+    ]
+   },
+   {
+    "a": "Graham Hill",
+    "t": "rare"
+   },
+   {
+    "a": "Mario Andretti",
+    "t": "rare",
+    "alias": [
+     "Andretti"
+    ]
+   },
+   {
+    "a": "Keke Rosberg",
+    "t": "rare"
+   },
+   {
+    "a": "Alan Jones",
+    "t": "rare"
+   },
+   {
+    "a": "Jody Scheckter",
+    "t": "rare",
+    "alias": [
+     "Scheckter"
+    ]
+   },
+   {
+    "a": "Mike Hawthorn",
+    "t": "deepcut",
+    "alias": [
+     "Hawthorn"
+    ]
+   },
+   {
+    "a": "John Surtees",
+    "t": "deepcut",
+    "alias": [
+     "Surtees"
+    ]
+   },
+   {
+    "a": "Jochen Rindt",
+    "t": "deepcut",
+    "alias": [
+     "Rindt"
+    ]
+   },
+   {
+    "a": "Denny Hulme",
+    "t": "deepcut",
+    "alias": [
+     "Hulme"
+    ]
+   },
+   {
+    "a": "Phil Hill",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alberto Ascari",
+    "t": "deepcut",
+    "alias": [
+     "Ascari"
+    ]
+   },
+   {
+    "a": "Giuseppe Farina",
+    "t": "krillion",
+    "alias": [
+     "Nino Farina",
+     "Farina"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-cricket-dismissals",
+  "text": "Name a way to get out in cricket",
+  "answers": [
+   {
+    "a": "Bowled",
+    "t": "plankton"
+   },
+   {
+    "a": "Caught",
+    "t": "plankton"
+   },
+   {
+    "a": "LBW",
+    "t": "plankton",
+    "alias": [
+     "Leg Before Wicket",
+     "Leg Before"
+    ]
+   },
+   {
+    "a": "Run out",
+    "t": "plankton"
+   },
+   {
+    "a": "Stumped",
+    "t": "plankton"
+   },
+   {
+    "a": "Hit wicket",
+    "t": "schooler"
+   },
+   {
+    "a": "Obstructing the field",
+    "t": "rare"
+   },
+   {
+    "a": "Timed out",
+    "t": "rare"
+   },
+   {
+    "a": "Handled the ball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Retired out",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hit the ball twice",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-golf-clubs",
+  "text": "Name a type of golf club",
+  "answers": [
+   {
+    "a": "Driver",
+    "t": "plankton"
+   },
+   {
+    "a": "Putter",
+    "t": "plankton"
+   },
+   {
+    "a": "Wedge",
+    "t": "plankton"
+   },
+   {
+    "a": "Sand wedge",
+    "t": "plankton"
+   },
+   {
+    "a": "Iron",
+    "t": "plankton"
+   },
+   {
+    "a": "Pitching wedge",
+    "t": "plankton"
+   },
+   {
+    "a": "Nine iron",
+    "t": "tooclever",
+    "alias": [
+     "9 iron",
+     "9-iron"
+    ]
+   },
+   {
+    "a": "Lob wedge",
+    "t": "schooler"
+   },
+   {
+    "a": "Gap wedge",
+    "t": "schooler"
+   },
+   {
+    "a": "3-wood",
+    "t": "schooler",
+    "alias": [
+     "Three wood",
+     "3 wood"
+    ]
+   },
+   {
+    "a": "Hybrid",
+    "t": "schooler",
+    "alias": [
+     "Rescue"
+    ]
+   },
+   {
+    "a": "Fairway wood",
+    "t": "schooler"
+   },
+   {
+    "a": "Seven iron",
+    "t": "schooler",
+    "alias": [
+     "7 iron",
+     "7-iron"
+    ]
+   },
+   {
+    "a": "Five iron",
+    "t": "schooler",
+    "alias": [
+     "5 iron",
+     "5-iron"
+    ]
+   },
+   {
+    "a": "Long iron",
+    "t": "schooler"
+   },
+   {
+    "a": "Mid iron",
+    "t": "schooler"
+   },
+   {
+    "a": "Short iron",
+    "t": "schooler"
+   },
+   {
+    "a": "Mashie",
+    "t": "rare"
+   },
+   {
+    "a": "Niblick",
+    "t": "rare"
+   },
+   {
+    "a": "Spoon",
+    "t": "rare"
+   },
+   {
+    "a": "Brassie",
+    "t": "rare"
+   },
+   {
+    "a": "Cleek",
+    "t": "rare"
+   },
+   {
+    "a": "One iron",
+    "t": "rare",
+    "alias": [
+     "1 iron",
+     "1-iron"
+    ]
+   },
+   {
+    "a": "Two iron",
+    "t": "rare",
+    "alias": [
+     "2 iron",
+     "2-iron"
+    ]
+   },
+   {
+    "a": "Utility iron",
+    "t": "rare"
+   },
+   {
+    "a": "Chipper",
+    "t": "rare"
+   },
+   {
+    "a": "Approach wedge",
+    "t": "rare"
+   },
+   {
+    "a": "Five wood",
+    "t": "rare",
+    "alias": [
+     "5-wood",
+     "5 wood"
+    ]
+   },
+   {
+    "a": "Mashie niblick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jigger",
+    "t": "deepcut"
+   },
+   {
+    "a": "Driving iron",
+    "t": "deepcut"
+   },
+   {
+    "a": "Blaster",
+    "t": "deepcut"
+   },
+   {
+    "a": "Baffy",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-premier-league-clubs",
+  "text": "Name a Premier League club (2024-25 season)",
+  "answers": [
+   {
+    "a": "Manchester United",
+    "t": "plankton",
+    "alias": [
+     "Man Utd",
+     "Man United",
+     "Manchester Utd"
+    ]
+   },
+   {
+    "a": "Liverpool",
+    "t": "plankton"
+   },
+   {
+    "a": "Arsenal",
+    "t": "plankton"
+   },
+   {
+    "a": "Chelsea",
+    "t": "plankton"
+   },
+   {
+    "a": "Manchester City",
+    "t": "plankton",
+    "alias": [
+     "Man City"
+    ]
+   },
+   {
+    "a": "Tottenham Hotspur",
+    "t": "tooclever",
+    "alias": [
+     "Tottenham",
+     "Spurs"
+    ]
+   },
+   {
+    "a": "Newcastle United",
+    "t": "schooler",
+    "alias": [
+     "Newcastle"
+    ]
+   },
+   {
+    "a": "West Ham United",
+    "t": "schooler",
+    "alias": [
+     "West Ham"
+    ]
+   },
+   {
+    "a": "Everton",
+    "t": "schooler"
+   },
+   {
+    "a": "Aston Villa",
+    "t": "schooler",
+    "alias": [
+     "Villa"
+    ]
+   },
+   {
+    "a": "Leicester City",
+    "t": "schooler",
+    "alias": [
+     "Leicester"
+    ]
+   },
+   {
+    "a": "Brighton & Hove Albion",
+    "t": "rare",
+    "alias": [
+     "Brighton",
+     "Brighton and Hove Albion"
+    ]
+   },
+   {
+    "a": "Crystal Palace",
+    "t": "rare",
+    "alias": [
+     "Palace"
+    ]
+   },
+   {
+    "a": "Fulham",
+    "t": "rare"
+   },
+   {
+    "a": "Wolverhampton Wanderers",
+    "t": "rare",
+    "alias": [
+     "Wolves",
+     "Wolverhampton"
+    ]
+   },
+   {
+    "a": "Southampton",
+    "t": "rare",
+    "alias": [
+     "Saints"
+    ]
+   },
+   {
+    "a": "Nottingham Forest",
+    "t": "rare",
+    "alias": [
+     "Forest"
+    ]
+   },
+   {
+    "a": "Brentford",
+    "t": "deepcut"
+   },
+   {
+    "a": "AFC Bournemouth",
+    "t": "deepcut",
+    "alias": [
+     "Bournemouth"
+    ]
+   },
+   {
+    "a": "Ipswich Town",
+    "t": "krillion",
+    "alias": [
+     "Ipswich"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-over-net",
+  "text": "Name a sport played across a net",
+  "answers": [
+   {
+    "a": "Tennis",
+    "t": "plankton"
+   },
+   {
+    "a": "Volleyball",
+    "t": "plankton"
+   },
+   {
+    "a": "Badminton",
+    "t": "plankton"
+   },
+   {
+    "a": "Table tennis",
+    "t": "plankton",
+    "alias": [
+     "Ping pong"
+    ]
+   },
+   {
+    "a": "Pickleball",
+    "t": "plankton"
+   },
+   {
+    "a": "Beach volleyball",
+    "t": "plankton"
+   },
+   {
+    "a": "Padel",
+    "t": "schooler"
+   },
+   {
+    "a": "Paddle tennis",
+    "t": "schooler"
+   },
+   {
+    "a": "Sitting volleyball",
+    "t": "schooler"
+   },
+   {
+    "a": "Wheelchair tennis",
+    "t": "schooler"
+   },
+   {
+    "a": "Soft tennis",
+    "t": "schooler"
+   },
+   {
+    "a": "Real tennis",
+    "t": "schooler",
+    "alias": [
+     "Royal tennis"
+    ]
+   },
+   {
+    "a": "Sepak takraw",
+    "t": "rare",
+    "alias": [
+     "Kick volleyball"
+    ]
+   },
+   {
+    "a": "Footvolley",
+    "t": "rare"
+   },
+   {
+    "a": "Teqball",
+    "t": "rare"
+   },
+   {
+    "a": "Platform tennis",
+    "t": "rare"
+   },
+   {
+    "a": "Fistball",
+    "t": "rare"
+   },
+   {
+    "a": "Racketlon",
+    "t": "rare"
+   },
+   {
+    "a": "Futnet",
+    "t": "rare"
+   },
+   {
+    "a": "Newcomb ball",
+    "t": "rare"
+   },
+   {
+    "a": "Shuttle kicking",
+    "t": "rare",
+    "alias": [
+     "Jianzi"
+    ]
+   },
+   {
+    "a": "Soccer tennis",
+    "t": "rare"
+   },
+   {
+    "a": "Tamburello",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kin-ball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Para table tennis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Deck tennis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wallyball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jokari",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beach tennis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bossaball",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-mlb-pitches",
+  "text": "Name a baseball pitch",
+  "answers": [
+   {
+    "a": "Fastball",
+    "t": "plankton"
+   },
+   {
+    "a": "Curveball",
+    "t": "plankton"
+   },
+   {
+    "a": "Slider",
+    "t": "plankton"
+   },
+   {
+    "a": "Changeup",
+    "t": "plankton",
+    "alias": [
+     "Change-up"
+    ]
+   },
+   {
+    "a": "Knuckleball",
+    "t": "plankton"
+   },
+   {
+    "a": "Splitter",
+    "t": "schooler",
+    "alias": [
+     "Split-finger fastball"
+    ]
+   },
+   {
+    "a": "Sinker",
+    "t": "schooler"
+   },
+   {
+    "a": "Cutter",
+    "t": "schooler",
+    "alias": [
+     "Cut fastball"
+    ]
+   },
+   {
+    "a": "Screwball",
+    "t": "schooler"
+   },
+   {
+    "a": "Forkball",
+    "t": "schooler"
+   },
+   {
+    "a": "Two-seam fastball",
+    "t": "schooler",
+    "alias": [
+     "Two-seamer"
+    ]
+   },
+   {
+    "a": "Four-seam fastball",
+    "t": "schooler",
+    "alias": [
+     "Four-seamer"
+    ]
+   },
+   {
+    "a": "Slurve",
+    "t": "rare"
+   },
+   {
+    "a": "Eephus",
+    "t": "rare"
+   },
+   {
+    "a": "Spitball",
+    "t": "rare"
+   },
+   {
+    "a": "Palmball",
+    "t": "rare"
+   },
+   {
+    "a": "Knuckle curve",
+    "t": "rare"
+   },
+   {
+    "a": "Sweeper",
+    "t": "rare"
+   },
+   {
+    "a": "Circle change",
+    "t": "rare"
+   },
+   {
+    "a": "Vulcan changeup",
+    "t": "rare"
+   },
+   {
+    "a": "Splinker",
+    "t": "rare"
+   },
+   {
+    "a": "Shuuto",
+    "t": "rare"
+   },
+   {
+    "a": "Slow curve",
+    "t": "rare"
+   },
+   {
+    "a": "12-6 curveball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hesitation pitch",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gyroball",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-nfl-teams",
+  "text": "Name an NFL team",
+  "answers": [
+   {
+    "a": "Dallas Cowboys",
+    "t": "plankton",
+    "alias": [
+     "Cowboys"
+    ]
+   },
+   {
+    "a": "New England Patriots",
+    "t": "plankton",
+    "alias": [
+     "Patriots"
+    ]
+   },
+   {
+    "a": "Green Bay Packers",
+    "t": "plankton",
+    "alias": [
+     "Packers"
+    ]
+   },
+   {
+    "a": "Kansas City Chiefs",
+    "t": "plankton",
+    "alias": [
+     "Chiefs"
+    ]
+   },
+   {
+    "a": "Pittsburgh Steelers",
+    "t": "plankton",
+    "alias": [
+     "Steelers"
+    ]
+   },
+   {
+    "a": "San Francisco 49ers",
+    "t": "schooler",
+    "alias": [
+     "49ers",
+     "Niners"
+    ]
+   },
+   {
+    "a": "New York Giants",
+    "t": "schooler"
+   },
+   {
+    "a": "Chicago Bears",
+    "t": "schooler",
+    "alias": [
+     "Bears"
+    ]
+   },
+   {
+    "a": "Philadelphia Eagles",
+    "t": "schooler",
+    "alias": [
+     "Eagles"
+    ]
+   },
+   {
+    "a": "Miami Dolphins",
+    "t": "schooler",
+    "alias": [
+     "Dolphins"
+    ]
+   },
+   {
+    "a": "Denver Broncos",
+    "t": "schooler",
+    "alias": [
+     "Broncos"
+    ]
+   },
+   {
+    "a": "Seattle Seahawks",
+    "t": "schooler",
+    "alias": [
+     "Seahawks"
+    ]
+   },
+   {
+    "a": "Las Vegas Raiders",
+    "t": "schooler",
+    "alias": [
+     "Raiders",
+     "Oakland Raiders"
+    ]
+   },
+   {
+    "a": "Baltimore Ravens",
+    "t": "schooler",
+    "alias": [
+     "Ravens"
+    ]
+   },
+   {
+    "a": "Los Angeles Rams",
+    "t": "schooler",
+    "alias": [
+     "Rams"
+    ]
+   },
+   {
+    "a": "New York Jets",
+    "t": "rare",
+    "alias": [
+     "Jets"
+    ]
+   },
+   {
+    "a": "Buffalo Bills",
+    "t": "rare",
+    "alias": [
+     "Bills"
+    ]
+   },
+   {
+    "a": "Cleveland Browns",
+    "t": "rare",
+    "alias": [
+     "Browns"
+    ]
+   },
+   {
+    "a": "Cincinnati Bengals",
+    "t": "rare",
+    "alias": [
+     "Bengals"
+    ]
+   },
+   {
+    "a": "Detroit Lions",
+    "t": "rare",
+    "alias": [
+     "Lions"
+    ]
+   },
+   {
+    "a": "Minnesota Vikings",
+    "t": "rare",
+    "alias": [
+     "Vikings"
+    ]
+   },
+   {
+    "a": "Tampa Bay Buccaneers",
+    "t": "rare",
+    "alias": [
+     "Buccaneers",
+     "Bucs"
+    ]
+   },
+   {
+    "a": "Los Angeles Chargers",
+    "t": "rare",
+    "alias": [
+     "Chargers"
+    ]
+   },
+   {
+    "a": "New Orleans Saints",
+    "t": "rare",
+    "alias": [
+     "Saints"
+    ]
+   },
+   {
+    "a": "Indianapolis Colts",
+    "t": "rare",
+    "alias": [
+     "Colts"
+    ]
+   },
+   {
+    "a": "Washington Commanders",
+    "t": "rare",
+    "alias": [
+     "Commanders",
+     "Washington Redskins"
+    ]
+   },
+   {
+    "a": "Atlanta Falcons",
+    "t": "rare",
+    "alias": [
+     "Falcons"
+    ]
+   },
+   {
+    "a": "Houston Texans",
+    "t": "rare",
+    "alias": [
+     "Texans"
+    ]
+   },
+   {
+    "a": "Carolina Panthers",
+    "t": "deepcut",
+    "alias": [
+     "Panthers"
+    ]
+   },
+   {
+    "a": "Tennessee Titans",
+    "t": "deepcut",
+    "alias": [
+     "Titans"
+    ]
+   },
+   {
+    "a": "Jacksonville Jaguars",
+    "t": "deepcut",
+    "alias": [
+     "Jaguars",
+     "Jags"
+    ]
+   },
+   {
+    "a": "Arizona Cardinals",
+    "t": "krillion",
+    "alias": [
+     "Cardinals"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-tennis-men-slam",
+  "text": "Name a men's tennis Grand Slam singles champion (since 1990)",
+  "answers": [
+   {
+    "a": "Roger Federer",
+    "t": "plankton",
+    "alias": [
+     "Federer"
+    ]
+   },
+   {
+    "a": "Rafael Nadal",
+    "t": "plankton",
+    "alias": [
+     "Nadal"
+    ]
+   },
+   {
+    "a": "Novak Djokovic",
+    "t": "plankton",
+    "alias": [
+     "Djokovic"
+    ]
+   },
+   {
+    "a": "Andre Agassi",
+    "t": "plankton",
+    "alias": [
+     "Agassi"
+    ]
+   },
+   {
+    "a": "Pete Sampras",
+    "t": "plankton",
+    "alias": [
+     "Sampras"
+    ]
+   },
+   {
+    "a": "Andy Murray",
+    "t": "plankton",
+    "alias": [
+     "Murray"
+    ]
+   },
+   {
+    "a": "Carlos Alcaraz",
+    "t": "schooler",
+    "alias": [
+     "Alcaraz"
+    ]
+   },
+   {
+    "a": "Jannik Sinner",
+    "t": "schooler",
+    "alias": [
+     "Sinner"
+    ]
+   },
+   {
+    "a": "Stefan Edberg",
+    "t": "schooler",
+    "alias": [
+     "Edberg"
+    ]
+   },
+   {
+    "a": "Boris Becker",
+    "t": "schooler",
+    "alias": [
+     "Becker"
+    ]
+   },
+   {
+    "a": "Stan Wawrinka",
+    "t": "schooler",
+    "alias": [
+     "Wawrinka"
+    ]
+   },
+   {
+    "a": "Lleyton Hewitt",
+    "t": "schooler",
+    "alias": [
+     "Hewitt"
+    ]
+   },
+   {
+    "a": "Andy Roddick",
+    "t": "schooler",
+    "alias": [
+     "Roddick"
+    ]
+   },
+   {
+    "a": "Daniil Medvedev",
+    "t": "schooler",
+    "alias": [
+     "Medvedev"
+    ]
+   },
+   {
+    "a": "Dominic Thiem",
+    "t": "schooler",
+    "alias": [
+     "Thiem"
+    ]
+   },
+   {
+    "a": "Marin Čilić",
+    "t": "schooler",
+    "alias": [
+     "Marin Cilic",
+     "Cilic"
+    ]
+   },
+   {
+    "a": "Juan Martín del Potro",
+    "t": "rare",
+    "alias": [
+     "Juan Martin del Potro",
+     "Del Potro"
+    ]
+   },
+   {
+    "a": "Marat Safin",
+    "t": "rare",
+    "alias": [
+     "Safin"
+    ]
+   },
+   {
+    "a": "Goran Ivanišević",
+    "t": "rare",
+    "alias": [
+     "Goran Ivanisevic",
+     "Ivanisevic"
+    ]
+   },
+   {
+    "a": "Gustavo Kuerten",
+    "t": "rare",
+    "alias": [
+     "Kuerten"
+    ]
+   },
+   {
+    "a": "Jim Courier",
+    "t": "rare",
+    "alias": [
+     "Courier"
+    ]
+   },
+   {
+    "a": "Michael Chang",
+    "t": "rare",
+    "alias": [
+     "Chang"
+    ]
+   },
+   {
+    "a": "Pat Rafter",
+    "t": "rare",
+    "alias": [
+     "Rafter"
+    ]
+   },
+   {
+    "a": "Ivan Lendl",
+    "t": "rare",
+    "alias": [
+     "Lendl"
+    ]
+   },
+   {
+    "a": "Yevgeny Kafelnikov",
+    "t": "rare",
+    "alias": [
+     "Kafelnikov"
+    ]
+   },
+   {
+    "a": "Michael Stich",
+    "t": "rare",
+    "alias": [
+     "Stich"
+    ]
+   },
+   {
+    "a": "Thomas Johansson",
+    "t": "rare",
+    "alias": [
+     "Johansson"
+    ]
+   },
+   {
+    "a": "Carlos Moyá",
+    "t": "rare",
+    "alias": [
+     "Carlos Moya",
+     "Moya"
+    ]
+   },
+   {
+    "a": "Richard Krajicek",
+    "t": "rare",
+    "alias": [
+     "Krajicek"
+    ]
+   },
+   {
+    "a": "Thomas Muster",
+    "t": "rare",
+    "alias": [
+     "Muster"
+    ]
+   },
+   {
+    "a": "Sergi Bruguera",
+    "t": "deepcut",
+    "alias": [
+     "Bruguera"
+    ]
+   },
+   {
+    "a": "Petr Korda",
+    "t": "deepcut",
+    "alias": [
+     "Korda"
+    ]
+   },
+   {
+    "a": "Andrés Gómez",
+    "t": "deepcut",
+    "alias": [
+     "Andres Gomez"
+    ]
+   },
+   {
+    "a": "Albert Costa",
+    "t": "deepcut"
+   },
+   {
+    "a": "Juan Carlos Ferrero",
+    "t": "deepcut",
+    "alias": [
+     "Ferrero"
+    ]
+   },
+   {
+    "a": "Gastón Gaudio",
+    "t": "krillion",
+    "alias": [
+     "Gaston Gaudio",
+     "Gaudio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-hockey-terms",
+  "text": "Name an ice hockey term",
+  "answers": [
+   {
+    "a": "Slap shot",
+    "t": "plankton",
+    "alias": [
+     "Slapshot"
+    ]
+   },
+   {
+    "a": "Hat trick",
+    "t": "plankton"
+   },
+   {
+    "a": "Power play",
+    "t": "plankton"
+   },
+   {
+    "a": "Face-off",
+    "t": "plankton",
+    "alias": [
+     "Faceoff"
+    ]
+   },
+   {
+    "a": "Icing",
+    "t": "plankton"
+   },
+   {
+    "a": "Puck",
+    "t": "plankton"
+   },
+   {
+    "a": "Body check",
+    "t": "tooclever",
+    "alias": [
+     "Check"
+    ]
+   },
+   {
+    "a": "Offside",
+    "t": "schooler"
+   },
+   {
+    "a": "Penalty box",
+    "t": "schooler",
+    "alias": [
+     "Sin bin"
+    ]
+   },
+   {
+    "a": "Breakaway",
+    "t": "schooler"
+   },
+   {
+    "a": "Empty net",
+    "t": "schooler"
+   },
+   {
+    "a": "Blue line",
+    "t": "schooler"
+   },
+   {
+    "a": "Crease",
+    "t": "schooler"
+   },
+   {
+    "a": "Penalty kill",
+    "t": "schooler"
+   },
+   {
+    "a": "Shootout",
+    "t": "schooler"
+   },
+   {
+    "a": "One-timer",
+    "t": "schooler"
+   },
+   {
+    "a": "Wrist shot",
+    "t": "schooler"
+   },
+   {
+    "a": "Hip check",
+    "t": "schooler"
+   },
+   {
+    "a": "Zamboni",
+    "t": "schooler"
+   },
+   {
+    "a": "Deke",
+    "t": "rare"
+   },
+   {
+    "a": "Five-hole",
+    "t": "rare",
+    "alias": [
+     "Five hole"
+    ]
+   },
+   {
+    "a": "Top shelf",
+    "t": "rare"
+   },
+   {
+    "a": "Forecheck",
+    "t": "rare"
+   },
+   {
+    "a": "Backcheck",
+    "t": "rare"
+   },
+   {
+    "a": "Neutral zone",
+    "t": "rare"
+   },
+   {
+    "a": "High sticking",
+    "t": "rare"
+   },
+   {
+    "a": "Cross-checking",
+    "t": "rare"
+   },
+   {
+    "a": "Hooking",
+    "t": "rare"
+   },
+   {
+    "a": "Slashing",
+    "t": "rare"
+   },
+   {
+    "a": "Boards",
+    "t": "rare"
+   },
+   {
+    "a": "Snap shot",
+    "t": "rare"
+   },
+   {
+    "a": "Backhand",
+    "t": "rare"
+   },
+   {
+    "a": "Line change",
+    "t": "rare"
+   },
+   {
+    "a": "Pulling the goalie",
+    "t": "rare"
+   },
+   {
+    "a": "Natural hat trick",
+    "t": "rare"
+   },
+   {
+    "a": "Overtime",
+    "t": "rare"
+   },
+   {
+    "a": "Assist",
+    "t": "rare"
+   },
+   {
+    "a": "Enforcer",
+    "t": "rare"
+   },
+   {
+    "a": "Sniper",
+    "t": "rare"
+   },
+   {
+    "a": "Dump and chase",
+    "t": "rare"
+   },
+   {
+    "a": "Light the lamp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Saucer pass",
+    "t": "deepcut"
+   },
+   {
+    "a": "Biscuit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chiclets",
+    "t": "deepcut"
+   },
+   {
+    "a": "Poke check",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dangle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cherry picking",
+    "t": "deepcut"
+   },
+   {
+    "a": "Trap",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cycle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Roughing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tripping",
+    "t": "deepcut"
+   },
+   {
+    "a": "Interference",
+    "t": "deepcut"
+   },
+   {
+    "a": "Delay of game",
+    "t": "deepcut"
+   },
+   {
+    "a": "Too many men",
+    "t": "deepcut"
+   },
+   {
+    "a": "Neutral zone trap",
+    "t": "deepcut"
+   },
+   {
+    "a": "Beauty",
+    "t": "deepcut"
+   },
+   {
+    "a": "Barn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Celly",
+    "t": "deepcut"
+   },
+   {
+    "a": "Apple",
+    "t": "deepcut"
+   },
+   {
+    "a": "Twig",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sauce",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bar down",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gordie Howe hat trick",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-rugby-positions",
+  "text": "Name a rugby union position",
+  "answers": [
+   {
+    "a": "Prop",
+    "t": "plankton"
+   },
+   {
+    "a": "Hooker",
+    "t": "plankton"
+   },
+   {
+    "a": "Fly-half",
+    "t": "plankton",
+    "alias": [
+     "Fly half",
+     "Flyhalf"
+    ]
+   },
+   {
+    "a": "Scrum-half",
+    "t": "plankton",
+    "alias": [
+     "Scrum half"
+    ]
+   },
+   {
+    "a": "Wing",
+    "t": "plankton",
+    "alias": [
+     "Winger"
+    ]
+   },
+   {
+    "a": "Fullback",
+    "t": "plankton",
+    "alias": [
+     "Full-back"
+    ]
+   },
+   {
+    "a": "Lock",
+    "t": "tooclever"
+   },
+   {
+    "a": "Flanker",
+    "t": "schooler"
+   },
+   {
+    "a": "Number eight",
+    "t": "schooler",
+    "alias": [
+     "No. 8",
+     "Number 8"
+    ]
+   },
+   {
+    "a": "Centre",
+    "t": "schooler",
+    "alias": [
+     "Center"
+    ]
+   },
+   {
+    "a": "Loosehead prop",
+    "t": "schooler"
+   },
+   {
+    "a": "Tighthead prop",
+    "t": "schooler"
+   },
+   {
+    "a": "Second row",
+    "t": "schooler"
+   },
+   {
+    "a": "Back row",
+    "t": "schooler"
+   },
+   {
+    "a": "Front row",
+    "t": "schooler"
+   },
+   {
+    "a": "Openside flanker",
+    "t": "rare",
+    "alias": [
+     "Openside"
+    ]
+   },
+   {
+    "a": "Blindside flanker",
+    "t": "rare",
+    "alias": [
+     "Blindside"
+    ]
+   },
+   {
+    "a": "Outside centre",
+    "t": "rare"
+   },
+   {
+    "a": "Inside centre",
+    "t": "rare"
+   },
+   {
+    "a": "Stand-off",
+    "t": "rare",
+    "alias": [
+     "Standoff"
+    ]
+   },
+   {
+    "a": "Utility back",
+    "t": "rare"
+   },
+   {
+    "a": "Wing forward",
+    "t": "rare"
+   },
+   {
+    "a": "Loose forward",
+    "t": "deepcut"
+   },
+   {
+    "a": "Three-quarter",
+    "t": "deepcut",
+    "alias": [
+     "Three quarters"
+    ]
+   },
+   {
+    "a": "Second five-eighth",
+    "t": "deepcut"
+   },
+   {
+    "a": "First five-eighth",
+    "t": "krillion",
+    "alias": [
+     "Five-eighth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-track-events",
+  "text": "Name a track and field event",
+  "answers": [
+   {
+    "a": "100 metres",
+    "t": "plankton",
+    "alias": [
+     "100m",
+     "100 meters",
+     "100 metre dash"
+    ]
+   },
+   {
+    "a": "Long jump",
+    "t": "plankton"
+   },
+   {
+    "a": "High jump",
+    "t": "plankton"
+   },
+   {
+    "a": "Marathon",
+    "t": "plankton"
+   },
+   {
+    "a": "Javelin",
+    "t": "plankton",
+    "alias": [
+     "Javelin throw"
+    ]
+   },
+   {
+    "a": "Shot put",
+    "t": "plankton"
+   },
+   {
+    "a": "Pole vault",
+    "t": "tooclever"
+   },
+   {
+    "a": "200 metres",
+    "t": "schooler",
+    "alias": [
+     "200m"
+    ]
+   },
+   {
+    "a": "400 metres",
+    "t": "schooler",
+    "alias": [
+     "400m"
+    ]
+   },
+   {
+    "a": "800 metres",
+    "t": "schooler",
+    "alias": [
+     "800m"
+    ]
+   },
+   {
+    "a": "1500 metres",
+    "t": "schooler",
+    "alias": [
+     "1500m"
+    ]
+   },
+   {
+    "a": "Discus",
+    "t": "schooler",
+    "alias": [
+     "Discus throw"
+    ]
+   },
+   {
+    "a": "Triple jump",
+    "t": "schooler"
+   },
+   {
+    "a": "Hurdles",
+    "t": "schooler"
+   },
+   {
+    "a": "Relay",
+    "t": "schooler",
+    "alias": [
+     "4x100m relay"
+    ]
+   },
+   {
+    "a": "Decathlon",
+    "t": "schooler"
+   },
+   {
+    "a": "Heptathlon",
+    "t": "schooler"
+   },
+   {
+    "a": "Hammer throw",
+    "t": "schooler"
+   },
+   {
+    "a": "Steeplechase",
+    "t": "schooler"
+   },
+   {
+    "a": "5000 metres",
+    "t": "schooler",
+    "alias": [
+     "5000m"
+    ]
+   },
+   {
+    "a": "10000 metres",
+    "t": "schooler",
+    "alias": [
+     "10000m"
+    ]
+   },
+   {
+    "a": "110m hurdles",
+    "t": "rare",
+    "alias": [
+     "110 metre hurdles"
+    ]
+   },
+   {
+    "a": "400m hurdles",
+    "t": "rare",
+    "alias": [
+     "400 metre hurdles"
+    ]
+   },
+   {
+    "a": "100m hurdles",
+    "t": "rare"
+   },
+   {
+    "a": "4x400m relay",
+    "t": "rare"
+   },
+   {
+    "a": "3000m steeplechase",
+    "t": "rare"
+   },
+   {
+    "a": "Race walk",
+    "t": "rare",
+    "alias": [
+     "Racewalking"
+    ]
+   },
+   {
+    "a": "20km walk",
+    "t": "rare"
+   },
+   {
+    "a": "Pentathlon",
+    "t": "rare"
+   },
+   {
+    "a": "Mile",
+    "t": "rare"
+   },
+   {
+    "a": "60 metres",
+    "t": "rare",
+    "alias": [
+     "60m"
+    ]
+   },
+   {
+    "a": "3000 metres",
+    "t": "rare",
+    "alias": [
+     "3000m"
+    ]
+   },
+   {
+    "a": "Half marathon",
+    "t": "rare"
+   },
+   {
+    "a": "50km walk",
+    "t": "rare"
+   },
+   {
+    "a": "Medley relay",
+    "t": "rare"
+   },
+   {
+    "a": "Standing long jump",
+    "t": "deepcut"
+   },
+   {
+    "a": "Standing high jump",
+    "t": "deepcut"
+   },
+   {
+    "a": "Octathlon",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mixed relay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mile relay",
+    "t": "deepcut"
+   },
+   {
+    "a": "One hour run",
+    "t": "deepcut"
+   },
+   {
+    "a": "Distance medley relay",
+    "t": "deepcut"
+   },
+   {
+    "a": "1000 metres",
+    "t": "deepcut",
+    "alias": [
+     "1000m"
+    ]
+   },
+   {
+    "a": "300 metres",
+    "t": "deepcut",
+    "alias": [
+     "300m"
+    ]
+   },
+   {
+    "a": "600 metres",
+    "t": "deepcut",
+    "alias": [
+     "600m"
+    ]
+   },
+   {
+    "a": "2 mile",
+    "t": "deepcut",
+    "alias": [
+     "Two mile"
+    ]
+   },
+   {
+    "a": "Sprint medley relay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Weight throw",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-soccer-stadiums",
+  "text": "Name a famous soccer stadium",
+  "answers": [
+   {
+    "a": "Old Trafford",
+    "t": "plankton"
+   },
+   {
+    "a": "Wembley Stadium",
+    "t": "plankton",
+    "alias": [
+     "Wembley"
+    ]
+   },
+   {
+    "a": "Camp Nou",
+    "t": "plankton"
+   },
+   {
+    "a": "Santiago Bernabéu",
+    "t": "plankton",
+    "alias": [
+     "Santiago Bernabeu",
+     "Bernabeu"
+    ]
+   },
+   {
+    "a": "Anfield",
+    "t": "plankton"
+   },
+   {
+    "a": "San Siro",
+    "t": "plankton"
+   },
+   {
+    "a": "Maracanã",
+    "t": "tooclever",
+    "alias": [
+     "Maracana"
+    ]
+   },
+   {
+    "a": "Emirates Stadium",
+    "t": "schooler",
+    "alias": [
+     "Emirates"
+    ]
+   },
+   {
+    "a": "Stamford Bridge",
+    "t": "schooler"
+   },
+   {
+    "a": "Etihad Stadium",
+    "t": "schooler",
+    "alias": [
+     "Etihad"
+    ]
+   },
+   {
+    "a": "Allianz Arena",
+    "t": "schooler"
+   },
+   {
+    "a": "Signal Iduna Park",
+    "t": "schooler",
+    "alias": [
+     "Westfalenstadion",
+     "Dortmund Stadium"
+    ]
+   },
+   {
+    "a": "Estadio Azteca",
+    "t": "schooler",
+    "alias": [
+     "Azteca"
+    ]
+   },
+   {
+    "a": "La Bombonera",
+    "t": "schooler",
+    "alias": [
+     "Bombonera"
+    ]
+   },
+   {
+    "a": "Parc des Princes",
+    "t": "schooler"
+   },
+   {
+    "a": "Celtic Park",
+    "t": "schooler"
+   },
+   {
+    "a": "Hampden Park",
+    "t": "schooler"
+   },
+   {
+    "a": "Tottenham Hotspur Stadium",
+    "t": "schooler",
+    "alias": [
+     "Spurs Stadium"
+    ]
+   },
+   {
+    "a": "Johan Cruyff Arena",
+    "t": "schooler",
+    "alias": [
+     "Amsterdam Arena"
+    ]
+   },
+   {
+    "a": "St James' Park",
+    "t": "schooler",
+    "alias": [
+     "St James Park"
+    ]
+   },
+   {
+    "a": "Goodison Park",
+    "t": "rare"
+   },
+   {
+    "a": "Villa Park",
+    "t": "rare"
+   },
+   {
+    "a": "Elland Road",
+    "t": "rare"
+   },
+   {
+    "a": "Craven Cottage",
+    "t": "rare"
+   },
+   {
+    "a": "Selhurst Park",
+    "t": "rare"
+   },
+   {
+    "a": "London Stadium",
+    "t": "rare"
+   },
+   {
+    "a": "Olympiastadion",
+    "t": "rare"
+   },
+   {
+    "a": "Stadio Olimpico",
+    "t": "rare"
+   },
+   {
+    "a": "Stade de France",
+    "t": "rare"
+   },
+   {
+    "a": "Ibrox",
+    "t": "rare",
+    "alias": [
+     "Ibrox Stadium"
+    ]
+   },
+   {
+    "a": "White Hart Lane",
+    "t": "rare"
+   },
+   {
+    "a": "Highbury",
+    "t": "rare"
+   },
+   {
+    "a": "Estádio da Luz",
+    "t": "rare",
+    "alias": [
+     "Estadio da Luz",
+     "Stadium of Light Benfica"
+    ]
+   },
+   {
+    "a": "Estádio do Dragão",
+    "t": "rare",
+    "alias": [
+     "Estadio do Dragao"
+    ]
+   },
+   {
+    "a": "Wanda Metropolitano",
+    "t": "rare",
+    "alias": [
+     "Metropolitano"
+    ]
+   },
+   {
+    "a": "Mestalla",
+    "t": "rare"
+   },
+   {
+    "a": "Stade Vélodrome",
+    "t": "rare",
+    "alias": [
+     "Stade Velodrome"
+    ]
+   },
+   {
+    "a": "Lusail Stadium",
+    "t": "rare"
+   },
+   {
+    "a": "Soccer City",
+    "t": "rare",
+    "alias": [
+     "FNB Stadium"
+    ]
+   },
+   {
+    "a": "Luzhniki Stadium",
+    "t": "rare",
+    "alias": [
+     "Luzhniki"
+    ]
+   },
+   {
+    "a": "Maksimir",
+    "t": "rare"
+   },
+   {
+    "a": "De Kuip",
+    "t": "rare",
+    "alias": [
+     "Feijenoord Stadion"
+    ]
+   },
+   {
+    "a": "Estadio Centenario",
+    "t": "rare",
+    "alias": [
+     "Centenario"
+    ]
+   },
+   {
+    "a": "Estadio Monumental",
+    "t": "rare",
+    "alias": [
+     "El Monumental"
+    ]
+   },
+   {
+    "a": "Philips Stadion",
+    "t": "rare"
+   },
+   {
+    "a": "Ernst-Happel-Stadion",
+    "t": "rare",
+    "alias": [
+     "Ernst Happel Stadion"
+    ]
+   },
+   {
+    "a": "Rose Bowl",
+    "t": "rare"
+   },
+   {
+    "a": "Allianz Stadium",
+    "t": "rare"
+   },
+   {
+    "a": "Stadio Diego Armando Maradona",
+    "t": "rare",
+    "alias": [
+     "San Paolo"
+    ]
+   },
+   {
+    "a": "Riverside Stadium",
+    "t": "rare"
+   },
+   {
+    "a": "Vicarage Road",
+    "t": "rare"
+   },
+   {
+    "a": "Turf Moor",
+    "t": "rare"
+   },
+   {
+    "a": "Molineux",
+    "t": "rare"
+   },
+   {
+    "a": "Carrow Road",
+    "t": "rare"
+   },
+   {
+    "a": "Bramall Lane",
+    "t": "rare"
+   },
+   {
+    "a": "The Hawthorns",
+    "t": "rare"
+   },
+   {
+    "a": "Anoeta",
+    "t": "deepcut"
+   },
+   {
+    "a": "San Mamés",
+    "t": "deepcut",
+    "alias": [
+     "San Mames"
+    ]
+   },
+   {
+    "a": "Riazor",
+    "t": "deepcut"
+   },
+   {
+    "a": "Benito Villamarín",
+    "t": "deepcut",
+    "alias": [
+     "Benito Villamarin"
+    ]
+   },
+   {
+    "a": "Ramón Sánchez-Pizjuán",
+    "t": "deepcut",
+    "alias": [
+     "Sanchez Pizjuan"
+    ]
+   },
+   {
+    "a": "Vicente Calderón",
+    "t": "deepcut",
+    "alias": [
+     "Vicente Calderon"
+    ]
+   },
+   {
+    "a": "Stadio Artemio Franchi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stade Geoffroy-Guichard",
+    "t": "deepcut"
+   },
+   {
+    "a": "Groupama Stadium",
+    "t": "deepcut",
+    "alias": [
+     "Parc OL"
+    ]
+   },
+   {
+    "a": "Volksparkstadion",
+    "t": "deepcut"
+   },
+   {
+    "a": "Veltins-Arena",
+    "t": "deepcut",
+    "alias": [
+     "Veltins Arena"
+    ]
+   },
+   {
+    "a": "Stade Louis II",
+    "t": "deepcut"
+   },
+   {
+    "a": "Oakwell",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ewood Park",
+    "t": "deepcut"
+   },
+   {
+    "a": "Portman Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Loftus Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pittodrie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tynecastle",
+    "t": "deepcut"
+   },
+   {
+    "a": "Easter Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Estádio José Alvalade",
+    "t": "deepcut",
+    "alias": [
+     "Jose Alvalade"
+    ]
+   },
+   {
+    "a": "Stadio Giuseppe Meazza",
+    "t": "deepcut"
+   },
+   {
+    "a": "Estadio Nemesio Diez",
+    "t": "deepcut"
+   },
+   {
+    "a": "Estadio Mineirão",
+    "t": "deepcut",
+    "alias": [
+     "Mineirao"
+    ]
+   },
+   {
+    "a": "Arena Corinthians",
+    "t": "deepcut"
+   },
+   {
+    "a": "Estadio Olímpico Universitario",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kassam Stadium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Kenilworth Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gtech Community Stadium",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stadium of Light",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pride Park",
+    "t": "deepcut"
+   },
+   {
+    "a": "Deepdale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ashton Gate",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bloomfield Road",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ninian Park",
+    "t": "deepcut"
+   },
+   {
+    "a": "Estádio do Pacaembu",
+    "t": "krillion",
+    "alias": [
+     "Pacaembu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-boxing-weights",
+  "text": "Name a boxing or MMA weight class",
+  "answers": [
+   {
+    "a": "Heavyweight",
+    "t": "plankton"
+   },
+   {
+    "a": "Lightweight",
+    "t": "plankton"
+   },
+   {
+    "a": "Welterweight",
+    "t": "plankton"
+   },
+   {
+    "a": "Middleweight",
+    "t": "plankton"
+   },
+   {
+    "a": "Featherweight",
+    "t": "plankton"
+   },
+   {
+    "a": "Flyweight",
+    "t": "tooclever"
+   },
+   {
+    "a": "Bantamweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Light heavyweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Cruiserweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Super middleweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Super heavyweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Strawweight",
+    "t": "schooler"
+   },
+   {
+    "a": "Light welterweight",
+    "t": "rare",
+    "alias": [
+     "Super lightweight",
+     "Junior welterweight"
+    ]
+   },
+   {
+    "a": "Super welterweight",
+    "t": "rare",
+    "alias": [
+     "Light middleweight",
+     "Junior middleweight"
+    ]
+   },
+   {
+    "a": "Super featherweight",
+    "t": "rare",
+    "alias": [
+     "Junior lightweight"
+    ]
+   },
+   {
+    "a": "Super bantamweight",
+    "t": "rare",
+    "alias": [
+     "Junior featherweight"
+    ]
+   },
+   {
+    "a": "Light flyweight",
+    "t": "rare",
+    "alias": [
+     "Junior flyweight"
+    ]
+   },
+   {
+    "a": "Super flyweight",
+    "t": "rare",
+    "alias": [
+     "Junior bantamweight"
+    ]
+   },
+   {
+    "a": "Minimumweight",
+    "t": "rare"
+   },
+   {
+    "a": "Atomweight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Catchweight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Openweight",
+    "t": "deepcut",
+    "alias": [
+     "Open weight"
+    ]
+   },
+   {
+    "a": "Paperweight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pinweight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Junior heavyweight",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bridgerweight",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-mlb-teams",
+  "text": "Name an MLB team",
+  "answers": [
+   {
+    "a": "New York Yankees",
+    "t": "plankton",
+    "alias": [
+     "Yankees"
+    ]
+   },
+   {
+    "a": "Boston Red Sox",
+    "t": "plankton",
+    "alias": [
+     "Red Sox"
+    ]
+   },
+   {
+    "a": "Los Angeles Dodgers",
+    "t": "plankton",
+    "alias": [
+     "Dodgers"
+    ]
+   },
+   {
+    "a": "Chicago Cubs",
+    "t": "plankton",
+    "alias": [
+     "Cubs"
+    ]
+   },
+   {
+    "a": "San Francisco Giants",
+    "t": "plankton",
+    "alias": [
+     "Giants"
+    ]
+   },
+   {
+    "a": "Atlanta Braves",
+    "t": "schooler",
+    "alias": [
+     "Braves"
+    ]
+   },
+   {
+    "a": "St. Louis Cardinals",
+    "t": "schooler",
+    "alias": [
+     "Cardinals",
+     "St Louis Cardinals"
+    ]
+   },
+   {
+    "a": "New York Mets",
+    "t": "schooler",
+    "alias": [
+     "Mets"
+    ]
+   },
+   {
+    "a": "Houston Astros",
+    "t": "schooler",
+    "alias": [
+     "Astros"
+    ]
+   },
+   {
+    "a": "Philadelphia Phillies",
+    "t": "schooler",
+    "alias": [
+     "Phillies"
+    ]
+   },
+   {
+    "a": "Toronto Blue Jays",
+    "t": "schooler",
+    "alias": [
+     "Blue Jays"
+    ]
+   },
+   {
+    "a": "Chicago White Sox",
+    "t": "schooler",
+    "alias": [
+     "White Sox"
+    ]
+   },
+   {
+    "a": "Texas Rangers",
+    "t": "schooler",
+    "alias": [
+     "Rangers"
+    ]
+   },
+   {
+    "a": "Los Angeles Angels",
+    "t": "schooler",
+    "alias": [
+     "Angels"
+    ]
+   },
+   {
+    "a": "San Diego Padres",
+    "t": "schooler",
+    "alias": [
+     "Padres"
+    ]
+   },
+   {
+    "a": "Baltimore Orioles",
+    "t": "rare",
+    "alias": [
+     "Orioles"
+    ]
+   },
+   {
+    "a": "Cleveland Guardians",
+    "t": "rare",
+    "alias": [
+     "Guardians"
+    ]
+   },
+   {
+    "a": "Detroit Tigers",
+    "t": "rare",
+    "alias": [
+     "Tigers"
+    ]
+   },
+   {
+    "a": "Minnesota Twins",
+    "t": "rare",
+    "alias": [
+     "Twins"
+    ]
+   },
+   {
+    "a": "Milwaukee Brewers",
+    "t": "rare",
+    "alias": [
+     "Brewers"
+    ]
+   },
+   {
+    "a": "Seattle Mariners",
+    "t": "rare",
+    "alias": [
+     "Mariners"
+    ]
+   },
+   {
+    "a": "Cincinnati Reds",
+    "t": "rare",
+    "alias": [
+     "Reds"
+    ]
+   },
+   {
+    "a": "Pittsburgh Pirates",
+    "t": "rare",
+    "alias": [
+     "Pirates"
+    ]
+   },
+   {
+    "a": "Colorado Rockies",
+    "t": "rare",
+    "alias": [
+     "Rockies"
+    ]
+   },
+   {
+    "a": "Arizona Diamondbacks",
+    "t": "rare",
+    "alias": [
+     "Diamondbacks",
+     "D-backs"
+    ]
+   },
+   {
+    "a": "Tampa Bay Rays",
+    "t": "deepcut",
+    "alias": [
+     "Rays"
+    ]
+   },
+   {
+    "a": "Washington Nationals",
+    "t": "deepcut",
+    "alias": [
+     "Nationals"
+    ]
+   },
+   {
+    "a": "Miami Marlins",
+    "t": "deepcut",
+    "alias": [
+     "Marlins"
+    ]
+   },
+   {
+    "a": "Oakland Athletics",
+    "t": "deepcut",
+    "alias": [
+     "Athletics",
+     "A's"
+    ]
+   },
+   {
+    "a": "Kansas City Royals",
+    "t": "krillion",
+    "alias": [
+     "Royals"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-ballon-dor",
+  "text": "Name a men's Ballon d'Or winner (through 2024)",
+  "answers": [
+   {
+    "a": "Lionel Messi",
+    "t": "plankton",
+    "alias": [
+     "Messi"
+    ]
+   },
+   {
+    "a": "Cristiano Ronaldo",
+    "t": "plankton",
+    "alias": [
+     "Ronaldo",
+     "CR7"
+    ]
+   },
+   {
+    "a": "Zinedine Zidane",
+    "t": "plankton",
+    "alias": [
+     "Zidane"
+    ]
+   },
+   {
+    "a": "Luka Modrić",
+    "t": "plankton",
+    "alias": [
+     "Luka Modric",
+     "Modric"
+    ]
+   },
+   {
+    "a": "Johan Cruyff",
+    "t": "plankton",
+    "alias": [
+     "Cruyff"
+    ]
+   },
+   {
+    "a": "Karim Benzema",
+    "t": "plankton",
+    "alias": [
+     "Benzema"
+    ]
+   },
+   {
+    "a": "Ronaldinho",
+    "t": "tooclever"
+   },
+   {
+    "a": "Franz Beckenbauer",
+    "t": "schooler",
+    "alias": [
+     "Beckenbauer"
+    ]
+   },
+   {
+    "a": "Michel Platini",
+    "t": "schooler",
+    "alias": [
+     "Platini"
+    ]
+   },
+   {
+    "a": "Marco van Basten",
+    "t": "schooler",
+    "alias": [
+     "Van Basten"
+    ]
+   },
+   {
+    "a": "George Best",
+    "t": "schooler",
+    "alias": [
+     "Best"
+    ]
+   },
+   {
+    "a": "Bobby Charlton",
+    "t": "schooler",
+    "alias": [
+     "Charlton"
+    ]
+   },
+   {
+    "a": "Kaká",
+    "t": "schooler",
+    "alias": [
+     "Kaka"
+    ]
+   },
+   {
+    "a": "Ronaldo Nazário",
+    "t": "schooler",
+    "alias": [
+     "Ronaldo Nazario",
+     "R9"
+    ]
+   },
+   {
+    "a": "Luís Figo",
+    "t": "schooler",
+    "alias": [
+     "Luis Figo",
+     "Figo"
+    ]
+   },
+   {
+    "a": "Rodri",
+    "t": "schooler"
+   },
+   {
+    "a": "Michael Owen",
+    "t": "schooler"
+   },
+   {
+    "a": "George Weah",
+    "t": "schooler",
+    "alias": [
+     "Weah"
+    ]
+   },
+   {
+    "a": "Ruud Gullit",
+    "t": "rare",
+    "alias": [
+     "Gullit"
+    ]
+   },
+   {
+    "a": "Roberto Baggio",
+    "t": "rare",
+    "alias": [
+     "Baggio"
+    ]
+   },
+   {
+    "a": "Hristo Stoichkov",
+    "t": "rare",
+    "alias": [
+     "Stoichkov"
+    ]
+   },
+   {
+    "a": "Lothar Matthäus",
+    "t": "rare",
+    "alias": [
+     "Lothar Matthaus",
+     "Matthaus"
+    ]
+   },
+   {
+    "a": "Gerd Müller",
+    "t": "rare",
+    "alias": [
+     "Gerd Muller"
+    ]
+   },
+   {
+    "a": "Eusébio",
+    "t": "rare",
+    "alias": [
+     "Eusebio"
+    ]
+   },
+   {
+    "a": "Kevin Keegan",
+    "t": "rare",
+    "alias": [
+     "Keegan"
+    ]
+   },
+   {
+    "a": "Karl-Heinz Rummenigge",
+    "t": "rare",
+    "alias": [
+     "Rummenigge"
+    ]
+   },
+   {
+    "a": "Paolo Rossi",
+    "t": "rare"
+   },
+   {
+    "a": "Stanley Matthews",
+    "t": "rare"
+   },
+   {
+    "a": "Alfredo Di Stéfano",
+    "t": "rare",
+    "alias": [
+     "Alfredo Di Stefano",
+     "Di Stefano"
+    ]
+   },
+   {
+    "a": "Raymond Kopa",
+    "t": "rare",
+    "alias": [
+     "Kopa"
+    ]
+   },
+   {
+    "a": "Denis Law",
+    "t": "rare"
+   },
+   {
+    "a": "Lev Yashin",
+    "t": "rare",
+    "alias": [
+     "Yashin"
+    ]
+   },
+   {
+    "a": "Rivaldo",
+    "t": "rare"
+   },
+   {
+    "a": "Pavel Nedvěd",
+    "t": "rare",
+    "alias": [
+     "Pavel Nedved",
+     "Nedved"
+    ]
+   },
+   {
+    "a": "Andriy Shevchenko",
+    "t": "rare",
+    "alias": [
+     "Shevchenko"
+    ]
+   },
+   {
+    "a": "Fabio Cannavaro",
+    "t": "rare",
+    "alias": [
+     "Cannavaro"
+    ]
+   },
+   {
+    "a": "Jean-Pierre Papin",
+    "t": "rare",
+    "alias": [
+     "Papin"
+    ]
+   },
+   {
+    "a": "Matthias Sammer",
+    "t": "rare",
+    "alias": [
+     "Sammer"
+    ]
+   },
+   {
+    "a": "Omar Sívori",
+    "t": "deepcut",
+    "alias": [
+     "Omar Sivori",
+     "Sivori"
+    ]
+   },
+   {
+    "a": "Luis Suárez Miramontes",
+    "t": "deepcut",
+    "alias": [
+     "Luis Suarez"
+    ]
+   },
+   {
+    "a": "Josef Masopust",
+    "t": "deepcut",
+    "alias": [
+     "Masopust"
+    ]
+   },
+   {
+    "a": "Florian Albert",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gianni Rivera",
+    "t": "deepcut",
+    "alias": [
+     "Rivera"
+    ]
+   },
+   {
+    "a": "Oleg Blokhin",
+    "t": "deepcut",
+    "alias": [
+     "Blokhin"
+    ]
+   },
+   {
+    "a": "Allan Simonsen",
+    "t": "deepcut",
+    "alias": [
+     "Simonsen"
+    ]
+   },
+   {
+    "a": "Igor Belanov",
+    "t": "krillion",
+    "alias": [
+     "Belanov"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-basketball-terms",
+  "text": "Name a basketball term",
+  "answers": [
+   {
+    "a": "Dunk",
+    "t": "plankton",
+    "alias": [
+     "Slam dunk"
+    ]
+   },
+   {
+    "a": "Layup",
+    "t": "plankton"
+   },
+   {
+    "a": "Rebound",
+    "t": "plankton"
+   },
+   {
+    "a": "Assist",
+    "t": "plankton"
+   },
+   {
+    "a": "Dribble",
+    "t": "plankton"
+   },
+   {
+    "a": "Three-pointer",
+    "t": "plankton",
+    "alias": [
+     "3-pointer",
+     "Three pointer",
+     "Three"
+    ]
+   },
+   {
+    "a": "Free throw",
+    "t": "tooclever"
+   },
+   {
+    "a": "Jump shot",
+    "t": "schooler"
+   },
+   {
+    "a": "Alley-oop",
+    "t": "schooler",
+    "alias": [
+     "Alley oop"
+    ]
+   },
+   {
+    "a": "Block",
+    "t": "schooler"
+   },
+   {
+    "a": "Steal",
+    "t": "schooler"
+   },
+   {
+    "a": "Travel",
+    "t": "schooler",
+    "alias": [
+     "Traveling"
+    ]
+   },
+   {
+    "a": "Double dribble",
+    "t": "schooler"
+   },
+   {
+    "a": "Foul",
+    "t": "schooler"
+   },
+   {
+    "a": "Pick and roll",
+    "t": "schooler"
+   },
+   {
+    "a": "Fast break",
+    "t": "schooler"
+   },
+   {
+    "a": "Buzzer beater",
+    "t": "schooler"
+   },
+   {
+    "a": "Triple-double",
+    "t": "schooler",
+    "alias": [
+     "Triple double"
+    ]
+   },
+   {
+    "a": "Airball",
+    "t": "schooler"
+   },
+   {
+    "a": "Swish",
+    "t": "schooler"
+   },
+   {
+    "a": "Backboard",
+    "t": "schooler"
+   },
+   {
+    "a": "Rim",
+    "t": "schooler"
+   },
+   {
+    "a": "Tip-off",
+    "t": "schooler"
+   },
+   {
+    "a": "Jump ball",
+    "t": "schooler"
+   },
+   {
+    "a": "Turnover",
+    "t": "schooler"
+   },
+   {
+    "a": "Fadeaway",
+    "t": "schooler"
+   },
+   {
+    "a": "Hook shot",
+    "t": "schooler"
+   },
+   {
+    "a": "Crossover",
+    "t": "schooler"
+   },
+   {
+    "a": "Screen",
+    "t": "schooler",
+    "alias": [
+     "Pick"
+    ]
+   },
+   {
+    "a": "Euro step",
+    "t": "rare",
+    "alias": [
+     "Eurostep"
+    ]
+   },
+   {
+    "a": "Bank shot",
+    "t": "rare"
+   },
+   {
+    "a": "Shot clock",
+    "t": "rare"
+   },
+   {
+    "a": "Technical foul",
+    "t": "rare"
+   },
+   {
+    "a": "Flagrant foul",
+    "t": "rare"
+   },
+   {
+    "a": "Goaltending",
+    "t": "rare"
+   },
+   {
+    "a": "Full-court press",
+    "t": "rare",
+    "alias": [
+     "Press"
+    ]
+   },
+   {
+    "a": "Zone defense",
+    "t": "rare",
+    "alias": [
+     "Zone"
+    ]
+   },
+   {
+    "a": "Man-to-man",
+    "t": "rare"
+   },
+   {
+    "a": "Sixth man",
+    "t": "rare"
+   },
+   {
+    "a": "Double-double",
+    "t": "rare",
+    "alias": [
+     "Double double"
+    ]
+   },
+   {
+    "a": "And-one",
+    "t": "rare",
+    "alias": [
+     "And one"
+    ]
+   },
+   {
+    "a": "Finger roll",
+    "t": "rare"
+   },
+   {
+    "a": "Put-back",
+    "t": "rare"
+   },
+   {
+    "a": "Tip-in",
+    "t": "rare"
+   },
+   {
+    "a": "Box out",
+    "t": "rare"
+   },
+   {
+    "a": "Inbound",
+    "t": "rare"
+   },
+   {
+    "a": "Backcourt violation",
+    "t": "rare"
+   },
+   {
+    "a": "Paint",
+    "t": "rare",
+    "alias": [
+     "Key"
+    ]
+   },
+   {
+    "a": "Baseline",
+    "t": "rare"
+   },
+   {
+    "a": "Perimeter",
+    "t": "rare"
+   },
+   {
+    "a": "Post up",
+    "t": "rare"
+   },
+   {
+    "a": "Give and go",
+    "t": "rare"
+   },
+   {
+    "a": "Backdoor cut",
+    "t": "rare",
+    "alias": [
+     "Back door"
+    ]
+   },
+   {
+    "a": "Isolation",
+    "t": "rare",
+    "alias": [
+     "Iso"
+    ]
+   },
+   {
+    "a": "No-look pass",
+    "t": "rare"
+   },
+   {
+    "a": "Bounce pass",
+    "t": "rare"
+   },
+   {
+    "a": "Chest pass",
+    "t": "rare"
+   },
+   {
+    "a": "Pump fake",
+    "t": "rare"
+   },
+   {
+    "a": "Step back",
+    "t": "rare"
+   },
+   {
+    "a": "Pull-up",
+    "t": "rare"
+   },
+   {
+    "a": "Charge",
+    "t": "rare"
+   },
+   {
+    "a": "Hoop",
+    "t": "rare"
+   },
+   {
+    "a": "Bonus",
+    "t": "rare"
+   },
+   {
+    "a": "Windmill",
+    "t": "rare"
+   },
+   {
+    "a": "Sky hook",
+    "t": "deepcut",
+    "alias": [
+     "Skyhook"
+    ]
+   },
+   {
+    "a": "Heat check",
+    "t": "deepcut"
+   },
+   {
+    "a": "Garbage time",
+    "t": "deepcut"
+   },
+   {
+    "a": "Posterize",
+    "t": "deepcut",
+    "alias": [
+     "Poster"
+    ]
+   },
+   {
+    "a": "Triple threat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Brick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dime",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bucket",
+    "t": "deepcut"
+   },
+   {
+    "a": "Board",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dish",
+    "t": "deepcut"
+   },
+   {
+    "a": "Swat",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flop",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cherry-pick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Zipper cut",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pick and pop",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spot up",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lob",
+    "t": "deepcut"
+   },
+   {
+    "a": "Floater",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tomahawk",
+    "t": "deepcut"
+   },
+   {
+    "a": "Reverse layup",
+    "t": "deepcut"
+   },
+   {
+    "a": "Elbow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lane",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lay-in",
+    "t": "deepcut"
+   },
+   {
+    "a": "Three-second violation",
+    "t": "deepcut"
+   },
+   {
+    "a": "Five-second violation",
+    "t": "deepcut"
+   },
+   {
+    "a": "Eight-second violation",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shot-clock violation",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carry",
+    "t": "deepcut"
+   },
+   {
+    "a": "Palming",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dream Shake",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hesitation dribble",
+    "t": "deepcut"
+   },
+   {
+    "a": "Spin move",
+    "t": "deepcut"
+   },
+   {
+    "a": "Behind the back",
+    "t": "deepcut"
+   },
+   {
+    "a": "Through the legs",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cross-court pass",
+    "t": "deepcut"
+   },
+   {
+    "a": "Outlet pass",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rainbow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Splash",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gunner",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hack-a-Shaq",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-f1-constructors",
+  "text": "Name a Formula 1 team that has won the Constructors' Championship",
+  "answers": [
+   {
+    "a": "Ferrari",
+    "t": "plankton"
+   },
+   {
+    "a": "Mercedes",
+    "t": "plankton"
+   },
+   {
+    "a": "McLaren",
+    "t": "plankton"
+   },
+   {
+    "a": "Red Bull Racing",
+    "t": "plankton",
+    "alias": [
+     "Red Bull"
+    ]
+   },
+   {
+    "a": "Williams",
+    "t": "schooler"
+   },
+   {
+    "a": "Lotus",
+    "t": "schooler"
+   },
+   {
+    "a": "Brabham",
+    "t": "rare"
+   },
+   {
+    "a": "Tyrrell",
+    "t": "rare"
+   },
+   {
+    "a": "Benetton",
+    "t": "rare"
+   },
+   {
+    "a": "Renault",
+    "t": "rare"
+   },
+   {
+    "a": "Cooper",
+    "t": "rare"
+   },
+   {
+    "a": "Brawn GP",
+    "t": "rare",
+    "alias": [
+     "Brawn"
+    ]
+   },
+   {
+    "a": "Vanwall",
+    "t": "deepcut"
+   },
+   {
+    "a": "Matra",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-golf-score-terms",
+  "text": "Name a golf scoring term",
+  "answers": [
+   {
+    "a": "Birdie",
+    "t": "plankton"
+   },
+   {
+    "a": "Par",
+    "t": "plankton"
+   },
+   {
+    "a": "Bogey",
+    "t": "plankton"
+   },
+   {
+    "a": "Eagle",
+    "t": "plankton"
+   },
+   {
+    "a": "Hole in one",
+    "t": "plankton",
+    "alias": [
+     "Ace"
+    ]
+   },
+   {
+    "a": "Albatross",
+    "t": "tooclever",
+    "alias": [
+     "Double eagle"
+    ]
+   },
+   {
+    "a": "Double bogey",
+    "t": "schooler"
+   },
+   {
+    "a": "Triple bogey",
+    "t": "schooler"
+   },
+   {
+    "a": "Even par",
+    "t": "schooler"
+   },
+   {
+    "a": "Under par",
+    "t": "schooler"
+   },
+   {
+    "a": "Over par",
+    "t": "schooler"
+   },
+   {
+    "a": "Stableford",
+    "t": "schooler"
+   },
+   {
+    "a": "Quadruple bogey",
+    "t": "rare",
+    "alias": [
+     "Quad bogey"
+    ]
+   },
+   {
+    "a": "Snowman",
+    "t": "rare"
+   },
+   {
+    "a": "Skin",
+    "t": "rare"
+   },
+   {
+    "a": "Mulligan",
+    "t": "rare"
+   },
+   {
+    "a": "Gimme",
+    "t": "rare"
+   },
+   {
+    "a": "Net score",
+    "t": "rare"
+   },
+   {
+    "a": "Gross score",
+    "t": "rare"
+   },
+   {
+    "a": "Handicap",
+    "t": "rare"
+   },
+   {
+    "a": "Match play",
+    "t": "deepcut"
+   },
+   {
+    "a": "Stroke play",
+    "t": "deepcut"
+   },
+   {
+    "a": "Four-ball",
+    "t": "deepcut",
+    "alias": [
+     "Fourball"
+    ]
+   },
+   {
+    "a": "Foursomes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scramble",
+    "t": "deepcut"
+   },
+   {
+    "a": "Texas scramble",
+    "t": "deepcut"
+   },
+   {
+    "a": "Skins game",
+    "t": "deepcut"
+   },
+   {
+    "a": "Best ball",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alternate shot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Condor",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-on-ice",
+  "text": "Name a sport played on ice",
+  "answers": [
+   {
+    "a": "Ice hockey",
+    "t": "plankton",
+    "alias": [
+     "Hockey"
+    ]
+   },
+   {
+    "a": "Figure skating",
+    "t": "plankton"
+   },
+   {
+    "a": "Curling",
+    "t": "plankton"
+   },
+   {
+    "a": "Speed skating",
+    "t": "plankton"
+   },
+   {
+    "a": "Ice skating",
+    "t": "plankton",
+    "alias": [
+     "Skating"
+    ]
+   },
+   {
+    "a": "Short track speed skating",
+    "t": "schooler",
+    "alias": [
+     "Short track"
+    ]
+   },
+   {
+    "a": "Ice dancing",
+    "t": "schooler"
+   },
+   {
+    "a": "Synchronized skating",
+    "t": "schooler"
+   },
+   {
+    "a": "Pairs skating",
+    "t": "schooler"
+   },
+   {
+    "a": "Bandy",
+    "t": "schooler"
+   },
+   {
+    "a": "Broomball",
+    "t": "schooler"
+   },
+   {
+    "a": "Sledge hockey",
+    "t": "schooler",
+    "alias": [
+     "Para ice hockey"
+    ]
+   },
+   {
+    "a": "Ringette",
+    "t": "schooler"
+   },
+   {
+    "a": "Skeleton",
+    "t": "schooler"
+   },
+   {
+    "a": "Luge",
+    "t": "schooler"
+   },
+   {
+    "a": "Bobsled",
+    "t": "schooler",
+    "alias": [
+     "Bobsleigh"
+    ]
+   },
+   {
+    "a": "Ice climbing",
+    "t": "rare"
+   },
+   {
+    "a": "Ice cross downhill",
+    "t": "rare",
+    "alias": [
+     "Crashed Ice"
+    ]
+   },
+   {
+    "a": "Ice sailing",
+    "t": "rare",
+    "alias": [
+     "Ice yachting",
+     "Iceboating"
+    ]
+   },
+   {
+    "a": "Ice racing",
+    "t": "rare"
+   },
+   {
+    "a": "Ice speedway",
+    "t": "rare"
+   },
+   {
+    "a": "Rink bandy",
+    "t": "rare"
+   },
+   {
+    "a": "Wheelchair curling",
+    "t": "rare"
+   },
+   {
+    "a": "Skijoring",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ice stock sport",
+    "t": "krillion",
+    "alias": [
+     "Eisstock"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-nfl-positions",
+  "text": "Name a football position (NFL)",
+  "answers": [
+   {
+    "a": "Quarterback",
+    "t": "plankton",
+    "alias": [
+     "QB"
+    ]
+   },
+   {
+    "a": "Running back",
+    "t": "plankton",
+    "alias": [
+     "RB"
+    ]
+   },
+   {
+    "a": "Wide receiver",
+    "t": "plankton",
+    "alias": [
+     "WR"
+    ]
+   },
+   {
+    "a": "Tight end",
+    "t": "plankton",
+    "alias": [
+     "TE"
+    ]
+   },
+   {
+    "a": "Linebacker",
+    "t": "plankton"
+   },
+   {
+    "a": "Cornerback",
+    "t": "plankton",
+    "alias": [
+     "CB"
+    ]
+   },
+   {
+    "a": "Kicker",
+    "t": "tooclever"
+   },
+   {
+    "a": "Safety",
+    "t": "schooler"
+   },
+   {
+    "a": "Offensive tackle",
+    "t": "schooler"
+   },
+   {
+    "a": "Guard",
+    "t": "schooler"
+   },
+   {
+    "a": "Center",
+    "t": "schooler"
+   },
+   {
+    "a": "Defensive end",
+    "t": "schooler"
+   },
+   {
+    "a": "Defensive tackle",
+    "t": "schooler"
+   },
+   {
+    "a": "Punter",
+    "t": "schooler"
+   },
+   {
+    "a": "Fullback",
+    "t": "schooler"
+   },
+   {
+    "a": "Long snapper",
+    "t": "schooler"
+   },
+   {
+    "a": "Kick returner",
+    "t": "schooler"
+   },
+   {
+    "a": "Punt returner",
+    "t": "schooler"
+   },
+   {
+    "a": "Offensive lineman",
+    "t": "schooler"
+   },
+   {
+    "a": "Defensive lineman",
+    "t": "schooler"
+   },
+   {
+    "a": "Defensive back",
+    "t": "schooler"
+   },
+   {
+    "a": "Nose tackle",
+    "t": "rare"
+   },
+   {
+    "a": "Free safety",
+    "t": "rare"
+   },
+   {
+    "a": "Strong safety",
+    "t": "rare"
+   },
+   {
+    "a": "Middle linebacker",
+    "t": "rare"
+   },
+   {
+    "a": "Outside linebacker",
+    "t": "rare"
+   },
+   {
+    "a": "Inside linebacker",
+    "t": "rare"
+   },
+   {
+    "a": "Holder",
+    "t": "rare"
+   },
+   {
+    "a": "Slot receiver",
+    "t": "rare"
+   },
+   {
+    "a": "Edge rusher",
+    "t": "rare"
+   },
+   {
+    "a": "Wingback",
+    "t": "rare"
+   },
+   {
+    "a": "Tailback",
+    "t": "rare"
+   },
+   {
+    "a": "Flanker",
+    "t": "rare"
+   },
+   {
+    "a": "Split end",
+    "t": "rare"
+   },
+   {
+    "a": "Nickelback",
+    "t": "rare"
+   },
+   {
+    "a": "Dimeback",
+    "t": "rare"
+   },
+   {
+    "a": "H-back",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gunner",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jammer",
+    "t": "deepcut"
+   },
+   {
+    "a": "Upback",
+    "t": "deepcut"
+   },
+   {
+    "a": "Slotback",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jack linebacker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rush end",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mike linebacker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Will linebacker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sam linebacker",
+    "t": "deepcut"
+   },
+   {
+    "a": "Personal protector",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-nhl-teams",
+  "text": "Name an NHL team",
+  "answers": [
+   {
+    "a": "Toronto Maple Leafs",
+    "t": "plankton",
+    "alias": [
+     "Maple Leafs",
+     "Leafs"
+    ]
+   },
+   {
+    "a": "Montreal Canadiens",
+    "t": "plankton",
+    "alias": [
+     "Canadiens",
+     "Habs"
+    ]
+   },
+   {
+    "a": "Boston Bruins",
+    "t": "plankton",
+    "alias": [
+     "Bruins"
+    ]
+   },
+   {
+    "a": "Chicago Blackhawks",
+    "t": "plankton",
+    "alias": [
+     "Blackhawks"
+    ]
+   },
+   {
+    "a": "New York Rangers",
+    "t": "plankton",
+    "alias": [
+     "Rangers"
+    ]
+   },
+   {
+    "a": "Detroit Red Wings",
+    "t": "plankton",
+    "alias": [
+     "Red Wings"
+    ]
+   },
+   {
+    "a": "Pittsburgh Penguins",
+    "t": "schooler",
+    "alias": [
+     "Penguins"
+    ]
+   },
+   {
+    "a": "Edmonton Oilers",
+    "t": "schooler",
+    "alias": [
+     "Oilers"
+    ]
+   },
+   {
+    "a": "Philadelphia Flyers",
+    "t": "schooler",
+    "alias": [
+     "Flyers"
+    ]
+   },
+   {
+    "a": "Washington Capitals",
+    "t": "schooler",
+    "alias": [
+     "Capitals",
+     "Caps"
+    ]
+   },
+   {
+    "a": "Tampa Bay Lightning",
+    "t": "schooler",
+    "alias": [
+     "Lightning"
+    ]
+   },
+   {
+    "a": "Colorado Avalanche",
+    "t": "schooler",
+    "alias": [
+     "Avalanche",
+     "Avs"
+    ]
+   },
+   {
+    "a": "Vegas Golden Knights",
+    "t": "schooler",
+    "alias": [
+     "Golden Knights"
+    ]
+   },
+   {
+    "a": "Los Angeles Kings",
+    "t": "schooler",
+    "alias": [
+     "LA Kings"
+    ]
+   },
+   {
+    "a": "Vancouver Canucks",
+    "t": "schooler",
+    "alias": [
+     "Canucks"
+    ]
+   },
+   {
+    "a": "Calgary Flames",
+    "t": "schooler",
+    "alias": [
+     "Flames"
+    ]
+   },
+   {
+    "a": "New Jersey Devils",
+    "t": "rare",
+    "alias": [
+     "Devils"
+    ]
+   },
+   {
+    "a": "New York Islanders",
+    "t": "rare",
+    "alias": [
+     "Islanders"
+    ]
+   },
+   {
+    "a": "Dallas Stars",
+    "t": "rare",
+    "alias": [
+     "Stars"
+    ]
+   },
+   {
+    "a": "St. Louis Blues",
+    "t": "rare",
+    "alias": [
+     "Blues",
+     "St Louis Blues"
+    ]
+   },
+   {
+    "a": "Minnesota Wild",
+    "t": "rare",
+    "alias": [
+     "Wild"
+    ]
+   },
+   {
+    "a": "Ottawa Senators",
+    "t": "rare",
+    "alias": [
+     "Senators",
+     "Sens"
+    ]
+   },
+   {
+    "a": "Buffalo Sabres",
+    "t": "rare",
+    "alias": [
+     "Sabres"
+    ]
+   },
+   {
+    "a": "Carolina Hurricanes",
+    "t": "rare",
+    "alias": [
+     "Hurricanes",
+     "Canes"
+    ]
+   },
+   {
+    "a": "San Jose Sharks",
+    "t": "rare",
+    "alias": [
+     "Sharks"
+    ]
+   },
+   {
+    "a": "Anaheim Ducks",
+    "t": "rare",
+    "alias": [
+     "Ducks"
+    ]
+   },
+   {
+    "a": "Winnipeg Jets",
+    "t": "deepcut",
+    "alias": [
+     "Jets"
+    ]
+   },
+   {
+    "a": "Nashville Predators",
+    "t": "deepcut",
+    "alias": [
+     "Predators",
+     "Preds"
+    ]
+   },
+   {
+    "a": "Florida Panthers",
+    "t": "deepcut",
+    "alias": [
+     "Panthers"
+    ]
+   },
+   {
+    "a": "Columbus Blue Jackets",
+    "t": "deepcut",
+    "alias": [
+     "Blue Jackets"
+    ]
+   },
+   {
+    "a": "Seattle Kraken",
+    "t": "deepcut",
+    "alias": [
+     "Kraken"
+    ]
+   },
+   {
+    "a": "Utah Hockey Club",
+    "t": "krillion",
+    "alias": [
+     "Utah"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-golf-majors",
+  "text": "Name a golfer who has won a men's major championship (since 2000)",
+  "answers": [
+   {
+    "a": "Tiger Woods",
+    "t": "plankton",
+    "alias": [
+     "Woods"
+    ]
+   },
+   {
+    "a": "Rory McIlroy",
+    "t": "plankton",
+    "alias": [
+     "McIlroy"
+    ]
+   },
+   {
+    "a": "Phil Mickelson",
+    "t": "plankton",
+    "alias": [
+     "Mickelson"
+    ]
+   },
+   {
+    "a": "Jordan Spieth",
+    "t": "plankton",
+    "alias": [
+     "Spieth"
+    ]
+   },
+   {
+    "a": "Scottie Scheffler",
+    "t": "plankton",
+    "alias": [
+     "Scheffler"
+    ]
+   },
+   {
+    "a": "Brooks Koepka",
+    "t": "plankton",
+    "alias": [
+     "Koepka"
+    ]
+   },
+   {
+    "a": "Jon Rahm",
+    "t": "schooler",
+    "alias": [
+     "Rahm"
+    ]
+   },
+   {
+    "a": "Dustin Johnson",
+    "t": "schooler"
+   },
+   {
+    "a": "Bryson DeChambeau",
+    "t": "schooler",
+    "alias": [
+     "DeChambeau"
+    ]
+   },
+   {
+    "a": "Justin Thomas",
+    "t": "schooler"
+   },
+   {
+    "a": "Collin Morikawa",
+    "t": "schooler",
+    "alias": [
+     "Morikawa"
+    ]
+   },
+   {
+    "a": "Xander Schauffele",
+    "t": "schooler",
+    "alias": [
+     "Schauffele"
+    ]
+   },
+   {
+    "a": "Jason Day",
+    "t": "schooler"
+   },
+   {
+    "a": "Adam Scott",
+    "t": "schooler"
+   },
+   {
+    "a": "Sergio Garcia",
+    "t": "schooler",
+    "alias": [
+     "Garcia"
+    ]
+   },
+   {
+    "a": "Zach Johnson",
+    "t": "schooler"
+   },
+   {
+    "a": "Hideki Matsuyama",
+    "t": "schooler",
+    "alias": [
+     "Matsuyama"
+    ]
+   },
+   {
+    "a": "Cameron Smith",
+    "t": "schooler"
+   },
+   {
+    "a": "Padraig Harrington",
+    "t": "rare",
+    "alias": [
+     "Harrington"
+    ]
+   },
+   {
+    "a": "Ernie Els",
+    "t": "rare",
+    "alias": [
+     "Els"
+    ]
+   },
+   {
+    "a": "Vijay Singh",
+    "t": "rare",
+    "alias": [
+     "Singh"
+    ]
+   },
+   {
+    "a": "Justin Rose",
+    "t": "rare",
+    "alias": [
+     "Rose"
+    ]
+   },
+   {
+    "a": "Henrik Stenson",
+    "t": "rare",
+    "alias": [
+     "Stenson"
+    ]
+   },
+   {
+    "a": "Patrick Reed",
+    "t": "rare"
+   },
+   {
+    "a": "Bubba Watson",
+    "t": "rare",
+    "alias": [
+     "Watson"
+    ]
+   },
+   {
+    "a": "Francesco Molinari",
+    "t": "rare",
+    "alias": [
+     "Molinari"
+    ]
+   },
+   {
+    "a": "Jim Furyk",
+    "t": "rare",
+    "alias": [
+     "Furyk"
+    ]
+   },
+   {
+    "a": "Matt Fitzpatrick",
+    "t": "rare",
+    "alias": [
+     "Fitzpatrick"
+    ]
+   },
+   {
+    "a": "Wyndham Clark",
+    "t": "rare"
+   },
+   {
+    "a": "Brian Harman",
+    "t": "rare",
+    "alias": [
+     "Harman"
+    ]
+   },
+   {
+    "a": "Angel Cabrera",
+    "t": "rare",
+    "alias": [
+     "Cabrera"
+    ]
+   },
+   {
+    "a": "Martin Kaymer",
+    "t": "rare",
+    "alias": [
+     "Kaymer"
+    ]
+   },
+   {
+    "a": "Louis Oosthuizen",
+    "t": "rare",
+    "alias": [
+     "Oosthuizen"
+    ]
+   },
+   {
+    "a": "Charl Schwartzel",
+    "t": "rare",
+    "alias": [
+     "Schwartzel"
+    ]
+   },
+   {
+    "a": "Danny Willett",
+    "t": "rare",
+    "alias": [
+     "Willett"
+    ]
+   },
+   {
+    "a": "Trevor Immelman",
+    "t": "rare",
+    "alias": [
+     "Immelman"
+    ]
+   },
+   {
+    "a": "Retief Goosen",
+    "t": "rare",
+    "alias": [
+     "Goosen"
+    ]
+   },
+   {
+    "a": "Mike Weir",
+    "t": "rare",
+    "alias": [
+     "Weir"
+    ]
+   },
+   {
+    "a": "Stewart Cink",
+    "t": "rare",
+    "alias": [
+     "Cink"
+    ]
+   },
+   {
+    "a": "Lucas Glover",
+    "t": "rare",
+    "alias": [
+     "Glover"
+    ]
+   },
+   {
+    "a": "Keegan Bradley",
+    "t": "rare",
+    "alias": [
+     "Bradley"
+    ]
+   },
+   {
+    "a": "Webb Simpson",
+    "t": "rare",
+    "alias": [
+     "Simpson"
+    ]
+   },
+   {
+    "a": "Geoff Ogilvy",
+    "t": "rare",
+    "alias": [
+     "Ogilvy"
+    ]
+   },
+   {
+    "a": "Jimmy Walker",
+    "t": "rare"
+   },
+   {
+    "a": "Michael Campbell",
+    "t": "deepcut"
+   },
+   {
+    "a": "David Toms",
+    "t": "deepcut",
+    "alias": [
+     "Toms"
+    ]
+   },
+   {
+    "a": "Rich Beem",
+    "t": "deepcut",
+    "alias": [
+     "Beem"
+    ]
+   },
+   {
+    "a": "Ben Curtis",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shaun Micheel",
+    "t": "deepcut",
+    "alias": [
+     "Micheel"
+    ]
+   },
+   {
+    "a": "Y.E. Yang",
+    "t": "deepcut",
+    "alias": [
+     "YE Yang",
+     "Yang Yong-eun"
+    ]
+   },
+   {
+    "a": "Darren Clarke",
+    "t": "deepcut",
+    "alias": [
+     "Clarke"
+    ]
+   },
+   {
+    "a": "Todd Hamilton",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-soccer-positions",
+  "text": "Name a soccer position",
+  "answers": [
+   {
+    "a": "Goalkeeper",
+    "t": "plankton",
+    "alias": [
+     "Goalie",
+     "Keeper"
+    ]
+   },
+   {
+    "a": "Striker",
+    "t": "plankton"
+   },
+   {
+    "a": "Midfielder",
+    "t": "plankton"
+   },
+   {
+    "a": "Defender",
+    "t": "plankton"
+   },
+   {
+    "a": "Winger",
+    "t": "plankton"
+   },
+   {
+    "a": "Forward",
+    "t": "plankton"
+   },
+   {
+    "a": "Centre-back",
+    "t": "schooler",
+    "alias": [
+     "Center back",
+     "Centre back",
+     "Center-back"
+    ]
+   },
+   {
+    "a": "Full-back",
+    "t": "schooler",
+    "alias": [
+     "Fullback",
+     "Full back"
+    ]
+   },
+   {
+    "a": "Left back",
+    "t": "schooler"
+   },
+   {
+    "a": "Right back",
+    "t": "schooler"
+   },
+   {
+    "a": "Wing-back",
+    "t": "schooler",
+    "alias": [
+     "Wingback"
+    ]
+   },
+   {
+    "a": "Defensive midfielder",
+    "t": "schooler",
+    "alias": [
+     "Holding midfielder"
+    ]
+   },
+   {
+    "a": "Central midfielder",
+    "t": "schooler"
+   },
+   {
+    "a": "Attacking midfielder",
+    "t": "schooler"
+   },
+   {
+    "a": "Sweeper",
+    "t": "schooler"
+   },
+   {
+    "a": "Centre forward",
+    "t": "schooler",
+    "alias": [
+     "Center forward"
+    ]
+   },
+   {
+    "a": "Libero",
+    "t": "rare"
+   },
+   {
+    "a": "False nine",
+    "t": "rare",
+    "alias": [
+     "False 9"
+    ]
+   },
+   {
+    "a": "Second striker",
+    "t": "rare"
+   },
+   {
+    "a": "Box-to-box midfielder",
+    "t": "rare",
+    "alias": [
+     "Box to box"
+    ]
+   },
+   {
+    "a": "Playmaker",
+    "t": "rare"
+   },
+   {
+    "a": "Regista",
+    "t": "rare"
+   },
+   {
+    "a": "Trequartista",
+    "t": "rare"
+   },
+   {
+    "a": "Target man",
+    "t": "rare"
+   },
+   {
+    "a": "Poacher",
+    "t": "rare"
+   },
+   {
+    "a": "Wide midfielder",
+    "t": "rare"
+   },
+   {
+    "a": "Left winger",
+    "t": "rare"
+   },
+   {
+    "a": "Right winger",
+    "t": "rare"
+   },
+   {
+    "a": "Stopper",
+    "t": "rare"
+   },
+   {
+    "a": "Number 10",
+    "t": "rare",
+    "alias": [
+     "No. 10"
+    ]
+   },
+   {
+    "a": "Anchor man",
+    "t": "rare",
+    "alias": [
+     "Anchor"
+    ]
+   },
+   {
+    "a": "Inverted full-back",
+    "t": "rare",
+    "alias": [
+     "Inverted fullback"
+    ]
+   },
+   {
+    "a": "Deep-lying playmaker",
+    "t": "rare"
+   },
+   {
+    "a": "Mezzala",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carrilero",
+    "t": "deepcut"
+   },
+   {
+    "a": "Volante",
+    "t": "deepcut"
+   },
+   {
+    "a": "Fantasista",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mediapunta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pivot",
+    "t": "deepcut"
+   },
+   {
+    "a": "Enganche",
+    "t": "deepcut"
+   },
+   {
+    "a": "Inside forward",
+    "t": "deepcut"
+   },
+   {
+    "a": "Outside right",
+    "t": "deepcut"
+   },
+   {
+    "a": "Outside left",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wing half",
+    "t": "deepcut"
+   },
+   {
+    "a": "Inside left",
+    "t": "deepcut"
+   },
+   {
+    "a": "Inside right",
+    "t": "deepcut"
+   },
+   {
+    "a": "Raumdeuter",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-tour-de-france",
+  "text": "Name a cyclist who has won the Tour de France",
+  "answers": [
+   {
+    "a": "Lance Armstrong",
+    "t": "plankton",
+    "alias": [
+     "Armstrong"
+    ]
+   },
+   {
+    "a": "Eddy Merckx",
+    "t": "plankton",
+    "alias": [
+     "Merckx"
+    ]
+   },
+   {
+    "a": "Chris Froome",
+    "t": "plankton",
+    "alias": [
+     "Froome"
+    ]
+   },
+   {
+    "a": "Tadej Pogačar",
+    "t": "plankton",
+    "alias": [
+     "Tadej Pogacar",
+     "Pogacar"
+    ]
+   },
+   {
+    "a": "Miguel Indurain",
+    "t": "plankton",
+    "alias": [
+     "Indurain"
+    ]
+   },
+   {
+    "a": "Bradley Wiggins",
+    "t": "tooclever",
+    "alias": [
+     "Wiggins"
+    ]
+   },
+   {
+    "a": "Bernard Hinault",
+    "t": "schooler",
+    "alias": [
+     "Hinault"
+    ]
+   },
+   {
+    "a": "Greg LeMond",
+    "t": "schooler",
+    "alias": [
+     "LeMond"
+    ]
+   },
+   {
+    "a": "Jonas Vingegaard",
+    "t": "schooler",
+    "alias": [
+     "Vingegaard"
+    ]
+   },
+   {
+    "a": "Geraint Thomas",
+    "t": "schooler"
+   },
+   {
+    "a": "Egan Bernal",
+    "t": "schooler",
+    "alias": [
+     "Bernal"
+    ]
+   },
+   {
+    "a": "Vincenzo Nibali",
+    "t": "schooler",
+    "alias": [
+     "Nibali"
+    ]
+   },
+   {
+    "a": "Alberto Contador",
+    "t": "schooler",
+    "alias": [
+     "Contador"
+    ]
+   },
+   {
+    "a": "Jacques Anquetil",
+    "t": "schooler",
+    "alias": [
+     "Anquetil"
+    ]
+   },
+   {
+    "a": "Jan Ullrich",
+    "t": "schooler",
+    "alias": [
+     "Ullrich"
+    ]
+   },
+   {
+    "a": "Marco Pantani",
+    "t": "schooler",
+    "alias": [
+     "Pantani"
+    ]
+   },
+   {
+    "a": "Cadel Evans",
+    "t": "schooler"
+   },
+   {
+    "a": "Carlos Sastre",
+    "t": "rare",
+    "alias": [
+     "Sastre"
+    ]
+   },
+   {
+    "a": "Andy Schleck",
+    "t": "rare"
+   },
+   {
+    "a": "Óscar Pereiro",
+    "t": "rare",
+    "alias": [
+     "Oscar Pereiro",
+     "Pereiro"
+    ]
+   },
+   {
+    "a": "Bjarne Riis",
+    "t": "rare",
+    "alias": [
+     "Riis"
+    ]
+   },
+   {
+    "a": "Laurent Fignon",
+    "t": "rare",
+    "alias": [
+     "Fignon"
+    ]
+   },
+   {
+    "a": "Stephen Roche",
+    "t": "rare",
+    "alias": [
+     "Roche"
+    ]
+   },
+   {
+    "a": "Pedro Delgado",
+    "t": "rare",
+    "alias": [
+     "Delgado"
+    ]
+   },
+   {
+    "a": "Fausto Coppi",
+    "t": "rare",
+    "alias": [
+     "Coppi"
+    ]
+   },
+   {
+    "a": "Gino Bartali",
+    "t": "rare",
+    "alias": [
+     "Bartali"
+    ]
+   },
+   {
+    "a": "Lucien Van Impe",
+    "t": "rare",
+    "alias": [
+     "Van Impe"
+    ]
+   },
+   {
+    "a": "Joop Zoetemelk",
+    "t": "rare",
+    "alias": [
+     "Zoetemelk"
+    ]
+   },
+   {
+    "a": "Bernard Thévenet",
+    "t": "rare",
+    "alias": [
+     "Bernard Thevenet",
+     "Thevenet"
+    ]
+   },
+   {
+    "a": "Luis Ocaña",
+    "t": "rare",
+    "alias": [
+     "Luis Ocana",
+     "Ocana"
+    ]
+   },
+   {
+    "a": "Felice Gimondi",
+    "t": "rare",
+    "alias": [
+     "Gimondi"
+    ]
+   },
+   {
+    "a": "Roger Pingeon",
+    "t": "rare",
+    "alias": [
+     "Pingeon"
+    ]
+   },
+   {
+    "a": "Lucien Aimar",
+    "t": "rare",
+    "alias": [
+     "Aimar"
+    ]
+   },
+   {
+    "a": "Louison Bobet",
+    "t": "rare",
+    "alias": [
+     "Bobet"
+    ]
+   },
+   {
+    "a": "Ferdi Kübler",
+    "t": "rare",
+    "alias": [
+     "Ferdi Kubler",
+     "Kubler"
+    ]
+   },
+   {
+    "a": "Hugo Koblet",
+    "t": "rare",
+    "alias": [
+     "Koblet"
+    ]
+   },
+   {
+    "a": "Jean Robic",
+    "t": "rare",
+    "alias": [
+     "Robic"
+    ]
+   },
+   {
+    "a": "Maurice Garin",
+    "t": "deepcut",
+    "alias": [
+     "Garin"
+    ]
+   },
+   {
+    "a": "Louis Trousselier",
+    "t": "deepcut",
+    "alias": [
+     "Trousselier"
+    ]
+   },
+   {
+    "a": "Lucien Petit-Breton",
+    "t": "deepcut",
+    "alias": [
+     "Petit-Breton"
+    ]
+   },
+   {
+    "a": "François Faber",
+    "t": "deepcut",
+    "alias": [
+     "Francois Faber",
+     "Faber"
+    ]
+   },
+   {
+    "a": "Ottavio Bottecchia",
+    "t": "deepcut",
+    "alias": [
+     "Bottecchia"
+    ]
+   },
+   {
+    "a": "Henri Pélissier",
+    "t": "deepcut",
+    "alias": [
+     "Henri Pelissier",
+     "Pelissier"
+    ]
+   },
+   {
+    "a": "André Leducq",
+    "t": "deepcut",
+    "alias": [
+     "Andre Leducq",
+     "Leducq"
+    ]
+   },
+   {
+    "a": "Antonin Magne",
+    "t": "deepcut",
+    "alias": [
+     "Magne"
+    ]
+   },
+   {
+    "a": "Sylvère Maes",
+    "t": "deepcut",
+    "alias": [
+     "Sylvere Maes"
+    ]
+   },
+   {
+    "a": "Roger Lapébie",
+    "t": "deepcut",
+    "alias": [
+     "Roger Lapebie",
+     "Lapebie"
+    ]
+   },
+   {
+    "a": "Gustave Garrigou",
+    "t": "deepcut",
+    "alias": [
+     "Garrigou"
+    ]
+   },
+   {
+    "a": "Philippe Thys",
+    "t": "deepcut",
+    "alias": [
+     "Thys"
+    ]
+   },
+   {
+    "a": "Firmin Lambot",
+    "t": "deepcut",
+    "alias": [
+     "Lambot"
+    ]
+   },
+   {
+    "a": "Nicolas Frantz",
+    "t": "deepcut",
+    "alias": [
+     "Frantz"
+    ]
+   },
+   {
+    "a": "Lucien Buysse",
+    "t": "deepcut",
+    "alias": [
+     "Buysse"
+    ]
+   },
+   {
+    "a": "Romain Maes",
+    "t": "deepcut"
+   },
+   {
+    "a": "Odile Defraye",
+    "t": "deepcut",
+    "alias": [
+     "Defraye"
+    ]
+   },
+   {
+    "a": "Jan Janssen",
+    "t": "krillion",
+    "alias": [
+     "Janssen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-baseball-500hr",
+  "text": "Name a baseball player with 500+ career home runs",
+  "answers": [
+   {
+    "a": "Babe Ruth",
+    "t": "plankton",
+    "alias": [
+     "Ruth"
+    ]
+   },
+   {
+    "a": "Barry Bonds",
+    "t": "plankton",
+    "alias": [
+     "Bonds"
+    ]
+   },
+   {
+    "a": "Hank Aaron",
+    "t": "plankton",
+    "alias": [
+     "Aaron"
+    ]
+   },
+   {
+    "a": "Willie Mays",
+    "t": "plankton",
+    "alias": [
+     "Mays"
+    ]
+   },
+   {
+    "a": "Alex Rodriguez",
+    "t": "plankton",
+    "alias": [
+     "A-Rod",
+     "Rodriguez"
+    ]
+   },
+   {
+    "a": "Albert Pujols",
+    "t": "schooler",
+    "alias": [
+     "Pujols"
+    ]
+   },
+   {
+    "a": "Ken Griffey Jr.",
+    "t": "schooler",
+    "alias": [
+     "Ken Griffey Jr",
+     "Griffey"
+    ]
+   },
+   {
+    "a": "Sammy Sosa",
+    "t": "schooler",
+    "alias": [
+     "Sosa"
+    ]
+   },
+   {
+    "a": "Mark McGwire",
+    "t": "schooler",
+    "alias": [
+     "McGwire"
+    ]
+   },
+   {
+    "a": "Mickey Mantle",
+    "t": "schooler",
+    "alias": [
+     "Mantle"
+    ]
+   },
+   {
+    "a": "David Ortiz",
+    "t": "schooler",
+    "alias": [
+     "Ortiz"
+    ]
+   },
+   {
+    "a": "Reggie Jackson",
+    "t": "schooler"
+   },
+   {
+    "a": "Ted Williams",
+    "t": "schooler"
+   },
+   {
+    "a": "Mike Schmidt",
+    "t": "schooler",
+    "alias": [
+     "Schmidt"
+    ]
+   },
+   {
+    "a": "Frank Thomas",
+    "t": "schooler"
+   },
+   {
+    "a": "Jim Thome",
+    "t": "rare",
+    "alias": [
+     "Thome"
+    ]
+   },
+   {
+    "a": "Manny Ramirez",
+    "t": "rare",
+    "alias": [
+     "Manny"
+    ]
+   },
+   {
+    "a": "Frank Robinson",
+    "t": "rare"
+   },
+   {
+    "a": "Harmon Killebrew",
+    "t": "rare",
+    "alias": [
+     "Killebrew"
+    ]
+   },
+   {
+    "a": "Rafael Palmeiro",
+    "t": "rare",
+    "alias": [
+     "Palmeiro"
+    ]
+   },
+   {
+    "a": "Jimmie Foxx",
+    "t": "rare",
+    "alias": [
+     "Foxx"
+    ]
+   },
+   {
+    "a": "Willie McCovey",
+    "t": "rare",
+    "alias": [
+     "McCovey"
+    ]
+   },
+   {
+    "a": "Ernie Banks",
+    "t": "rare",
+    "alias": [
+     "Banks"
+    ]
+   },
+   {
+    "a": "Eddie Murray",
+    "t": "rare"
+   },
+   {
+    "a": "Mel Ott",
+    "t": "rare"
+   },
+   {
+    "a": "Miguel Cabrera",
+    "t": "rare",
+    "alias": [
+     "Cabrera"
+    ]
+   },
+   {
+    "a": "Gary Sheffield",
+    "t": "deepcut",
+    "alias": [
+     "Sheffield"
+    ]
+   },
+   {
+    "a": "Eddie Mathews",
+    "t": "krillion",
+    "alias": [
+     "Mathews"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-tennis-terms",
+  "text": "Name a tennis term",
+  "answers": [
+   {
+    "a": "Ace",
+    "t": "plankton"
+   },
+   {
+    "a": "Deuce",
+    "t": "plankton"
+   },
+   {
+    "a": "Love",
+    "t": "plankton"
+   },
+   {
+    "a": "Let",
+    "t": "plankton"
+   },
+   {
+    "a": "Fault",
+    "t": "plankton"
+   },
+   {
+    "a": "Double fault",
+    "t": "plankton"
+   },
+   {
+    "a": "Volley",
+    "t": "tooclever"
+   },
+   {
+    "a": "Lob",
+    "t": "schooler"
+   },
+   {
+    "a": "Backhand",
+    "t": "schooler"
+   },
+   {
+    "a": "Forehand",
+    "t": "schooler"
+   },
+   {
+    "a": "Serve",
+    "t": "schooler"
+   },
+   {
+    "a": "Smash",
+    "t": "schooler"
+   },
+   {
+    "a": "Overhead",
+    "t": "schooler"
+   },
+   {
+    "a": "Drop shot",
+    "t": "schooler"
+   },
+   {
+    "a": "Slice",
+    "t": "schooler"
+   },
+   {
+    "a": "Topspin",
+    "t": "schooler"
+   },
+   {
+    "a": "Rally",
+    "t": "schooler"
+   },
+   {
+    "a": "Break point",
+    "t": "schooler"
+   },
+   {
+    "a": "Set point",
+    "t": "schooler"
+   },
+   {
+    "a": "Match point",
+    "t": "schooler"
+   },
+   {
+    "a": "Advantage",
+    "t": "schooler"
+   },
+   {
+    "a": "Tiebreak",
+    "t": "schooler"
+   },
+   {
+    "a": "Baseline",
+    "t": "schooler"
+   },
+   {
+    "a": "Foot fault",
+    "t": "schooler"
+   },
+   {
+    "a": "Game point",
+    "t": "rare"
+   },
+   {
+    "a": "Tramlines",
+    "t": "rare"
+   },
+   {
+    "a": "Hawk-Eye",
+    "t": "rare"
+   },
+   {
+    "a": "Approach shot",
+    "t": "rare"
+   },
+   {
+    "a": "Passing shot",
+    "t": "rare"
+   },
+   {
+    "a": "Half volley",
+    "t": "rare"
+   },
+   {
+    "a": "Moonball",
+    "t": "rare"
+   },
+   {
+    "a": "Tweener",
+    "t": "rare"
+   },
+   {
+    "a": "Bagel",
+    "t": "rare"
+   },
+   {
+    "a": "Grand Slam",
+    "t": "rare"
+   },
+   {
+    "a": "Seed",
+    "t": "rare"
+   },
+   {
+    "a": "Wild card",
+    "t": "rare"
+   },
+   {
+    "a": "Qualifier",
+    "t": "rare"
+   },
+   {
+    "a": "Unforced error",
+    "t": "rare"
+   },
+   {
+    "a": "Winner",
+    "t": "rare"
+   },
+   {
+    "a": "Kick serve",
+    "t": "rare"
+   },
+   {
+    "a": "Second serve",
+    "t": "rare"
+   },
+   {
+    "a": "Let cord",
+    "t": "rare"
+   },
+   {
+    "a": "Challenge",
+    "t": "rare"
+   },
+   {
+    "a": "Singles",
+    "t": "rare"
+   },
+   {
+    "a": "Doubles",
+    "t": "rare"
+   },
+   {
+    "a": "Mixed doubles",
+    "t": "rare"
+   },
+   {
+    "a": "Service game",
+    "t": "rare"
+   },
+   {
+    "a": "Hold",
+    "t": "rare"
+   },
+   {
+    "a": "Break",
+    "t": "rare"
+   },
+   {
+    "a": "Deuce court",
+    "t": "rare"
+   },
+   {
+    "a": "Ad court",
+    "t": "rare"
+   },
+   {
+    "a": "Breadstick",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lucky loser",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chip and charge",
+    "t": "deepcut"
+   },
+   {
+    "a": "Net cord",
+    "t": "deepcut"
+   },
+   {
+    "a": "Down the line",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cross-court",
+    "t": "deepcut"
+   },
+   {
+    "a": "Drop volley",
+    "t": "deepcut"
+   },
+   {
+    "a": "Serve and volley",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sliced serve",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flat serve",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tennis elbow",
+    "t": "deepcut"
+   },
+   {
+    "a": "Clay court",
+    "t": "deepcut"
+   },
+   {
+    "a": "Grass court",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hard court",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chair umpire",
+    "t": "deepcut"
+   },
+   {
+    "a": "Line judge",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ball kid",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ball boy",
+    "t": "deepcut"
+   },
+   {
+    "a": "Golden set",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-olympic-hosts",
+  "text": "Name a city that has hosted the Olympic Games (Summer or Winter, through 2024)",
+  "answers": [
+   {
+    "a": "Paris",
+    "t": "plankton"
+   },
+   {
+    "a": "London",
+    "t": "plankton"
+   },
+   {
+    "a": "Los Angeles",
+    "t": "plankton"
+   },
+   {
+    "a": "Tokyo",
+    "t": "plankton"
+   },
+   {
+    "a": "Athens",
+    "t": "plankton"
+   },
+   {
+    "a": "Beijing",
+    "t": "plankton"
+   },
+   {
+    "a": "Rio de Janeiro",
+    "t": "tooclever",
+    "alias": [
+     "Rio"
+    ]
+   },
+   {
+    "a": "Sydney",
+    "t": "schooler"
+   },
+   {
+    "a": "Atlanta",
+    "t": "schooler"
+   },
+   {
+    "a": "Barcelona",
+    "t": "schooler"
+   },
+   {
+    "a": "Seoul",
+    "t": "schooler"
+   },
+   {
+    "a": "Moscow",
+    "t": "schooler"
+   },
+   {
+    "a": "Montreal",
+    "t": "schooler"
+   },
+   {
+    "a": "Munich",
+    "t": "schooler"
+   },
+   {
+    "a": "Mexico City",
+    "t": "schooler"
+   },
+   {
+    "a": "Rome",
+    "t": "schooler"
+   },
+   {
+    "a": "Vancouver",
+    "t": "schooler"
+   },
+   {
+    "a": "Sochi",
+    "t": "schooler"
+   },
+   {
+    "a": "Salt Lake City",
+    "t": "schooler"
+   },
+   {
+    "a": "Lake Placid",
+    "t": "schooler"
+   },
+   {
+    "a": "Calgary",
+    "t": "schooler"
+   },
+   {
+    "a": "Melbourne",
+    "t": "rare"
+   },
+   {
+    "a": "Helsinki",
+    "t": "rare"
+   },
+   {
+    "a": "Amsterdam",
+    "t": "rare"
+   },
+   {
+    "a": "Antwerp",
+    "t": "rare"
+   },
+   {
+    "a": "St. Louis",
+    "t": "rare",
+    "alias": [
+     "Saint Louis"
+    ]
+   },
+   {
+    "a": "Stockholm",
+    "t": "rare"
+   },
+   {
+    "a": "Berlin",
+    "t": "rare"
+   },
+   {
+    "a": "Nagano",
+    "t": "rare"
+   },
+   {
+    "a": "Lillehammer",
+    "t": "rare"
+   },
+   {
+    "a": "Sarajevo",
+    "t": "rare"
+   },
+   {
+    "a": "Innsbruck",
+    "t": "rare"
+   },
+   {
+    "a": "Turin",
+    "t": "rare",
+    "alias": [
+     "Torino"
+    ]
+   },
+   {
+    "a": "Pyeongchang",
+    "t": "rare"
+   },
+   {
+    "a": "Albertville",
+    "t": "rare"
+   },
+   {
+    "a": "Oslo",
+    "t": "rare"
+   },
+   {
+    "a": "Chamonix",
+    "t": "rare"
+   },
+   {
+    "a": "Sapporo",
+    "t": "rare"
+   },
+   {
+    "a": "Grenoble",
+    "t": "rare"
+   },
+   {
+    "a": "Cortina d'Ampezzo",
+    "t": "rare",
+    "alias": [
+     "Cortina"
+    ]
+   },
+   {
+    "a": "St. Moritz",
+    "t": "rare",
+    "alias": [
+     "Saint Moritz"
+    ]
+   },
+   {
+    "a": "Squaw Valley",
+    "t": "deepcut",
+    "alias": [
+     "Olympic Valley"
+    ]
+   },
+   {
+    "a": "Garmisch-Partenkirchen",
+    "t": "krillion",
+    "alias": [
+     "Garmisch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-mls-teams",
+  "text": "Name an MLS team (2024 season)",
+  "answers": [
+   {
+    "a": "Inter Miami",
+    "t": "plankton",
+    "alias": [
+     "Inter Miami CF"
+    ]
+   },
+   {
+    "a": "LA Galaxy",
+    "t": "plankton",
+    "alias": [
+     "Galaxy"
+    ]
+   },
+   {
+    "a": "LAFC",
+    "t": "plankton",
+    "alias": [
+     "Los Angeles FC"
+    ]
+   },
+   {
+    "a": "Seattle Sounders",
+    "t": "plankton",
+    "alias": [
+     "Sounders"
+    ]
+   },
+   {
+    "a": "Atlanta United",
+    "t": "plankton"
+   },
+   {
+    "a": "New York Red Bulls",
+    "t": "schooler",
+    "alias": [
+     "Red Bulls"
+    ]
+   },
+   {
+    "a": "New York City FC",
+    "t": "schooler",
+    "alias": [
+     "NYCFC"
+    ]
+   },
+   {
+    "a": "Portland Timbers",
+    "t": "schooler",
+    "alias": [
+     "Timbers"
+    ]
+   },
+   {
+    "a": "Philadelphia Union",
+    "t": "schooler",
+    "alias": [
+     "Union"
+    ]
+   },
+   {
+    "a": "Toronto FC",
+    "t": "schooler"
+   },
+   {
+    "a": "Orlando City",
+    "t": "schooler"
+   },
+   {
+    "a": "Sporting Kansas City",
+    "t": "schooler"
+   },
+   {
+    "a": "Columbus Crew",
+    "t": "schooler"
+   },
+   {
+    "a": "D.C. United",
+    "t": "schooler",
+    "alias": [
+     "DC United"
+    ]
+   },
+   {
+    "a": "FC Dallas",
+    "t": "rare"
+   },
+   {
+    "a": "Houston Dynamo",
+    "t": "rare",
+    "alias": [
+     "Dynamo"
+    ]
+   },
+   {
+    "a": "Colorado Rapids",
+    "t": "rare",
+    "alias": [
+     "Rapids"
+    ]
+   },
+   {
+    "a": "Minnesota United",
+    "t": "rare"
+   },
+   {
+    "a": "San Jose Earthquakes",
+    "t": "rare",
+    "alias": [
+     "Earthquakes"
+    ]
+   },
+   {
+    "a": "New England Revolution",
+    "t": "rare",
+    "alias": [
+     "Revolution",
+     "Revs"
+    ]
+   },
+   {
+    "a": "Chicago Fire",
+    "t": "rare"
+   },
+   {
+    "a": "Vancouver Whitecaps",
+    "t": "rare",
+    "alias": [
+     "Whitecaps"
+    ]
+   },
+   {
+    "a": "CF Montréal",
+    "t": "rare",
+    "alias": [
+     "CF Montreal",
+     "Montreal Impact"
+    ]
+   },
+   {
+    "a": "Nashville SC",
+    "t": "rare"
+   },
+   {
+    "a": "FC Cincinnati",
+    "t": "rare"
+   },
+   {
+    "a": "Austin FC",
+    "t": "deepcut"
+   },
+   {
+    "a": "Charlotte FC",
+    "t": "deepcut"
+   },
+   {
+    "a": "St. Louis City SC",
+    "t": "deepcut",
+    "alias": [
+     "St. Louis City"
+    ]
+   },
+   {
+    "a": "Real Salt Lake",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-nba-mvp",
+  "text": "Name an NBA Most Valuable Player award winner (through 2024)",
+  "answers": [
+   {
+    "a": "LeBron James",
+    "t": "plankton",
+    "alias": [
+     "LeBron"
+    ]
+   },
+   {
+    "a": "Michael Jordan",
+    "t": "plankton",
+    "alias": [
+     "Jordan"
+    ]
+   },
+   {
+    "a": "Kobe Bryant",
+    "t": "plankton",
+    "alias": [
+     "Kobe"
+    ]
+   },
+   {
+    "a": "Stephen Curry",
+    "t": "plankton",
+    "alias": [
+     "Steph Curry",
+     "Curry"
+    ]
+   },
+   {
+    "a": "Shaquille O'Neal",
+    "t": "plankton",
+    "alias": [
+     "Shaq"
+    ]
+   },
+   {
+    "a": "Magic Johnson",
+    "t": "plankton",
+    "alias": [
+     "Magic"
+    ]
+   },
+   {
+    "a": "Kareem Abdul-Jabbar",
+    "t": "schooler",
+    "alias": [
+     "Kareem"
+    ]
+   },
+   {
+    "a": "Larry Bird",
+    "t": "schooler",
+    "alias": [
+     "Bird"
+    ]
+   },
+   {
+    "a": "Giannis Antetokounmpo",
+    "t": "schooler",
+    "alias": [
+     "Giannis"
+    ]
+   },
+   {
+    "a": "Nikola Jokić",
+    "t": "schooler",
+    "alias": [
+     "Nikola Jokic",
+     "Jokic"
+    ]
+   },
+   {
+    "a": "Kevin Durant",
+    "t": "schooler",
+    "alias": [
+     "Durant"
+    ]
+   },
+   {
+    "a": "Tim Duncan",
+    "t": "schooler",
+    "alias": [
+     "Duncan"
+    ]
+   },
+   {
+    "a": "Allen Iverson",
+    "t": "schooler",
+    "alias": [
+     "Iverson"
+    ]
+   },
+   {
+    "a": "Dirk Nowitzki",
+    "t": "schooler",
+    "alias": [
+     "Dirk"
+    ]
+   },
+   {
+    "a": "Steve Nash",
+    "t": "schooler",
+    "alias": [
+     "Nash"
+    ]
+   },
+   {
+    "a": "James Harden",
+    "t": "schooler",
+    "alias": [
+     "Harden"
+    ]
+   },
+   {
+    "a": "Russell Westbrook",
+    "t": "schooler",
+    "alias": [
+     "Westbrook"
+    ]
+   },
+   {
+    "a": "Wilt Chamberlain",
+    "t": "schooler",
+    "alias": [
+     "Wilt"
+    ]
+   },
+   {
+    "a": "Bill Russell",
+    "t": "schooler"
+   },
+   {
+    "a": "Hakeem Olajuwon",
+    "t": "schooler",
+    "alias": [
+     "Olajuwon"
+    ]
+   },
+   {
+    "a": "Charles Barkley",
+    "t": "schooler",
+    "alias": [
+     "Barkley"
+    ]
+   },
+   {
+    "a": "Karl Malone",
+    "t": "schooler"
+   },
+   {
+    "a": "Kevin Garnett",
+    "t": "rare",
+    "alias": [
+     "Garnett"
+    ]
+   },
+   {
+    "a": "Derrick Rose",
+    "t": "rare"
+   },
+   {
+    "a": "Joel Embiid",
+    "t": "rare",
+    "alias": [
+     "Embiid"
+    ]
+   },
+   {
+    "a": "Moses Malone",
+    "t": "rare"
+   },
+   {
+    "a": "Julius Erving",
+    "t": "rare",
+    "alias": [
+     "Dr. J"
+    ]
+   },
+   {
+    "a": "David Robinson",
+    "t": "rare"
+   },
+   {
+    "a": "Oscar Robertson",
+    "t": "rare"
+   },
+   {
+    "a": "Bob Pettit",
+    "t": "rare"
+   },
+   {
+    "a": "Bob Cousy",
+    "t": "rare"
+   },
+   {
+    "a": "Bill Walton",
+    "t": "rare"
+   },
+   {
+    "a": "Willis Reed",
+    "t": "rare"
+   },
+   {
+    "a": "Dave Cowens",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bob McAdoo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wes Unseld",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-f1-circuits",
+  "text": "Name a Formula 1 circuit",
+  "answers": [
+   {
+    "a": "Monaco",
+    "t": "plankton",
+    "alias": [
+     "Circuit de Monaco"
+    ]
+   },
+   {
+    "a": "Silverstone",
+    "t": "plankton"
+   },
+   {
+    "a": "Monza",
+    "t": "plankton"
+   },
+   {
+    "a": "Spa-Francorchamps",
+    "t": "plankton",
+    "alias": [
+     "Spa"
+    ]
+   },
+   {
+    "a": "Suzuka",
+    "t": "plankton"
+   },
+   {
+    "a": "Interlagos",
+    "t": "tooclever",
+    "alias": [
+     "Autódromo José Carlos Pace"
+    ]
+   },
+   {
+    "a": "Albert Park",
+    "t": "schooler",
+    "alias": [
+     "Melbourne"
+    ]
+   },
+   {
+    "a": "Circuit of the Americas",
+    "t": "schooler",
+    "alias": [
+     "COTA"
+    ]
+   },
+   {
+    "a": "Bahrain International Circuit",
+    "t": "schooler",
+    "alias": [
+     "Sakhir"
+    ]
+   },
+   {
+    "a": "Jeddah Corniche Circuit",
+    "t": "schooler",
+    "alias": [
+     "Jeddah"
+    ]
+   },
+   {
+    "a": "Baku City Circuit",
+    "t": "schooler",
+    "alias": [
+     "Baku"
+    ]
+   },
+   {
+    "a": "Marina Bay",
+    "t": "schooler",
+    "alias": [
+     "Singapore"
+    ]
+   },
+   {
+    "a": "Hungaroring",
+    "t": "schooler"
+   },
+   {
+    "a": "Zandvoort",
+    "t": "schooler"
+   },
+   {
+    "a": "Imola",
+    "t": "schooler"
+   },
+   {
+    "a": "Circuit de Barcelona-Catalunya",
+    "t": "schooler",
+    "alias": [
+     "Barcelona-Catalunya",
+     "Barcelona"
+    ]
+   },
+   {
+    "a": "Red Bull Ring",
+    "t": "schooler",
+    "alias": [
+     "Spielberg"
+    ]
+   },
+   {
+    "a": "Circuit Gilles Villeneuve",
+    "t": "schooler",
+    "alias": [
+     "Montreal"
+    ]
+   },
+   {
+    "a": "Miami International Autodrome",
+    "t": "schooler",
+    "alias": [
+     "Miami"
+    ]
+   },
+   {
+    "a": "Las Vegas Strip Circuit",
+    "t": "schooler"
+   },
+   {
+    "a": "Yas Marina",
+    "t": "schooler"
+   },
+   {
+    "a": "Nürburgring",
+    "t": "schooler",
+    "alias": [
+     "Nurburgring"
+    ]
+   },
+   {
+    "a": "Losail International Circuit",
+    "t": "rare",
+    "alias": [
+     "Losail"
+    ]
+   },
+   {
+    "a": "Shanghai International Circuit",
+    "t": "rare",
+    "alias": [
+     "Shanghai"
+    ]
+   },
+   {
+    "a": "Autódromo Hermanos Rodríguez",
+    "t": "rare",
+    "alias": [
+     "Mexico City"
+    ]
+   },
+   {
+    "a": "Hockenheim",
+    "t": "rare",
+    "alias": [
+     "Hockenheimring"
+    ]
+   },
+   {
+    "a": "Sepang",
+    "t": "rare"
+   },
+   {
+    "a": "Istanbul Park",
+    "t": "rare"
+   },
+   {
+    "a": "Paul Ricard",
+    "t": "rare",
+    "alias": [
+     "Circuit Paul Ricard"
+    ]
+   },
+   {
+    "a": "Mugello",
+    "t": "rare"
+   },
+   {
+    "a": "Portimão",
+    "t": "rare",
+    "alias": [
+     "Algarve International Circuit"
+    ]
+   },
+   {
+    "a": "Sochi Autodrom",
+    "t": "rare",
+    "alias": [
+     "Sochi"
+    ]
+   },
+   {
+    "a": "Fuji Speedway",
+    "t": "rare",
+    "alias": [
+     "Fuji"
+    ]
+   },
+   {
+    "a": "Magny-Cours",
+    "t": "rare"
+   },
+   {
+    "a": "Indianapolis Motor Speedway",
+    "t": "rare",
+    "alias": [
+     "Indianapolis"
+    ]
+   },
+   {
+    "a": "Watkins Glen",
+    "t": "rare"
+   },
+   {
+    "a": "Kyalami",
+    "t": "rare"
+   },
+   {
+    "a": "Estoril",
+    "t": "rare"
+   },
+   {
+    "a": "Jerez",
+    "t": "rare"
+   },
+   {
+    "a": "Adelaide",
+    "t": "rare",
+    "alias": [
+     "Adelaide Street Circuit"
+    ]
+   },
+   {
+    "a": "Brands Hatch",
+    "t": "rare"
+   },
+   {
+    "a": "Zolder",
+    "t": "rare"
+   },
+   {
+    "a": "Dijon-Prenois",
+    "t": "rare",
+    "alias": [
+     "Dijon"
+    ]
+   },
+   {
+    "a": "Long Beach",
+    "t": "rare"
+   },
+   {
+    "a": "Jarama",
+    "t": "deepcut"
+   },
+   {
+    "a": "Montjuïc",
+    "t": "deepcut",
+    "alias": [
+     "Montjuic"
+    ]
+   },
+   {
+    "a": "Detroit",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dallas Fair Park",
+    "t": "deepcut",
+    "alias": [
+     "Dallas"
+    ]
+   },
+   {
+    "a": "Buddh International Circuit",
+    "t": "deepcut",
+    "alias": [
+     "Buddh"
+    ]
+   },
+   {
+    "a": "Korea International Circuit",
+    "t": "deepcut",
+    "alias": [
+     "Yeongam"
+    ]
+   },
+   {
+    "a": "Valencia Street Circuit",
+    "t": "deepcut",
+    "alias": [
+     "Valencia"
+    ]
+   },
+   {
+    "a": "Phoenix Street Circuit",
+    "t": "deepcut",
+    "alias": [
+     "Phoenix"
+    ]
+   },
+   {
+    "a": "Reims-Gueux",
+    "t": "deepcut",
+    "alias": [
+     "Reims"
+    ]
+   },
+   {
+    "a": "Rouen-Les-Essarts",
+    "t": "deepcut",
+    "alias": [
+     "Rouen"
+    ]
+   },
+   {
+    "a": "Anderstorp",
+    "t": "deepcut"
+   },
+   {
+    "a": "Osterreichring",
+    "t": "deepcut",
+    "alias": [
+     "Österreichring"
+    ]
+   },
+   {
+    "a": "TI Aida",
+    "t": "deepcut",
+    "alias": [
+     "Aida"
+    ]
+   },
+   {
+    "a": "Donington Park",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pescara",
+    "t": "deepcut"
+   },
+   {
+    "a": "Aintree",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-rugby-nations",
+  "text": "Name a national rugby union team",
+  "answers": [
+   {
+    "a": "New Zealand",
+    "t": "plankton",
+    "alias": [
+     "All Blacks"
+    ]
+   },
+   {
+    "a": "South Africa",
+    "t": "plankton",
+    "alias": [
+     "Springboks"
+    ]
+   },
+   {
+    "a": "England",
+    "t": "plankton"
+   },
+   {
+    "a": "Ireland",
+    "t": "plankton"
+   },
+   {
+    "a": "Australia",
+    "t": "plankton",
+    "alias": [
+     "Wallabies"
+    ]
+   },
+   {
+    "a": "Wales",
+    "t": "plankton"
+   },
+   {
+    "a": "France",
+    "t": "tooclever"
+   },
+   {
+    "a": "Scotland",
+    "t": "schooler"
+   },
+   {
+    "a": "Argentina",
+    "t": "schooler",
+    "alias": [
+     "Pumas"
+    ]
+   },
+   {
+    "a": "Italy",
+    "t": "schooler"
+   },
+   {
+    "a": "Fiji",
+    "t": "schooler"
+   },
+   {
+    "a": "Japan",
+    "t": "schooler"
+   },
+   {
+    "a": "Samoa",
+    "t": "schooler"
+   },
+   {
+    "a": "Tonga",
+    "t": "schooler"
+   },
+   {
+    "a": "Georgia",
+    "t": "schooler"
+   },
+   {
+    "a": "Namibia",
+    "t": "schooler"
+   },
+   {
+    "a": "Uruguay",
+    "t": "schooler"
+   },
+   {
+    "a": "Canada",
+    "t": "schooler"
+   },
+   {
+    "a": "USA",
+    "t": "schooler",
+    "alias": [
+     "United States"
+    ]
+   },
+   {
+    "a": "Romania",
+    "t": "schooler"
+   },
+   {
+    "a": "Portugal",
+    "t": "rare"
+   },
+   {
+    "a": "Spain",
+    "t": "rare"
+   },
+   {
+    "a": "Chile",
+    "t": "rare"
+   },
+   {
+    "a": "Zimbabwe",
+    "t": "rare"
+   },
+   {
+    "a": "Russia",
+    "t": "rare"
+   },
+   {
+    "a": "Netherlands",
+    "t": "rare"
+   },
+   {
+    "a": "Germany",
+    "t": "rare"
+   },
+   {
+    "a": "Kenya",
+    "t": "rare"
+   },
+   {
+    "a": "Brazil",
+    "t": "rare"
+   },
+   {
+    "a": "Hong Kong",
+    "t": "rare"
+   },
+   {
+    "a": "Belgium",
+    "t": "rare"
+   },
+   {
+    "a": "Paraguay",
+    "t": "rare"
+   },
+   {
+    "a": "Uganda",
+    "t": "rare"
+   },
+   {
+    "a": "Ivory Coast",
+    "t": "rare"
+   },
+   {
+    "a": "Madagascar",
+    "t": "rare"
+   },
+   {
+    "a": "Sweden",
+    "t": "rare"
+   },
+   {
+    "a": "Poland",
+    "t": "rare"
+   },
+   {
+    "a": "Lithuania",
+    "t": "rare"
+   },
+   {
+    "a": "Czech Republic",
+    "t": "rare"
+   },
+   {
+    "a": "Moldova",
+    "t": "rare"
+   },
+   {
+    "a": "Ukraine",
+    "t": "rare"
+   },
+   {
+    "a": "Papua New Guinea",
+    "t": "rare"
+   },
+   {
+    "a": "Sri Lanka",
+    "t": "rare"
+   },
+   {
+    "a": "Kazakhstan",
+    "t": "rare"
+   },
+   {
+    "a": "South Korea",
+    "t": "rare"
+   },
+   {
+    "a": "Philippines",
+    "t": "rare"
+   },
+   {
+    "a": "Tunisia",
+    "t": "rare"
+   },
+   {
+    "a": "Morocco",
+    "t": "rare"
+   },
+   {
+    "a": "Senegal",
+    "t": "rare"
+   },
+   {
+    "a": "Zambia",
+    "t": "rare"
+   },
+   {
+    "a": "Trinidad and Tobago",
+    "t": "rare"
+   },
+   {
+    "a": "Jamaica",
+    "t": "rare"
+   },
+   {
+    "a": "Cayman Islands",
+    "t": "deepcut"
+   },
+   {
+    "a": "Malaysia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cook Islands",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sports-bundesliga-clubs",
+  "text": "Name a Bundesliga club (2024-25 season)",
+  "answers": [
+   {
+    "a": "Bayern Munich",
+    "t": "plankton",
+    "alias": [
+     "Bayern",
+     "FC Bayern",
+     "Bayern München"
+    ]
+   },
+   {
+    "a": "Borussia Dortmund",
+    "t": "plankton",
+    "alias": [
+     "Dortmund",
+     "BVB"
+    ]
+   },
+   {
+    "a": "Bayer Leverkusen",
+    "t": "plankton",
+    "alias": [
+     "Leverkusen"
+    ]
+   },
+   {
+    "a": "RB Leipzig",
+    "t": "schooler",
+    "alias": [
+     "Leipzig"
+    ]
+   },
+   {
+    "a": "Eintracht Frankfurt",
+    "t": "schooler",
+    "alias": [
+     "Frankfurt"
+    ]
+   },
+   {
+    "a": "VfB Stuttgart",
+    "t": "schooler",
+    "alias": [
+     "Stuttgart"
+    ]
+   },
+   {
+    "a": "VfL Wolfsburg",
+    "t": "schooler",
+    "alias": [
+     "Wolfsburg"
+    ]
+   },
+   {
+    "a": "Borussia Mönchengladbach",
+    "t": "schooler",
+    "alias": [
+     "Borussia Monchengladbach",
+     "Gladbach",
+     "Mönchengladbach"
+    ]
+   },
+   {
+    "a": "SC Freiburg",
+    "t": "rare",
+    "alias": [
+     "Freiburg"
+    ]
+   },
+   {
+    "a": "TSG Hoffenheim",
+    "t": "rare",
+    "alias": [
+     "Hoffenheim"
+    ]
+   },
+   {
+    "a": "Mainz 05",
+    "t": "rare",
+    "alias": [
+     "Mainz"
+    ]
+   },
+   {
+    "a": "FC Augsburg",
+    "t": "rare",
+    "alias": [
+     "Augsburg"
+    ]
+   },
+   {
+    "a": "Werder Bremen",
+    "t": "rare",
+    "alias": [
+     "Bremen"
+    ]
+   },
+   {
+    "a": "Union Berlin",
+    "t": "rare"
+   },
+   {
+    "a": "VfL Bochum",
+    "t": "deepcut",
+    "alias": [
+     "Bochum"
+    ]
+   },
+   {
+    "a": "1. FC Heidenheim",
+    "t": "deepcut",
+    "alias": [
+     "Heidenheim"
+    ]
+   },
+   {
+    "a": "FC St. Pauli",
+    "t": "deepcut",
+    "alias": [
+     "St. Pauli",
+     "St Pauli"
+    ]
+   },
+   {
+    "a": "Holstein Kiel",
+    "t": "krillion",
+    "alias": [
+     "Kiel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-super-bowl-winners",
+  "text": "Name an NFL team that has won a Super Bowl (through Super Bowl LVIII)",
+  "answers": [
+   {
+    "a": "New England Patriots",
+    "t": "plankton",
+    "alias": [
+     "Patriots"
+    ]
+   },
+   {
+    "a": "Pittsburgh Steelers",
+    "t": "plankton",
+    "alias": [
+     "Steelers"
+    ]
+   },
+   {
+    "a": "Dallas Cowboys",
+    "t": "plankton",
+    "alias": [
+     "Cowboys"
+    ]
+   },
+   {
+    "a": "San Francisco 49ers",
+    "t": "plankton",
+    "alias": [
+     "49ers",
+     "Niners"
+    ]
+   },
+   {
+    "a": "Kansas City Chiefs",
+    "t": "plankton",
+    "alias": [
+     "Chiefs"
+    ]
+   },
+   {
+    "a": "Green Bay Packers",
+    "t": "plankton",
+    "alias": [
+     "Packers"
+    ]
+   },
+   {
+    "a": "New York Giants",
+    "t": "schooler"
+   },
+   {
+    "a": "Denver Broncos",
+    "t": "schooler",
+    "alias": [
+     "Broncos"
+    ]
+   },
+   {
+    "a": "Las Vegas Raiders",
+    "t": "schooler",
+    "alias": [
+     "Raiders",
+     "Oakland Raiders"
+    ]
+   },
+   {
+    "a": "Baltimore Ravens",
+    "t": "schooler",
+    "alias": [
+     "Ravens"
+    ]
+   },
+   {
+    "a": "Seattle Seahawks",
+    "t": "schooler",
+    "alias": [
+     "Seahawks"
+    ]
+   },
+   {
+    "a": "Philadelphia Eagles",
+    "t": "schooler",
+    "alias": [
+     "Eagles"
+    ]
+   },
+   {
+    "a": "Los Angeles Rams",
+    "t": "schooler",
+    "alias": [
+     "Rams",
+     "St. Louis Rams"
+    ]
+   },
+   {
+    "a": "Chicago Bears",
+    "t": "rare",
+    "alias": [
+     "Bears"
+    ]
+   },
+   {
+    "a": "Indianapolis Colts",
+    "t": "rare",
+    "alias": [
+     "Colts"
+    ]
+   },
+   {
+    "a": "Miami Dolphins",
+    "t": "rare",
+    "alias": [
+     "Dolphins"
+    ]
+   },
+   {
+    "a": "Tampa Bay Buccaneers",
+    "t": "rare",
+    "alias": [
+     "Buccaneers",
+     "Bucs"
+    ]
+   },
+   {
+    "a": "New Orleans Saints",
+    "t": "rare",
+    "alias": [
+     "Saints"
+    ]
+   },
+   {
+    "a": "Washington Commanders",
+    "t": "rare",
+    "alias": [
+     "Commanders",
+     "Washington Redskins"
+    ]
+   },
+   {
+    "a": "New York Jets",
+    "t": "krillion",
+    "alias": [
+     "Jets"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sports-wc-hosts",
+  "text": "Name a country that has hosted the men's FIFA World Cup (through 2022)",
+  "answers": [
+   {
+    "a": "Brazil",
+    "t": "plankton"
+   },
+   {
+    "a": "Germany",
+    "t": "plankton",
+    "alias": [
+     "West Germany"
+    ]
+   },
+   {
+    "a": "USA",
+    "t": "plankton",
+    "alias": [
+     "United States"
+    ]
+   },
+   {
+    "a": "France",
+    "t": "plankton"
+   },
+   {
+    "a": "England",
+    "t": "plankton"
+   },
+   {
+    "a": "Mexico",
+    "t": "plankton"
+   },
+   {
+    "a": "Qatar",
+    "t": "tooclever"
+   },
+   {
+    "a": "Italy",
+    "t": "schooler"
+   },
+   {
+    "a": "Spain",
+    "t": "schooler"
+   },
+   {
+    "a": "Argentina",
+    "t": "schooler"
+   },
+   {
+    "a": "Russia",
+    "t": "schooler"
+   },
+   {
+    "a": "South Africa",
+    "t": "schooler"
+   },
+   {
+    "a": "Japan",
+    "t": "schooler"
+   },
+   {
+    "a": "South Korea",
+    "t": "schooler",
+    "alias": [
+     "Korea"
+    ]
+   },
+   {
+    "a": "Uruguay",
+    "t": "rare"
+   },
+   {
+    "a": "Sweden",
+    "t": "rare"
+   },
+   {
+    "a": "Switzerland",
+    "t": "rare"
+   },
+   {
+    "a": "Chile",
+    "t": "krillion"
+   }
+  ]
+ }
+]

@@ -19,6 +19,7 @@ A perfect dive scores 700 and reaches the trench floor at 7,000 m.
 - **Daily dive** (`/`): same prompts for everyone, resets at midnight New York time, one attempt, streaks.
 - **Unlimited** (`/unlimited/classic`): seven random prompts, as often as you like. Pick a category (mixed, geography, everyday, pop culture, nature); prompts don't repeat until you've seen every one in the category.
 - **Archive** (`/archive`): replay any past daily dive (doesn't affect your streak).
+- **Themed packs** (`/packs`): fixed, replayable dives of seven prompts on one theme. Sports has 5 dives; its prompts live in `data/packs/sports.json` (grouped into dives of 7 in file order). Add a pack by adding a JSON file, an entry in `lib/game/packs.ts`, and a line in `PACK_PROMPTS` in `lib/server/bank.ts`.
 
 ## Deploying on Cloudflare Pages
 

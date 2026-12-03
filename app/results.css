@@ -432,3 +432,67 @@
   font-size: 18px;
   line-height: 1.35;
 }
+
+/* ---------- themed packs ---------- */
+.pack-card {
+  margin-top: 20px;
+  background: #101d33ed;
+  padding: 20px 20px 22px;
+  box-shadow: 0 0 0 3px #4de3ff40;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pack-head {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.pack-head h2 {
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 0.14em;
+  color: var(--color-lumen-cyan);
+  text-shadow: 0 0 12px #4de3ff73;
+}
+.pack-head p {
+  color: var(--color-drift);
+  font-size: 17px;
+}
+.pack-progress {
+  color: var(--color-drift);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+.pack-dives {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 8px;
+}
+.pack-dive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 4px 4px;
+  text-decoration: none;
+  background: #0b1526d9;
+  border: 1px solid #1b3050;
+  color: var(--color-drift);
+}
+.pack-dive:hover {
+  border-color: #4de3ffa6;
+  color: var(--color-foam);
+}
+.pack-dive span {
+  font-size: 13px;
+}
+.pack-dive b {
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--color-foam);
+}
+.pack-dive.done b {
+  color: var(--tier-krillion);
+}

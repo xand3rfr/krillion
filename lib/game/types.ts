@@ -1,13 +1,13 @@
 import type { TierId } from "./tiers";
 
-export type Mode = "daily" | "archive" | "unlimited";
+export type Mode = "daily" | "archive" | "unlimited" | "pack";
 
 export type PublicPrompt = { id: string; text: string };
 
 /** What /api/today, /api/archive/[n] and /api/unlimited return. */
 export type DiveSet = {
   mode: Mode;
-  /** daily/archive: ET date; unlimited: "unlimited" */
+  /** daily/archive: ET date; unlimited: "unlimited"; pack: "<pack>:<dive>" */
   date: string;
   /** daily/archive: dive number; unlimited: run number */
   dayNumber: number;
@@ -17,6 +17,8 @@ export type DiveSet = {
   token?: string;
   /** unlimited only: there weren't enough unseen prompts, so some repeat */
   recycled?: boolean;
+  /** pack only */
+  pack?: { id: string; title: string; tagline: string; dives: number };
 };
 
 export type RoundResult = {

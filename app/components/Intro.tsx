@@ -19,12 +19,18 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
         <details className="ds-howto">
           <summary>how to play</summary>
           <ul>
-            <li>{mode === "daily" ? "7 prompts a day. same for everyone." : "7 prompts a dive."}</li>
+            <li>{mode === "daily" ? "7 prompts a day. same for everyone." : mode === "pack" ? "7 themed prompts a dive. replay any dive." : "7 prompts a dive."}</li>
             <li>25 seconds to name one thing.</li>
             <li>rare answers score big. obvious ones float.</li>
             <li>the pick that feels clever? the school thought of it too.</li>
             <li>every point sinks you 10 metres. 700 is the trench.</li>
-            <li>{mode === "unlimited" ? "dive as often as you like. no repeats until you've seen them all." : "one dive per day. no second chances."}</li>
+            <li>
+              {mode === "unlimited"
+                ? "dive as often as you like. no repeats until you've seen them all."
+                : mode === "pack"
+                  ? "packs don't touch your daily streak."
+                  : "one dive per day. no second chances."}
+            </li>
           </ul>
         </details>
         {category !== undefined && onCategory && (
@@ -50,7 +56,7 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
         </div>
         <div className="ds-intro-meta" style={{ flexWrap: "wrap" }}>
           <span>
-            {mode === "unlimited" ? "unlimited ∞" : `dive #${dayNumber}`}
+            {mode === "unlimited" ? "unlimited ∞" : mode === "pack" ? `pack dive #${dayNumber}` : `dive #${dayNumber}`}
             {streak !== undefined && <> · streak {streak}</>}
           </span>
           <div className="ds-intro-links">
@@ -59,9 +65,20 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
                 DAILY DIVE
               </Link>
             )}
-            <Link href="/archive" prefetch={false}>
-              ARCHIVE ⟲
-            </Link>
+            {mode === "pack" ? (
+              <Link href="/packs" prefetch={false}>
+                ALL PACKS
+              </Link>
+            ) : (
+              <>
+                <Link href="/archive" prefetch={false}>
+                  ARCHIVE ⟲
+                </Link>
+                <Link href="/packs" prefetch={false}>
+                  THEMED PACKS
+                </Link>
+              </>
+            )}
             {mode !== "unlimited" && (
               <Link href="/unlimited/classic" prefetch={false}>
                 UNLIMITED ∞

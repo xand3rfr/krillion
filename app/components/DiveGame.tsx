@@ -70,9 +70,9 @@ function resume(g: GameState, set: DiveSet, now: number): GameState {
   return out;
 }
 
-type Props = { mode: Mode; archiveDay?: number };
+type Props = { mode: Mode; archiveDay?: number; packId?: string; packDive?: number };
 
-export default function DiveGame({ mode, archiveDay }: Props) {
+export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) {
   const [set, setSet] = useState<DiveSet | null>(null);
   const [game, setGameState] = useState<GameState | null>(null);
   const [history, setHistory] = useState<ReturnType<typeof loadHistory> | null>(null);
@@ -130,7 +130,12 @@ export default function DiveGame({ mode, archiveDay }: Props) {
             s = await r.json();
           }
         } else {
-          const url = mode === "daily" ? "/api/today" : `/api/archive/${archiveDay}`;
+          const url =
+            mode === "daily"
+              ? "/api/today"
+              : mode === "pack"
+                ? `/api/packs/${encodeURIComponent(packId ?? "")}/${packDive}`
+                : `/api/archive/${archiveDay}`;
           const r = await fetch(url);
           if (!r.ok) {
             const body = await r.json().catch(() => null);
@@ -183,7 +188,7 @@ export default function DiveGame({ mode, archiveDay }: Props) {
     return () => {
       cancelled = true;
     };
-  }, [mode, archiveDay, reloadKey, setGame]);
+  }, [mode, archiveDay, packId, packDive, reloadKey, setGame]);
 
   const phase = game?.phase;
 
@@ -468,6 +473,8 @@ export default function DiveGame({ mode, archiveDay }: Props) {
       ? { tagline: "UNLIMITED ∞", subline: "7 prompts · 25 seconds each · dive as often as you like" }
       : mode === "archive"
         ? { tagline: `THE ARCHIVE · DIVE #${set.dayNumber}`, subline: "7 prompts · 25 seconds each · rarer answers sink deeper" }
+        : mode === "pack" && set.pack
+          ? { tagline: `${set.pack.tagline} · #${set.dayNumber}`, subline: `dive ${set.dayNumber} of ${set.pack.dives} · 7 prompts · 25 seconds each` }
         : { surfaceNote: set.dayNumber === 100 ? "100 days deep" : undefined };
 
   const stats = statsFromHistory(history.daily);

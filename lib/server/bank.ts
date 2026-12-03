@@ -7,6 +7,7 @@ import geography2 from "../../data/prompts/geography-2.json";
 import everyday2 from "../../data/prompts/everyday-2.json";
 import popculture2 from "../../data/prompts/popculture-2.json";
 import nature2 from "../../data/prompts/nature-2.json";
+import sportsPack from "../../data/packs/sports.json";
 import type { CategoryId } from "../game/categories";
 import { ROUNDS_PER_DAY, isTierId, type TierId } from "../game/tiers";
 import { editDistance, looseKey, normalize, typoBudget } from "./match";
@@ -18,7 +19,7 @@ export type BankAnswer = { answer: string; tier: TierId };
 export type BankPrompt = {
   id: string;
   text: string;
-  category: Exclude<CategoryId, "mixed">;
+  category: Exclude<CategoryId, "mixed"> | "pack";
   answers: BankAnswer[];
   exact: Map<string, BankAnswer>;
   loose: Map<string, BankAnswer>;
@@ -77,7 +78,21 @@ const ALL: BankPrompt[] = [];
   }
 }
 
-const BY_ID = new Map(ALL.map((p) => [p.id, p]));
+// Themed packs: separate from the daily/unlimited pool, played as fixed dives of 7 in file order.
+const PACK_PROMPTS: Record<string, BankPrompt[]> = {
+  sports: (sportsPack as RawPrompt[]).map((raw) => build(raw, "pack")).filter((p) => p.answers.length > 0),
+};
+
+const BY_ID = new Map([...ALL, ...Object.values(PACK_PROMPTS).flat()].map((p) => [p.id, p]));
+
+export function packDiveCount(pack: string): number {
+  return Math.floor((PACK_PROMPTS[pack]?.length ?? 0) / ROUNDS_PER_DAY);
+}
+
+export function packDivePrompts(pack: string, dive: number): BankPrompt[] | null {
+  if (dive < 1 || dive > packDiveCount(pack)) return null;
+  return PACK_PROMPTS[pack].slice((dive - 1) * ROUNDS_PER_DAY, dive * ROUNDS_PER_DAY);
+}
 
 export function promptById(id: string) {
   return BY_ID.get(id);

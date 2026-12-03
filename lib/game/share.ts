@@ -18,6 +18,10 @@ export function buildUnlimitedShareText(game: number, score: number, tiers: Shar
   return `Krillion ∞ #${game} 🦐\n${score}\n\n${strip(tiers)}`;
 }
 
+export function buildPackShareText(title: string, dive: number, score: number, tiers: ShareTier[]) {
+  return `Krillion ${title} #${dive} 🦐\n${score}\n\n${strip(tiers)}`;
+}
+
 export function withShareLink(text: string, origin: string, path = "") {
   return `${text}\n\n${origin}${path}`;
 }

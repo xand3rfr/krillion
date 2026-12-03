@@ -2,7 +2,8 @@ import type { CategoryId } from "../game/categories";
 import { dayNumberFor, etDateString, isValidDateString, nextResetISO } from "../game/day";
 import { ROUNDS_PER_DAY } from "../game/tiers";
 import type { DiveSet, Mode } from "../game/types";
-import { dailyPromptIds, promptById, randomPromptIds, type BankPrompt } from "./bank";
+import { packGameKey, packInfo, parsePackGameKey } from "../game/packs";
+import { dailyPromptIds, packDiveCount, packDivePrompts, promptById, randomPromptIds, type BankPrompt } from "./bank";
 import { sign, verify, type SetToken } from "./sign";
 
 export function dailySet(date: string, mode: "daily" | "archive"): DiveSet {
@@ -16,6 +17,20 @@ export function dailySet(date: string, mode: "daily" | "archive"): DiveSet {
       id: `p${i + 1}`,
       text: promptById(id)!.text,
     })),
+  };
+}
+
+export function packSet(pack: string, dive: number): DiveSet | null {
+  const info = packInfo(pack);
+  const prompts = packDivePrompts(pack, dive);
+  if (!info || !prompts) return null;
+  return {
+    mode: "pack",
+    date: packGameKey(pack, dive),
+    dayNumber: dive,
+    resetsAt: nextResetISO(),
+    prompts: prompts.map((p, i) => ({ id: `p${i + 1}`, text: p.text })),
+    pack: { id: pack, title: info.title, tagline: info.tagline, dives: packDiveCount(pack) },
   };
 }
 
@@ -60,6 +75,14 @@ export async function resolvePrompt(
     const prompt = idx >= 0 ? promptById(promptId) : undefined;
     if (!prompt) return { status: 400, error: "bad prompt" };
     return { prompt, scope: "unlimited", game: String(body.token).split(".")[1], round: `r${idx + 1}` };
+  }
+
+  if (mode === "pack") {
+    const key = parsePackGameKey(body.date);
+    const m = /^p([1-7])$/.exec(promptId);
+    const prompts = key && m ? packDivePrompts(key.pack, key.dive) : null;
+    if (!key || !m || !prompts) return { status: 400, error: "bad pack dive" };
+    return { prompt: prompts[Number(m[1]) - 1], scope: "pack", game: body.date as string, round: `r${m[1]}` };
   }
 
   if ((mode !== "daily" && mode !== "archive") || !isValidDateString(body.date)) {

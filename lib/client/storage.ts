@@ -82,20 +82,21 @@ export type HistoryEntry = {
   reveal?: string;
 };
 
-type History = { daily: Record<string, HistoryEntry>; archive: Record<string, HistoryEntry> };
+export type HistoryMode = "daily" | "archive" | "pack";
+type History = Record<HistoryMode, Record<string, HistoryEntry>>;
 
 export function loadHistory(): History {
   const h = read<History>(HISTORY_KEY);
-  return { daily: h?.daily ?? {}, archive: h?.archive ?? {} };
+  return { daily: h?.daily ?? {}, archive: h?.archive ?? {}, pack: h?.pack ?? {} };
 }
 
-export function recordFinished(mode: "daily" | "archive", date: string, entry: HistoryEntry) {
+export function recordFinished(mode: HistoryMode, date: string, entry: HistoryEntry) {
   const h = loadHistory();
   h[mode][date] = entry;
   write(HISTORY_KEY, h);
 }
 
-export function setReveal(mode: "daily" | "archive", date: string, reveal: string) {
+export function setReveal(mode: HistoryMode, date: string, reveal: string) {
   const h = loadHistory();
   if (h[mode][date]) {
     h[mode][date].reveal = reveal;
