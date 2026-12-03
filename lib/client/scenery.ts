@@ -20,24 +20,27 @@ function canvas(w: number, h: number) {
 
 const PX = 4; // chunky pixel size for scenery
 
+/** Flat-bottomed pixel cumulus: highlighted top edge, white body, blue-grey underside. */
 function cloud(ctx: CanvasRenderingContext2D, x: number, y: number, s: number, r: () => number) {
+  const cells = new Set<string>();
   const puffs = 3 + Math.floor(r() * 3);
-  const shade = "rgba(176,206,228,1)";
-  const body = "#f4fbff";
-  for (const [col, dy] of [
-    [shade, PX],
-    [body, 0],
-  ] as const) {
-    ctx.fillStyle = col;
-    for (let i = 0; i < puffs; i++) {
-      const px = x + (i - puffs / 2) * s * 0.9;
-      const rad = s * (0.6 + r() * 0.5) * (i === 0 || i === puffs - 1 ? 0.7 : 1);
-      for (let yy = -rad; yy <= 0; yy += PX) {
-        const half = Math.sqrt(Math.max(0, rad * rad - yy * yy));
-        ctx.fillRect(Math.round((px - half) / PX) * PX, Math.round((y + yy + dy) / PX) * PX, Math.round((half * 2) / PX) * PX, PX);
+  for (let i = 0; i < puffs; i++) {
+    const cx = (i - (puffs - 1) / 2) * s * 0.8 + (r() - 0.5) * s * 0.3;
+    const rad = s * (0.55 + r() * 0.5) * (i === 0 || i === puffs - 1 ? 0.75 : 1);
+    for (let gy = -Math.ceil(rad / PX); gy <= 0; gy++)
+      for (let gx = Math.floor((cx - rad) / PX); gx <= Math.ceil((cx + rad) / PX); gx++) {
+        const dx = gx * PX - cx;
+        const dy = gy * PX;
+        if (dx * dx + dy * dy <= rad * rad) cells.add(`${gx},${gy}`);
       }
-    }
-    ctx.fillRect(Math.round((x - puffs * s * 0.5) / PX) * PX, Math.round((y + dy) / PX) * PX, Math.round((puffs * s) / PX) * PX, PX * 2);
+  }
+  const ox = Math.round(x / PX) * PX;
+  const oy = Math.round(y / PX) * PX;
+  for (const key of cells) {
+    const [gx, gy] = key.split(",").map(Number);
+    const top = !cells.has(`${gx},${gy - 1}`);
+    ctx.fillStyle = gy >= 0 ? "#b9d6ea" : gy === -1 ? "#d7ebf7" : top ? "#ffffff" : "#eef7fd";
+    ctx.fillRect(ox + gx * PX, oy + gy * PX, PX, PX);
   }
 }
 
@@ -61,44 +64,73 @@ export function makeSky(w: number) {
   glow.addColorStop(1, "rgba(255,236,170,0)");
   ctx.fillStyle = glow;
   ctx.fillRect(sx - 80, sy - 80, 160, 160);
-  ctx.fillStyle = "#ffe08a";
-  for (let yy = -22; yy <= 22; yy += PX) {
-    const half = Math.sqrt(22 * 22 - yy * yy);
-    ctx.fillRect(Math.round((sx - half) / PX) * PX, Math.round((sy + yy) / PX) * PX, Math.round((half * 2) / PX) * PX, PX);
-  }
+  // pixel sun: halo ring, rim, face, highlight
+  const disc = (rad: number, col: string, dx = 0, dy = 0) => {
+    ctx.fillStyle = col;
+    for (let yy = -rad; yy <= rad; yy += PX) {
+      const half = Math.sqrt(Math.max(0, rad * rad - yy * yy));
+      ctx.fillRect(Math.round((sx + dx - half) / PX) * PX, Math.round((sy + dy + yy) / PX) * PX, Math.round((half * 2) / PX) * PX, PX);
+    }
+  };
+  disc(34, "rgba(255,240,190,.35)");
+  disc(25, "#ffd166");
+  disc(21, "#ffe08a");
+  disc(9, "#fff6d6", -7, -7);
 
-  for (let i = 0; i < 9; i++) {
-    cloud(ctx, r() * w, h * (0.25 + r() * 0.7), 14 + r() * 16, r);
+  // far haze clouds, then nearer ones
+  for (let i = 0; i < 6; i++) {
+    ctx.globalAlpha = 0.55;
+    cloud(ctx, r() * w, h * (0.78 + r() * 0.18), 10 + r() * 8, r);
   }
+  ctx.globalAlpha = 1;
+  for (let i = 0; i < 8; i++) cloud(ctx, r() * w, h * (0.2 + r() * 0.65), 14 + r() * 18, r);
 
-  // little boat on the water line
-  const bx = Math.round(w * 0.3);
-  const by = h - 6;
-  ctx.fillStyle = "#1b2a44";
-  ctx.fillRect(bx - 18, by - 8, 36, 6);
-  ctx.fillRect(bx - 14, by - 2, 28, 4);
-  ctx.fillRect(bx - 6, by - 16, 12, 8);
-  ctx.fillStyle = "#e8f1ff";
-  ctx.fillRect(bx - 4, by - 14, 3, 3);
-  ctx.fillRect(bx + 1, by - 14, 3, 3);
-  ctx.fillStyle = "#1b2a44";
-  ctx.fillRect(bx - 1, by - 34, 2, 18);
-  ctx.fillStyle = "#ff5d8f";
-  ctx.fillRect(bx - 10, by - 34, 9, 6);
+  // fishing boat on the water line
+  const bx = Math.round(w * 0.3 / PX) * PX;
+  const by = h - 4;
+  const box = (x: number, y: number, bw: number, bh: number, col: string) => {
+    ctx.fillStyle = col;
+    ctx.fillRect(bx + x, by + y, bw, bh);
+  };
+  box(-20, -8, 40, 4, "#2a3d5e");
+  box(-16, -4, 32, 4, "#1b2a44");
+  box(-20, -10, 40, 2, "#e8f1ff");
+  box(-8, -20, 14, 10, "#e8f1ff");
+  box(-8, -20, 14, 2, "#ff5d8f");
+  box(-5, -16, 3, 3, "#1b2a44");
+  box(1, -16, 3, 3, "#1b2a44");
+  box(-1, -40, 2, 20, "#1b2a44");
+  box(-10, -40, 9, 6, "#ff5d8f");
+  box(-10, -40, 9, 2, "#ff8fb0");
   return c;
 }
 
-function kelp(ctx: CanvasRenderingContext2D, x: number, h: number, r: () => number, col: string) {
-  ctx.fillStyle = col;
+/** Swaying kelp stalk with drooping leaf blades and a faint lit edge. */
+function kelp(ctx: CanvasRenderingContext2D, x: number, h: number, r: () => number, col: string, rim = "rgba(40,80,120,0.55)") {
   const sway = 6 + r() * 10;
   const phase = r() * 6;
   const period = h / (1 + Math.floor(r() * 2));
+  const leafEvery = 6 + Math.floor(r() * 4);
   for (let y = 0; y < h; y += PX) {
-    const cx = x + Math.sin((y / period) * Math.PI * 2 + phase) * sway;
-    ctx.fillRect(Math.round(cx / PX) * PX, y, PX * 2, PX);
-    if ((y / PX) % 9 === 0) {
-      const dir = (y / PX) % 18 === 0 ? 1 : -1;
-      for (let k = 0; k < 4; k++) ctx.fillRect(Math.round((cx + dir * (PX * 2 + k * PX)) / PX) * PX, y + k * PX - PX * 2, PX, PX * 2);
+    const cx = Math.round((x + Math.sin((y / period) * Math.PI * 2 + phase) * sway) / PX) * PX;
+    ctx.fillStyle = col;
+    ctx.fillRect(cx, y, PX * 2, PX);
+    ctx.fillStyle = rim;
+    ctx.fillRect(cx, y, PX / 2, PX);
+    const step = y / PX;
+    if (step % leafEvery === 0) {
+      const dir = (step / leafEvery) % 2 === 0 ? 1 : -1;
+      const len = 4 + Math.floor(r() * 4);
+      for (let k = 0; k < len; k++) {
+        const lx = cx + (dir > 0 ? PX * 2 : -PX) + dir * k * PX;
+        const ly = y + Math.round((k * k) / len) * PX;
+        ctx.fillStyle = col;
+        ctx.fillRect(lx, ly, PX, PX * 2);
+        if (k < len - 1) {
+          ctx.fillStyle = rim;
+          ctx.fillRect(lx, ly, PX, PX / 2);
+        }
+      }
     }
   }
 }
