@@ -1,0 +1,4387 @@
+[
+ {
+  "id": "countries-bordering-germany",
+  "text": "Name a country that borders Germany",
+  "answers": [
+   {
+    "a": "France",
+    "t": "plankton"
+   },
+   {
+    "a": "Poland",
+    "t": "plankton"
+   },
+   {
+    "a": "Austria",
+    "t": "plankton"
+   },
+   {
+    "a": "Netherlands",
+    "t": "plankton"
+   },
+   {
+    "a": "Switzerland",
+    "t": "schooler"
+   },
+   {
+    "a": "Belgium",
+    "t": "schooler"
+   },
+   {
+    "a": "Denmark",
+    "t": "schooler"
+   },
+   {
+    "a": "Czech Republic",
+    "t": "rare",
+    "alias": [
+     "Czechia"
+    ]
+   },
+   {
+    "a": "Luxembourg",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "us-state-capital",
+  "text": "Name a US state capital",
+  "answers": [
+   {
+    "a": "Boston",
+    "t": "plankton"
+   },
+   {
+    "a": "Austin",
+    "t": "plankton"
+   },
+   {
+    "a": "Denver",
+    "t": "plankton"
+   },
+   {
+    "a": "Sacramento",
+    "t": "plankton"
+   },
+   {
+    "a": "Phoenix",
+    "t": "plankton"
+   },
+   {
+    "a": "Juneau",
+    "t": "tooclever"
+   },
+   {
+    "a": "Atlanta",
+    "t": "schooler"
+   },
+   {
+    "a": "Nashville",
+    "t": "schooler"
+   },
+   {
+    "a": "Honolulu",
+    "t": "schooler"
+   },
+   {
+    "a": "Albany",
+    "t": "schooler"
+   },
+   {
+    "a": "Santa Fe",
+    "t": "schooler"
+   },
+   {
+    "a": "Salt Lake City",
+    "t": "schooler"
+   },
+   {
+    "a": "Columbus",
+    "t": "schooler"
+   },
+   {
+    "a": "Richmond",
+    "t": "schooler"
+   },
+   {
+    "a": "Providence",
+    "t": "rare"
+   },
+   {
+    "a": "Hartford",
+    "t": "rare"
+   },
+   {
+    "a": "Boise",
+    "t": "rare"
+   },
+   {
+    "a": "Madison",
+    "t": "rare"
+   },
+   {
+    "a": "Indianapolis",
+    "t": "rare"
+   },
+   {
+    "a": "Raleigh",
+    "t": "rare"
+   },
+   {
+    "a": "Olympia",
+    "t": "rare"
+   },
+   {
+    "a": "Annapolis",
+    "t": "rare"
+   },
+   {
+    "a": "Baton Rouge",
+    "t": "rare"
+   },
+   {
+    "a": "Montgomery",
+    "t": "rare"
+   },
+   {
+    "a": "Tallahassee",
+    "t": "rare"
+   },
+   {
+    "a": "Lincoln",
+    "t": "rare"
+   },
+   {
+    "a": "Oklahoma City",
+    "t": "rare"
+   },
+   {
+    "a": "Jackson",
+    "t": "rare"
+   },
+   {
+    "a": "Salem",
+    "t": "rare"
+   },
+   {
+    "a": "Springfield",
+    "t": "rare"
+   },
+   {
+    "a": "Little Rock",
+    "t": "rare"
+   },
+   {
+    "a": "Saint Paul",
+    "t": "rare",
+    "alias": [
+     "St Paul",
+     "St. Paul"
+    ]
+   },
+   {
+    "a": "Des Moines",
+    "t": "rare"
+   },
+   {
+    "a": "Trenton",
+    "t": "rare"
+   },
+   {
+    "a": "Harrisburg",
+    "t": "deepcut"
+   },
+   {
+    "a": "Columbia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lansing",
+    "t": "deepcut"
+   },
+   {
+    "a": "Topeka",
+    "t": "deepcut"
+   },
+   {
+    "a": "Jefferson City",
+    "t": "deepcut"
+   },
+   {
+    "a": "Frankfort",
+    "t": "deepcut"
+   },
+   {
+    "a": "Augusta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Concord",
+    "t": "deepcut"
+   },
+   {
+    "a": "Montpelier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dover",
+    "t": "deepcut"
+   },
+   {
+    "a": "Charleston",
+    "t": "deepcut"
+   },
+   {
+    "a": "Carson City",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cheyenne",
+    "t": "deepcut"
+   },
+   {
+    "a": "Helena",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bismarck",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pierre",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "european-capital",
+  "text": "Name a European capital city",
+  "answers": [
+   {
+    "a": "London",
+    "t": "plankton"
+   },
+   {
+    "a": "Paris",
+    "t": "plankton"
+   },
+   {
+    "a": "Rome",
+    "t": "plankton"
+   },
+   {
+    "a": "Madrid",
+    "t": "plankton"
+   },
+   {
+    "a": "Berlin",
+    "t": "plankton"
+   },
+   {
+    "a": "Reykjavik",
+    "t": "tooclever"
+   },
+   {
+    "a": "Athens",
+    "t": "schooler"
+   },
+   {
+    "a": "Vienna",
+    "t": "schooler"
+   },
+   {
+    "a": "Lisbon",
+    "t": "schooler"
+   },
+   {
+    "a": "Amsterdam",
+    "t": "schooler"
+   },
+   {
+    "a": "Dublin",
+    "t": "schooler"
+   },
+   {
+    "a": "Stockholm",
+    "t": "schooler"
+   },
+   {
+    "a": "Oslo",
+    "t": "schooler"
+   },
+   {
+    "a": "Copenhagen",
+    "t": "schooler"
+   },
+   {
+    "a": "Moscow",
+    "t": "schooler"
+   },
+   {
+    "a": "Prague",
+    "t": "schooler"
+   },
+   {
+    "a": "Budapest",
+    "t": "schooler"
+   },
+   {
+    "a": "Warsaw",
+    "t": "schooler"
+   },
+   {
+    "a": "Brussels",
+    "t": "schooler"
+   },
+   {
+    "a": "Helsinki",
+    "t": "schooler"
+   },
+   {
+    "a": "Bern",
+    "t": "schooler",
+    "alias": [
+     "Berne"
+    ]
+   },
+   {
+    "a": "Zagreb",
+    "t": "rare"
+   },
+   {
+    "a": "Belgrade",
+    "t": "rare"
+   },
+   {
+    "a": "Bucharest",
+    "t": "rare"
+   },
+   {
+    "a": "Sofia",
+    "t": "rare"
+   },
+   {
+    "a": "Kyiv",
+    "t": "rare",
+    "alias": [
+     "Kiev"
+    ]
+   },
+   {
+    "a": "Bratislava",
+    "t": "rare"
+   },
+   {
+    "a": "Ljubljana",
+    "t": "rare"
+   },
+   {
+    "a": "Vilnius",
+    "t": "rare"
+   },
+   {
+    "a": "Riga",
+    "t": "rare"
+   },
+   {
+    "a": "Tallinn",
+    "t": "rare"
+   },
+   {
+    "a": "Minsk",
+    "t": "rare"
+   },
+   {
+    "a": "Valletta",
+    "t": "rare"
+   },
+   {
+    "a": "Luxembourg",
+    "t": "rare",
+    "alias": [
+     "Luxembourg City"
+    ]
+   },
+   {
+    "a": "Sarajevo",
+    "t": "rare"
+   },
+   {
+    "a": "Skopje",
+    "t": "rare"
+   },
+   {
+    "a": "Tirana",
+    "t": "rare"
+   },
+   {
+    "a": "Chisinau",
+    "t": "rare",
+    "alias": [
+     "Kishinev"
+    ]
+   },
+   {
+    "a": "Podgorica",
+    "t": "rare"
+   },
+   {
+    "a": "Nicosia",
+    "t": "rare"
+   },
+   {
+    "a": "Vaduz",
+    "t": "deepcut"
+   },
+   {
+    "a": "Monaco",
+    "t": "deepcut"
+   },
+   {
+    "a": "San Marino",
+    "t": "deepcut"
+   },
+   {
+    "a": "Vatican City",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pristina",
+    "t": "deepcut",
+    "alias": [
+     "Prishtina"
+    ]
+   },
+   {
+    "a": "Andorra la Vella",
+    "t": "krillion",
+    "alias": [
+     "Andorra"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "river-in-africa",
+  "text": "Name a river in Africa",
+  "answers": [
+   {
+    "a": "Nile",
+    "t": "plankton",
+    "alias": [
+     "Nile River",
+     "River Nile"
+    ]
+   },
+   {
+    "a": "Congo",
+    "t": "plankton",
+    "alias": [
+     "Congo River",
+     "River Congo"
+    ]
+   },
+   {
+    "a": "Niger",
+    "t": "plankton",
+    "alias": [
+     "Niger River",
+     "River Niger"
+    ]
+   },
+   {
+    "a": "Zambezi",
+    "t": "plankton",
+    "alias": [
+     "Zambezi River",
+     "River Zambezi"
+    ]
+   },
+   {
+    "a": "Orange",
+    "t": "tooclever",
+    "alias": [
+     "Orange River",
+     "River Orange"
+    ]
+   },
+   {
+    "a": "Limpopo",
+    "t": "schooler",
+    "alias": [
+     "Limpopo River",
+     "River Limpopo"
+    ]
+   },
+   {
+    "a": "Senegal",
+    "t": "schooler",
+    "alias": [
+     "Senegal River",
+     "River Senegal"
+    ]
+   },
+   {
+    "a": "Volta",
+    "t": "schooler",
+    "alias": [
+     "Volta River",
+     "River Volta"
+    ]
+   },
+   {
+    "a": "Blue Nile",
+    "t": "schooler",
+    "alias": [
+     "Blue Nile River",
+     "River Blue Nile"
+    ]
+   },
+   {
+    "a": "White Nile",
+    "t": "schooler",
+    "alias": [
+     "White Nile River",
+     "River White Nile"
+    ]
+   },
+   {
+    "a": "Okavango",
+    "t": "schooler",
+    "alias": [
+     "Okavango River",
+     "River Okavango"
+    ]
+   },
+   {
+    "a": "Gambia",
+    "t": "schooler",
+    "alias": [
+     "Gambia River",
+     "River Gambia"
+    ]
+   },
+   {
+    "a": "Ubangi",
+    "t": "rare",
+    "alias": [
+     "Oubangui",
+     "Ubangi River",
+     "River Ubangi"
+    ]
+   },
+   {
+    "a": "Kasai",
+    "t": "rare",
+    "alias": [
+     "Kasai River",
+     "River Kasai"
+    ]
+   },
+   {
+    "a": "Benue",
+    "t": "rare",
+    "alias": [
+     "Benue River",
+     "River Benue"
+    ]
+   },
+   {
+    "a": "Shebelle",
+    "t": "rare",
+    "alias": [
+     "Shebeli",
+     "Shebelle River",
+     "River Shebelle"
+    ]
+   },
+   {
+    "a": "Juba",
+    "t": "rare",
+    "alias": [
+     "Juba River",
+     "River Juba"
+    ]
+   },
+   {
+    "a": "Tana",
+    "t": "rare",
+    "alias": [
+     "Tana River",
+     "River Tana"
+    ]
+   },
+   {
+    "a": "Rufiji",
+    "t": "rare",
+    "alias": [
+     "Rufiji River",
+     "River Rufiji"
+    ]
+   },
+   {
+    "a": "Cuanza",
+    "t": "rare",
+    "alias": [
+     "Kwanza",
+     "Cuanza River",
+     "River Cuanza"
+    ]
+   },
+   {
+    "a": "Cunene",
+    "t": "rare",
+    "alias": [
+     "Kunene",
+     "Cunene River",
+     "River Cunene"
+    ]
+   },
+   {
+    "a": "Lualaba",
+    "t": "rare",
+    "alias": [
+     "Lualaba River",
+     "River Lualaba"
+    ]
+   },
+   {
+    "a": "Vaal",
+    "t": "rare",
+    "alias": [
+     "Vaal River",
+     "River Vaal"
+    ]
+   },
+   {
+    "a": "Kagera",
+    "t": "rare",
+    "alias": [
+     "Kagera River",
+     "River Kagera"
+    ]
+   },
+   {
+    "a": "Atbara",
+    "t": "rare",
+    "alias": [
+     "Atbara River",
+     "River Atbara"
+    ]
+   },
+   {
+    "a": "Chari",
+    "t": "rare",
+    "alias": [
+     "Shari",
+     "Chari River",
+     "River Chari"
+    ]
+   },
+   {
+    "a": "Sanaga",
+    "t": "rare",
+    "alias": [
+     "Sanaga River",
+     "River Sanaga"
+    ]
+   },
+   {
+    "a": "Awash",
+    "t": "rare",
+    "alias": [
+     "Awash River",
+     "River Awash"
+    ]
+   },
+   {
+    "a": "Draa",
+    "t": "deepcut",
+    "alias": [
+     "Draa River",
+     "River Draa"
+    ]
+   },
+   {
+    "a": "Moulouya",
+    "t": "deepcut",
+    "alias": [
+     "Moulouya River",
+     "River Moulouya"
+    ]
+   },
+   {
+    "a": "Medjerda",
+    "t": "deepcut",
+    "alias": [
+     "Majerda",
+     "Medjerda River",
+     "River Medjerda"
+    ]
+   },
+   {
+    "a": "Cheliff",
+    "t": "deepcut",
+    "alias": [
+     "Chelif",
+     "Cheliff River",
+     "River Cheliff"
+    ]
+   },
+   {
+    "a": "Tugela",
+    "t": "deepcut",
+    "alias": [
+     "Tugela River",
+     "River Tugela"
+    ]
+   },
+   {
+    "a": "Save",
+    "t": "deepcut",
+    "alias": [
+     "Sabi",
+     "Save River",
+     "River Save"
+    ]
+   },
+   {
+    "a": "Pungwe",
+    "t": "deepcut",
+    "alias": [
+     "Pungwe River",
+     "River Pungwe"
+    ]
+   },
+   {
+    "a": "Komati",
+    "t": "deepcut",
+    "alias": [
+     "Komati River",
+     "River Komati"
+    ]
+   },
+   {
+    "a": "Omo",
+    "t": "deepcut",
+    "alias": [
+     "Omo River",
+     "River Omo"
+    ]
+   },
+   {
+    "a": "Sobat",
+    "t": "deepcut",
+    "alias": [
+     "Sobat River",
+     "River Sobat"
+    ]
+   },
+   {
+    "a": "Ruvuma",
+    "t": "deepcut",
+    "alias": [
+     "Rovuma",
+     "Ruvuma River",
+     "River Ruvuma"
+    ]
+   },
+   {
+    "a": "Cubango",
+    "t": "deepcut",
+    "alias": [
+     "Cubango River",
+     "River Cubango"
+    ]
+   },
+   {
+    "a": "Kafue",
+    "t": "deepcut",
+    "alias": [
+     "Kafue River",
+     "River Kafue"
+    ]
+   },
+   {
+    "a": "Luangwa",
+    "t": "deepcut",
+    "alias": [
+     "Luangwa River",
+     "River Luangwa"
+    ]
+   },
+   {
+    "a": "Shire",
+    "t": "deepcut",
+    "alias": [
+     "Shire River",
+     "River Shire"
+    ]
+   },
+   {
+    "a": "Lukuga",
+    "t": "deepcut",
+    "alias": [
+     "Lukuga River",
+     "River Lukuga"
+    ]
+   },
+   {
+    "a": "Sassandra",
+    "t": "deepcut",
+    "alias": [
+     "Sassandra River",
+     "River Sassandra"
+    ]
+   },
+   {
+    "a": "Bandama",
+    "t": "deepcut",
+    "alias": [
+     "Bandama River",
+     "River Bandama"
+    ]
+   },
+   {
+    "a": "Cavalla",
+    "t": "deepcut",
+    "alias": [
+     "Cavally",
+     "Cavalla River",
+     "River Cavalla"
+    ]
+   },
+   {
+    "a": "Mono",
+    "t": "deepcut",
+    "alias": [
+     "Mono River",
+     "River Mono"
+    ]
+   },
+   {
+    "a": "Ogun",
+    "t": "deepcut",
+    "alias": [
+     "Ogun River",
+     "River Ogun"
+    ]
+   },
+   {
+    "a": "Logone",
+    "t": "deepcut",
+    "alias": [
+     "Logone River",
+     "River Logone"
+    ]
+   },
+   {
+    "a": "Bahr el Ghazal",
+    "t": "deepcut",
+    "alias": [
+     "Bahr el Ghazal River",
+     "River Bahr el Ghazal"
+    ]
+   },
+   {
+    "a": "Rhumel",
+    "t": "deepcut",
+    "alias": [
+     "Rhumel River",
+     "River Rhumel"
+    ]
+   },
+   {
+    "a": "Sebou",
+    "t": "deepcut",
+    "alias": [
+     "Sebou River",
+     "River Sebou"
+    ]
+   },
+   {
+    "a": "Oum Er-Rbia",
+    "t": "deepcut",
+    "alias": [
+     "Oum Er Rbia",
+     "Oum Er-Rbia River",
+     "River Oum Er-Rbia"
+    ]
+   },
+   {
+    "a": "Mangoky",
+    "t": "deepcut",
+    "alias": [
+     "Mangoky River",
+     "River Mangoky"
+    ]
+   },
+   {
+    "a": "Betsiboka",
+    "t": "deepcut",
+    "alias": [
+     "Betsiboka River",
+     "River Betsiboka"
+    ]
+   },
+   {
+    "a": "Gouritz",
+    "t": "deepcut",
+    "alias": [
+     "Gouritz River",
+     "River Gouritz"
+    ]
+   },
+   {
+    "a": "Berg",
+    "t": "deepcut",
+    "alias": [
+     "Berg River",
+     "River Berg"
+    ]
+   },
+   {
+    "a": "Breede",
+    "t": "deepcut",
+    "alias": [
+     "Breede River",
+     "River Breede"
+    ]
+   },
+   {
+    "a": "Great Fish",
+    "t": "deepcut",
+    "alias": [
+     "Great Fish River",
+     "River Great Fish"
+    ]
+   },
+   {
+    "a": "Great Kei",
+    "t": "deepcut",
+    "alias": [
+     "Kei",
+     "Great Kei River",
+     "River Great Kei"
+    ]
+   },
+   {
+    "a": "Ogooue",
+    "t": "krillion",
+    "alias": [
+     "Ogooué",
+     "Ogooue River",
+     "River Ogooue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "us-state",
+  "text": "Name a US state",
+  "answers": [
+   {
+    "a": "California",
+    "t": "plankton"
+   },
+   {
+    "a": "Texas",
+    "t": "plankton"
+   },
+   {
+    "a": "Florida",
+    "t": "plankton"
+   },
+   {
+    "a": "New York",
+    "t": "plankton"
+   },
+   {
+    "a": "Alaska",
+    "t": "tooclever"
+   },
+   {
+    "a": "Hawaii",
+    "t": "schooler"
+   },
+   {
+    "a": "Washington",
+    "t": "schooler"
+   },
+   {
+    "a": "Illinois",
+    "t": "schooler"
+   },
+   {
+    "a": "Nevada",
+    "t": "schooler"
+   },
+   {
+    "a": "Arizona",
+    "t": "schooler"
+   },
+   {
+    "a": "Colorado",
+    "t": "schooler"
+   },
+   {
+    "a": "Ohio",
+    "t": "schooler"
+   },
+   {
+    "a": "Georgia",
+    "t": "schooler"
+   },
+   {
+    "a": "Michigan",
+    "t": "schooler"
+   },
+   {
+    "a": "Pennsylvania",
+    "t": "schooler"
+   },
+   {
+    "a": "Oregon",
+    "t": "rare"
+   },
+   {
+    "a": "Utah",
+    "t": "rare"
+   },
+   {
+    "a": "Montana",
+    "t": "rare"
+   },
+   {
+    "a": "Wyoming",
+    "t": "rare"
+   },
+   {
+    "a": "Idaho",
+    "t": "rare"
+   },
+   {
+    "a": "New Mexico",
+    "t": "rare"
+   },
+   {
+    "a": "Louisiana",
+    "t": "rare"
+   },
+   {
+    "a": "Virginia",
+    "t": "rare"
+   },
+   {
+    "a": "Massachusetts",
+    "t": "rare"
+   },
+   {
+    "a": "Maine",
+    "t": "rare"
+   },
+   {
+    "a": "Vermont",
+    "t": "rare"
+   },
+   {
+    "a": "New Hampshire",
+    "t": "rare"
+   },
+   {
+    "a": "Connecticut",
+    "t": "rare"
+   },
+   {
+    "a": "New Jersey",
+    "t": "rare"
+   },
+   {
+    "a": "Tennessee",
+    "t": "rare"
+   },
+   {
+    "a": "Kentucky",
+    "t": "rare"
+   },
+   {
+    "a": "Oklahoma",
+    "t": "rare"
+   },
+   {
+    "a": "Kansas",
+    "t": "rare"
+   },
+   {
+    "a": "Minnesota",
+    "t": "rare"
+   },
+   {
+    "a": "Wisconsin",
+    "t": "rare"
+   },
+   {
+    "a": "Indiana",
+    "t": "rare"
+   },
+   {
+    "a": "Iowa",
+    "t": "rare"
+   },
+   {
+    "a": "Missouri",
+    "t": "rare"
+   },
+   {
+    "a": "Nebraska",
+    "t": "rare"
+   },
+   {
+    "a": "Alabama",
+    "t": "rare"
+   },
+   {
+    "a": "Mississippi",
+    "t": "deepcut"
+   },
+   {
+    "a": "Arkansas",
+    "t": "deepcut"
+   },
+   {
+    "a": "Rhode Island",
+    "t": "deepcut"
+   },
+   {
+    "a": "South Carolina",
+    "t": "deepcut"
+   },
+   {
+    "a": "North Carolina",
+    "t": "deepcut"
+   },
+   {
+    "a": "West Virginia",
+    "t": "deepcut"
+   },
+   {
+    "a": "Maryland",
+    "t": "deepcut"
+   },
+   {
+    "a": "North Dakota",
+    "t": "deepcut"
+   },
+   {
+    "a": "South Dakota",
+    "t": "deepcut"
+   },
+   {
+    "a": "Delaware",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "country-ending-stan",
+  "text": "Name a country whose name ends in -stan",
+  "answers": [
+   {
+    "a": "Afghanistan",
+    "t": "plankton"
+   },
+   {
+    "a": "Pakistan",
+    "t": "plankton"
+   },
+   {
+    "a": "Kazakhstan",
+    "t": "plankton"
+   },
+   {
+    "a": "Uzbekistan",
+    "t": "schooler"
+   },
+   {
+    "a": "Tajikistan",
+    "t": "rare"
+   },
+   {
+    "a": "Kyrgyzstan",
+    "t": "rare",
+    "alias": [
+     "Kirghizia"
+    ]
+   },
+   {
+    "a": "Turkmenistan",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "island-country",
+  "text": "Name a country made up entirely of islands (no mainland territory)",
+  "answers": [
+   {
+    "a": "Japan",
+    "t": "plankton"
+   },
+   {
+    "a": "Cuba",
+    "t": "plankton"
+   },
+   {
+    "a": "Jamaica",
+    "t": "plankton"
+   },
+   {
+    "a": "Madagascar",
+    "t": "plankton"
+   },
+   {
+    "a": "New Zealand",
+    "t": "plankton"
+   },
+   {
+    "a": "Tuvalu",
+    "t": "tooclever"
+   },
+   {
+    "a": "Iceland",
+    "t": "schooler"
+   },
+   {
+    "a": "Philippines",
+    "t": "schooler"
+   },
+   {
+    "a": "Sri Lanka",
+    "t": "schooler"
+   },
+   {
+    "a": "Cyprus",
+    "t": "schooler"
+   },
+   {
+    "a": "Malta",
+    "t": "schooler"
+   },
+   {
+    "a": "Bahamas",
+    "t": "schooler",
+    "alias": [
+     "The Bahamas"
+    ]
+   },
+   {
+    "a": "Fiji",
+    "t": "schooler"
+   },
+   {
+    "a": "Maldives",
+    "t": "schooler"
+   },
+   {
+    "a": "Barbados",
+    "t": "schooler"
+   },
+   {
+    "a": "Trinidad and Tobago",
+    "t": "rare"
+   },
+   {
+    "a": "Samoa",
+    "t": "rare"
+   },
+   {
+    "a": "Tonga",
+    "t": "rare"
+   },
+   {
+    "a": "Vanuatu",
+    "t": "rare"
+   },
+   {
+    "a": "Solomon Islands",
+    "t": "rare"
+   },
+   {
+    "a": "Mauritius",
+    "t": "rare"
+   },
+   {
+    "a": "Seychelles",
+    "t": "rare"
+   },
+   {
+    "a": "Comoros",
+    "t": "rare"
+   },
+   {
+    "a": "Palau",
+    "t": "rare"
+   },
+   {
+    "a": "Singapore",
+    "t": "rare"
+   },
+   {
+    "a": "Bahrain",
+    "t": "rare"
+   },
+   {
+    "a": "Marshall Islands",
+    "t": "rare"
+   },
+   {
+    "a": "Cape Verde",
+    "t": "rare",
+    "alias": [
+     "Cabo Verde"
+    ]
+   },
+   {
+    "a": "Saint Lucia",
+    "t": "rare",
+    "alias": [
+     "St Lucia"
+    ]
+   },
+   {
+    "a": "Grenada",
+    "t": "rare"
+   },
+   {
+    "a": "Micronesia",
+    "t": "deepcut",
+    "alias": [
+     "Federated States of Micronesia"
+    ]
+   },
+   {
+    "a": "Kiribati",
+    "t": "deepcut"
+   },
+   {
+    "a": "Antigua and Barbuda",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dominica",
+    "t": "deepcut"
+   },
+   {
+    "a": "Saint Kitts and Nevis",
+    "t": "deepcut",
+    "alias": [
+     "St Kitts and Nevis"
+    ]
+   },
+   {
+    "a": "Saint Vincent and the Grenadines",
+    "t": "deepcut",
+    "alias": [
+     "St Vincent and the Grenadines"
+    ]
+   },
+   {
+    "a": "Sao Tome and Principe",
+    "t": "deepcut",
+    "alias": [
+     "São Tomé and Príncipe"
+    ]
+   },
+   {
+    "a": "Nauru",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "lake-in-africa",
+  "text": "Name a lake in Africa",
+  "answers": [
+   {
+    "a": "Lake Victoria",
+    "t": "plankton",
+    "alias": [
+     "Victoria"
+    ]
+   },
+   {
+    "a": "Lake Tanganyika",
+    "t": "plankton",
+    "alias": [
+     "Tanganyika"
+    ]
+   },
+   {
+    "a": "Lake Malawi",
+    "t": "plankton",
+    "alias": [
+     "Lake Nyasa",
+     "Malawi"
+    ]
+   },
+   {
+    "a": "Lake Chad",
+    "t": "plankton",
+    "alias": [
+     "Chad"
+    ]
+   },
+   {
+    "a": "Lake Turkana",
+    "t": "tooclever",
+    "alias": [
+     "Lake Rudolf",
+     "Turkana"
+    ]
+   },
+   {
+    "a": "Lake Nasser",
+    "t": "schooler",
+    "alias": [
+     "Nasser"
+    ]
+   },
+   {
+    "a": "Lake Kariba",
+    "t": "schooler",
+    "alias": [
+     "Kariba"
+    ]
+   },
+   {
+    "a": "Lake Volta",
+    "t": "schooler",
+    "alias": [
+     "Volta"
+    ]
+   },
+   {
+    "a": "Lake Albert",
+    "t": "rare",
+    "alias": [
+     "Albert"
+    ]
+   },
+   {
+    "a": "Lake Edward",
+    "t": "rare",
+    "alias": [
+     "Edward"
+    ]
+   },
+   {
+    "a": "Lake Kivu",
+    "t": "rare",
+    "alias": [
+     "Kivu"
+    ]
+   },
+   {
+    "a": "Lake Tana",
+    "t": "rare",
+    "alias": [
+     "Tana"
+    ]
+   },
+   {
+    "a": "Lake Naivasha",
+    "t": "rare",
+    "alias": [
+     "Naivasha"
+    ]
+   },
+   {
+    "a": "Lake Nakuru",
+    "t": "rare",
+    "alias": [
+     "Nakuru"
+    ]
+   },
+   {
+    "a": "Lake Natron",
+    "t": "rare",
+    "alias": [
+     "Natron"
+    ]
+   },
+   {
+    "a": "Lake Mweru",
+    "t": "rare",
+    "alias": [
+     "Mweru"
+    ]
+   },
+   {
+    "a": "Lake Manyara",
+    "t": "rare",
+    "alias": [
+     "Manyara"
+    ]
+   },
+   {
+    "a": "Lake Kyoga",
+    "t": "rare",
+    "alias": [
+     "Kyoga"
+    ]
+   },
+   {
+    "a": "Lake Bangweulu",
+    "t": "rare",
+    "alias": [
+     "Bangweulu"
+    ]
+   },
+   {
+    "a": "Lake Baringo",
+    "t": "rare",
+    "alias": [
+     "Baringo"
+    ]
+   },
+   {
+    "a": "Lake Bogoria",
+    "t": "rare",
+    "alias": [
+     "Bogoria"
+    ]
+   },
+   {
+    "a": "Lake Cahora Bassa",
+    "t": "rare",
+    "alias": [
+     "Cahora Bassa"
+    ]
+   },
+   {
+    "a": "Lake Malombe",
+    "t": "deepcut",
+    "alias": [
+     "Malombe"
+    ]
+   },
+   {
+    "a": "Lake Chilwa",
+    "t": "deepcut",
+    "alias": [
+     "Chilwa"
+    ]
+   },
+   {
+    "a": "Lake Eyasi",
+    "t": "deepcut",
+    "alias": [
+     "Eyasi"
+    ]
+   },
+   {
+    "a": "Lake Rukwa",
+    "t": "deepcut",
+    "alias": [
+     "Rukwa"
+    ]
+   },
+   {
+    "a": "Lake Ziway",
+    "t": "deepcut",
+    "alias": [
+     "Ziway"
+    ]
+   },
+   {
+    "a": "Lake Langano",
+    "t": "deepcut",
+    "alias": [
+     "Langano"
+    ]
+   },
+   {
+    "a": "Lake Awasa",
+    "t": "deepcut",
+    "alias": [
+     "Lake Hawassa",
+     "Awasa"
+    ]
+   },
+   {
+    "a": "Lake Abbe",
+    "t": "deepcut",
+    "alias": [
+     "Abbe"
+    ]
+   },
+   {
+    "a": "Lake Magadi",
+    "t": "deepcut",
+    "alias": [
+     "Magadi"
+    ]
+   },
+   {
+    "a": "Lake Assal",
+    "t": "deepcut",
+    "alias": [
+     "Assal"
+    ]
+   },
+   {
+    "a": "Lake Kainji",
+    "t": "deepcut",
+    "alias": [
+     "Kainji"
+    ]
+   },
+   {
+    "a": "Lake Chamo",
+    "t": "deepcut",
+    "alias": [
+     "Chamo"
+    ]
+   },
+   {
+    "a": "Lake Abaya",
+    "t": "deepcut",
+    "alias": [
+     "Abaya"
+    ]
+   },
+   {
+    "a": "Lake Mai-Ndombe",
+    "t": "deepcut",
+    "alias": [
+     "Mai-Ndombe"
+    ]
+   },
+   {
+    "a": "Lake Tumba",
+    "t": "deepcut",
+    "alias": [
+     "Tumba"
+    ]
+   },
+   {
+    "a": "Lake Fitri",
+    "t": "deepcut",
+    "alias": [
+     "Fitri"
+    ]
+   },
+   {
+    "a": "Lake Nubia",
+    "t": "deepcut",
+    "alias": [
+     "Nubia"
+    ]
+   },
+   {
+    "a": "Lake Mburo",
+    "t": "deepcut",
+    "alias": [
+     "Mburo"
+    ]
+   },
+   {
+    "a": "Lake Bunyonyi",
+    "t": "deepcut",
+    "alias": [
+     "Bunyonyi"
+    ]
+   },
+   {
+    "a": "Lake Ngami",
+    "t": "deepcut",
+    "alias": [
+     "Ngami"
+    ]
+   },
+   {
+    "a": "Lake Bosumtwi",
+    "t": "deepcut",
+    "alias": [
+     "Bosumtwi"
+    ]
+   },
+   {
+    "a": "Lake Nokoue",
+    "t": "deepcut",
+    "alias": [
+     "Nokoue"
+    ]
+   },
+   {
+    "a": "Lake Togo",
+    "t": "deepcut",
+    "alias": [
+     "Togo"
+    ]
+   },
+   {
+    "a": "Lake Tonga",
+    "t": "deepcut",
+    "alias": [
+     "Tonga"
+    ]
+   },
+   {
+    "a": "Lake Retba",
+    "t": "krillion",
+    "alias": [
+     "Lac Rose",
+     "Lake Rose",
+     "Retba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mountain-in-asia",
+  "text": "Name a mountain in Asia",
+  "answers": [
+   {
+    "a": "Mount Everest",
+    "t": "plankton",
+    "alias": [
+     "Chomolungma",
+     "Sagarmatha",
+     "Everest"
+    ]
+   },
+   {
+    "a": "Mount Fuji",
+    "t": "plankton",
+    "alias": [
+     "Fujisan",
+     "Fuji"
+    ]
+   },
+   {
+    "a": "K2",
+    "t": "plankton",
+    "alias": [
+     "Mount K2"
+    ]
+   },
+   {
+    "a": "Annapurna",
+    "t": "plankton",
+    "alias": [
+     "Mount Annapurna"
+    ]
+   },
+   {
+    "a": "Lhotse",
+    "t": "tooclever",
+    "alias": [
+     "Mount Lhotse"
+    ]
+   },
+   {
+    "a": "Kangchenjunga",
+    "t": "schooler",
+    "alias": [
+     "Kanchenjunga",
+     "Mount Kangchenjunga"
+    ]
+   },
+   {
+    "a": "Makalu",
+    "t": "schooler",
+    "alias": [
+     "Mount Makalu"
+    ]
+   },
+   {
+    "a": "Cho Oyu",
+    "t": "schooler",
+    "alias": [
+     "Mount Cho Oyu"
+    ]
+   },
+   {
+    "a": "Mount Ararat",
+    "t": "schooler",
+    "alias": [
+     "Ararat"
+    ]
+   },
+   {
+    "a": "Mount Damavand",
+    "t": "schooler",
+    "alias": [
+     "Damavand",
+     "Damavand"
+    ]
+   },
+   {
+    "a": "Dhaulagiri",
+    "t": "schooler",
+    "alias": [
+     "Mount Dhaulagiri"
+    ]
+   },
+   {
+    "a": "Manaslu",
+    "t": "rare",
+    "alias": [
+     "Mount Manaslu"
+    ]
+   },
+   {
+    "a": "Nanga Parbat",
+    "t": "rare",
+    "alias": [
+     "Mount Nanga Parbat"
+    ]
+   },
+   {
+    "a": "Mount Kinabalu",
+    "t": "rare",
+    "alias": [
+     "Kinabalu"
+    ]
+   },
+   {
+    "a": "Mount Mayon",
+    "t": "rare",
+    "alias": [
+     "Mayon"
+    ]
+   },
+   {
+    "a": "Krakatoa",
+    "t": "rare",
+    "alias": [
+     "Mount Krakatoa"
+    ]
+   },
+   {
+    "a": "Mount Merapi",
+    "t": "rare",
+    "alias": [
+     "Merapi"
+    ]
+   },
+   {
+    "a": "Mount Kailash",
+    "t": "rare",
+    "alias": [
+     "Kailash"
+    ]
+   },
+   {
+    "a": "Gasherbrum",
+    "t": "rare",
+    "alias": [
+     "Mount Gasherbrum"
+    ]
+   },
+   {
+    "a": "Broad Peak",
+    "t": "rare",
+    "alias": [
+     "Mount Broad Peak"
+    ]
+   },
+   {
+    "a": "Shishapangma",
+    "t": "rare",
+    "alias": [
+     "Mount Shishapangma"
+    ]
+   },
+   {
+    "a": "Nanda Devi",
+    "t": "rare",
+    "alias": [
+     "Mount Nanda Devi"
+    ]
+   },
+   {
+    "a": "Mount Aso",
+    "t": "rare",
+    "alias": [
+     "Aso"
+    ]
+   },
+   {
+    "a": "Mount Pinatubo",
+    "t": "rare",
+    "alias": [
+     "Pinatubo"
+    ]
+   },
+   {
+    "a": "Mount Tai",
+    "t": "rare",
+    "alias": [
+     "Tai"
+    ]
+   },
+   {
+    "a": "Rakaposhi",
+    "t": "deepcut",
+    "alias": [
+     "Mount Rakaposhi"
+    ]
+   },
+   {
+    "a": "Tirich Mir",
+    "t": "deepcut",
+    "alias": [
+     "Mount Tirich Mir"
+    ]
+   },
+   {
+    "a": "Kamet",
+    "t": "deepcut",
+    "alias": [
+     "Mount Kamet"
+    ]
+   },
+   {
+    "a": "Trisul",
+    "t": "deepcut",
+    "alias": [
+     "Mount Trisul"
+    ]
+   },
+   {
+    "a": "Machapuchare",
+    "t": "deepcut",
+    "alias": [
+     "Fishtail",
+     "Mount Machapuchare"
+    ]
+   },
+   {
+    "a": "Pumori",
+    "t": "deepcut",
+    "alias": [
+     "Mount Pumori"
+    ]
+   },
+   {
+    "a": "Hallasan",
+    "t": "deepcut",
+    "alias": [
+     "Mount Halla",
+     "Mount Hallasan"
+    ]
+   },
+   {
+    "a": "Paektu",
+    "t": "deepcut",
+    "alias": [
+     "Mount Paektu",
+     "Baekdu",
+     "Mount Paektu"
+    ]
+   },
+   {
+    "a": "Fansipan",
+    "t": "deepcut",
+    "alias": [
+     "Mount Fansipan"
+    ]
+   },
+   {
+    "a": "Klyuchevskaya Sopka",
+    "t": "deepcut",
+    "alias": [
+     "Mount Klyuchevskaya Sopka"
+    ]
+   },
+   {
+    "a": "Mount Rinjani",
+    "t": "deepcut",
+    "alias": [
+     "Rinjani"
+    ]
+   },
+   {
+    "a": "Mount Bromo",
+    "t": "deepcut",
+    "alias": [
+     "Bromo"
+    ]
+   },
+   {
+    "a": "Mount Semeru",
+    "t": "deepcut",
+    "alias": [
+     "Semeru"
+    ]
+   },
+   {
+    "a": "Mount Ontake",
+    "t": "deepcut",
+    "alias": [
+     "Ontake"
+    ]
+   },
+   {
+    "a": "Gongga Shan",
+    "t": "deepcut",
+    "alias": [
+     "Mount Gongga Shan"
+    ]
+   },
+   {
+    "a": "Huangshan",
+    "t": "deepcut",
+    "alias": [
+     "Yellow Mountain",
+     "Mount Huangshan"
+    ]
+   },
+   {
+    "a": "Emei Shan",
+    "t": "deepcut",
+    "alias": [
+     "Mount Emei",
+     "Mount Emei Shan"
+    ]
+   },
+   {
+    "a": "Kula Kangri",
+    "t": "deepcut",
+    "alias": [
+     "Mount Kula Kangri"
+    ]
+   },
+   {
+    "a": "Jomolhari",
+    "t": "deepcut",
+    "alias": [
+     "Mount Jomolhari"
+    ]
+   },
+   {
+    "a": "Mount Apo",
+    "t": "deepcut",
+    "alias": [
+     "Apo"
+    ]
+   },
+   {
+    "a": "Jade Dragon Snow Mountain",
+    "t": "deepcut",
+    "alias": [
+     "Mount Jade Dragon Snow Mountain"
+    ]
+   },
+   {
+    "a": "Mount Sakurajima",
+    "t": "deepcut",
+    "alias": [
+     "Sakurajima",
+     "Sakurajima"
+    ]
+   },
+   {
+    "a": "Mount Tateyama",
+    "t": "deepcut",
+    "alias": [
+     "Tateyama",
+     "Tateyama"
+    ]
+   },
+   {
+    "a": "Ama Dablam",
+    "t": "krillion",
+    "alias": [
+     "Mount Ama Dablam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "desert",
+  "text": "Name a desert",
+  "answers": [
+   {
+    "a": "Sahara",
+    "t": "plankton",
+    "alias": [
+     "Sahara Desert"
+    ]
+   },
+   {
+    "a": "Gobi",
+    "t": "plankton",
+    "alias": [
+     "Gobi Desert"
+    ]
+   },
+   {
+    "a": "Kalahari",
+    "t": "plankton",
+    "alias": [
+     "Kalahari Desert"
+    ]
+   },
+   {
+    "a": "Mojave",
+    "t": "plankton",
+    "alias": [
+     "Mojave Desert"
+    ]
+   },
+   {
+    "a": "Atacama",
+    "t": "plankton",
+    "alias": [
+     "Atacama Desert"
+    ]
+   },
+   {
+    "a": "Namib",
+    "t": "tooclever",
+    "alias": [
+     "Namib Desert"
+    ]
+   },
+   {
+    "a": "Arabian",
+    "t": "schooler",
+    "alias": [
+     "Arabian Desert"
+    ]
+   },
+   {
+    "a": "Sonoran",
+    "t": "schooler",
+    "alias": [
+     "Sonoran Desert"
+    ]
+   },
+   {
+    "a": "Thar",
+    "t": "schooler",
+    "alias": [
+     "Thar Desert"
+    ]
+   },
+   {
+    "a": "Patagonian",
+    "t": "schooler",
+    "alias": [
+     "Patagonian Desert"
+    ]
+   },
+   {
+    "a": "Antarctic",
+    "t": "schooler",
+    "alias": [
+     "Antarctic Desert"
+    ]
+   },
+   {
+    "a": "Great Victoria",
+    "t": "schooler",
+    "alias": [
+     "Great Victoria Desert"
+    ]
+   },
+   {
+    "a": "Taklamakan",
+    "t": "schooler",
+    "alias": [
+     "Taklamakan Desert"
+    ]
+   },
+   {
+    "a": "Negev",
+    "t": "rare",
+    "alias": [
+     "Negev Desert"
+    ]
+   },
+   {
+    "a": "Sinai",
+    "t": "rare",
+    "alias": [
+     "Sinai Desert"
+    ]
+   },
+   {
+    "a": "Syrian",
+    "t": "rare",
+    "alias": [
+     "Syrian Desert"
+    ]
+   },
+   {
+    "a": "Libyan",
+    "t": "rare",
+    "alias": [
+     "Libyan Desert"
+    ]
+   },
+   {
+    "a": "Nubian",
+    "t": "rare",
+    "alias": [
+     "Nubian Desert"
+    ]
+   },
+   {
+    "a": "Chihuahuan",
+    "t": "rare",
+    "alias": [
+     "Chihuahuan Desert"
+    ]
+   },
+   {
+    "a": "Great Basin",
+    "t": "rare",
+    "alias": [
+     "Great Basin Desert"
+    ]
+   },
+   {
+    "a": "Painted",
+    "t": "rare",
+    "alias": [
+     "Painted Desert"
+    ]
+   },
+   {
+    "a": "Great Sandy",
+    "t": "rare",
+    "alias": [
+     "Great Sandy Desert"
+    ]
+   },
+   {
+    "a": "Gibson",
+    "t": "rare",
+    "alias": [
+     "Gibson Desert"
+    ]
+   },
+   {
+    "a": "Simpson",
+    "t": "rare",
+    "alias": [
+     "Simpson Desert"
+    ]
+   },
+   {
+    "a": "Karakum",
+    "t": "rare",
+    "alias": [
+     "Karakum Desert"
+    ]
+   },
+   {
+    "a": "Kyzylkum",
+    "t": "rare",
+    "alias": [
+     "Kyzylkum Desert"
+    ]
+   },
+   {
+    "a": "Rub al Khali",
+    "t": "rare",
+    "alias": [
+     "Empty Quarter",
+     "Rub al Khali Desert"
+    ]
+   },
+   {
+    "a": "Dasht-e Kavir",
+    "t": "rare",
+    "alias": [
+     "Kavir",
+     "Dasht-e Kavir Desert"
+    ]
+   },
+   {
+    "a": "Dasht-e Lut",
+    "t": "rare",
+    "alias": [
+     "Lut",
+     "Dasht-e Lut Desert"
+    ]
+   },
+   {
+    "a": "Nefud",
+    "t": "deepcut",
+    "alias": [
+     "An Nafud",
+     "Nefud Desert"
+    ]
+   },
+   {
+    "a": "Ordos",
+    "t": "deepcut",
+    "alias": [
+     "Ordos Desert"
+    ]
+   },
+   {
+    "a": "Badain Jaran",
+    "t": "deepcut",
+    "alias": [
+     "Badain Jaran Desert"
+    ]
+   },
+   {
+    "a": "Tengger",
+    "t": "deepcut",
+    "alias": [
+     "Tengger Desert"
+    ]
+   },
+   {
+    "a": "Gurbantunggut",
+    "t": "deepcut",
+    "alias": [
+     "Gurbantunggut Desert"
+    ]
+   },
+   {
+    "a": "Cholistan",
+    "t": "deepcut",
+    "alias": [
+     "Cholistan Desert"
+    ]
+   },
+   {
+    "a": "Registan",
+    "t": "deepcut",
+    "alias": [
+     "Registan Desert"
+    ]
+   },
+   {
+    "a": "Colorado",
+    "t": "deepcut",
+    "alias": [
+     "Colorado Desert"
+    ]
+   },
+   {
+    "a": "Arctic",
+    "t": "deepcut",
+    "alias": [
+     "Arctic Desert"
+    ]
+   },
+   {
+    "a": "Sechura",
+    "t": "deepcut",
+    "alias": [
+     "Sechura Desert"
+    ]
+   },
+   {
+    "a": "Monte",
+    "t": "deepcut",
+    "alias": [
+     "Monte Desert"
+    ]
+   },
+   {
+    "a": "Tanami",
+    "t": "deepcut",
+    "alias": [
+     "Tanami Desert"
+    ]
+   },
+   {
+    "a": "Sturt Stony",
+    "t": "deepcut",
+    "alias": [
+     "Sturt Stony Desert"
+    ]
+   },
+   {
+    "a": "Ténéré",
+    "t": "deepcut",
+    "alias": [
+     "Tenere",
+     "Ténéré Desert"
+    ]
+   },
+   {
+    "a": "Chalbi",
+    "t": "deepcut",
+    "alias": [
+     "Chalbi Desert"
+    ]
+   },
+   {
+    "a": "Black Rock",
+    "t": "deepcut",
+    "alias": [
+     "Black Rock Desert"
+    ]
+   },
+   {
+    "a": "Bardenas Reales",
+    "t": "deepcut",
+    "alias": [
+     "Bardenas Reales Desert"
+    ]
+   },
+   {
+    "a": "Tabernas",
+    "t": "deepcut",
+    "alias": [
+     "Tabernas Desert"
+    ]
+   },
+   {
+    "a": "Thal",
+    "t": "deepcut",
+    "alias": [
+     "Thal Desert"
+    ]
+   },
+   {
+    "a": "Kharan",
+    "t": "deepcut",
+    "alias": [
+     "Kharan Desert"
+    ]
+   },
+   {
+    "a": "Lop",
+    "t": "deepcut",
+    "alias": [
+     "Lop Desert"
+    ]
+   },
+   {
+    "a": "Dahna",
+    "t": "deepcut",
+    "alias": [
+     "Ad Dahna",
+     "Dahna Desert"
+    ]
+   },
+   {
+    "a": "Karoo",
+    "t": "deepcut",
+    "alias": [
+     "Karoo Desert"
+    ]
+   },
+   {
+    "a": "Kavir-e Namak",
+    "t": "deepcut",
+    "alias": [
+     "Kavir-e Namak Desert"
+    ]
+   },
+   {
+    "a": "Strzelecki",
+    "t": "deepcut",
+    "alias": [
+     "Strzelecki Desert"
+    ]
+   },
+   {
+    "a": "Kaokoveld",
+    "t": "deepcut",
+    "alias": [
+     "Kaokoveld Desert"
+    ]
+   },
+   {
+    "a": "Dasht-e Margo",
+    "t": "deepcut",
+    "alias": [
+     "Dasht-e Margo Desert"
+    ]
+   },
+   {
+    "a": "Danakil",
+    "t": "krillion",
+    "alias": [
+     "Danakil Desert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flag-with-cross",
+  "text": "Name a country whose national flag features a cross",
+  "answers": [
+   {
+    "a": "Switzerland",
+    "t": "plankton"
+   },
+   {
+    "a": "Sweden",
+    "t": "plankton"
+   },
+   {
+    "a": "Norway",
+    "t": "plankton"
+   },
+   {
+    "a": "Denmark",
+    "t": "plankton"
+   },
+   {
+    "a": "Finland",
+    "t": "plankton"
+   },
+   {
+    "a": "United Kingdom",
+    "t": "schooler",
+    "alias": [
+     "UK",
+     "Great Britain",
+     "England"
+    ]
+   },
+   {
+    "a": "Greece",
+    "t": "rare"
+   },
+   {
+    "a": "Iceland",
+    "t": "rare"
+   },
+   {
+    "a": "Malta",
+    "t": "rare"
+   },
+   {
+    "a": "Georgia",
+    "t": "rare"
+   },
+   {
+    "a": "Dominican Republic",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dominica",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tonga",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "asian-capital",
+  "text": "Name a capital city in Asia",
+  "answers": [
+   {
+    "a": "Tokyo",
+    "t": "plankton"
+   },
+   {
+    "a": "Beijing",
+    "t": "plankton",
+    "alias": [
+     "Peking"
+    ]
+   },
+   {
+    "a": "Seoul",
+    "t": "plankton"
+   },
+   {
+    "a": "New Delhi",
+    "t": "plankton"
+   },
+   {
+    "a": "Bangkok",
+    "t": "plankton"
+   },
+   {
+    "a": "Ulaanbaatar",
+    "t": "tooclever",
+    "alias": [
+     "Ulan Bator"
+    ]
+   },
+   {
+    "a": "Hanoi",
+    "t": "schooler"
+   },
+   {
+    "a": "Jakarta",
+    "t": "schooler"
+   },
+   {
+    "a": "Manila",
+    "t": "schooler"
+   },
+   {
+    "a": "Kuala Lumpur",
+    "t": "schooler"
+   },
+   {
+    "a": "Tehran",
+    "t": "schooler"
+   },
+   {
+    "a": "Baghdad",
+    "t": "schooler"
+   },
+   {
+    "a": "Riyadh",
+    "t": "schooler"
+   },
+   {
+    "a": "Islamabad",
+    "t": "schooler"
+   },
+   {
+    "a": "Kabul",
+    "t": "schooler"
+   },
+   {
+    "a": "Taipei",
+    "t": "schooler"
+   },
+   {
+    "a": "Singapore",
+    "t": "schooler"
+   },
+   {
+    "a": "Pyongyang",
+    "t": "rare"
+   },
+   {
+    "a": "Dhaka",
+    "t": "rare"
+   },
+   {
+    "a": "Kathmandu",
+    "t": "rare"
+   },
+   {
+    "a": "Colombo",
+    "t": "rare"
+   },
+   {
+    "a": "Tashkent",
+    "t": "rare"
+   },
+   {
+    "a": "Astana",
+    "t": "rare",
+    "alias": [
+     "Nur-Sultan"
+    ]
+   },
+   {
+    "a": "Baku",
+    "t": "rare"
+   },
+   {
+    "a": "Tbilisi",
+    "t": "rare"
+   },
+   {
+    "a": "Yerevan",
+    "t": "rare"
+   },
+   {
+    "a": "Damascus",
+    "t": "rare"
+   },
+   {
+    "a": "Beirut",
+    "t": "rare"
+   },
+   {
+    "a": "Amman",
+    "t": "rare"
+   },
+   {
+    "a": "Ankara",
+    "t": "rare"
+   },
+   {
+    "a": "Abu Dhabi",
+    "t": "rare"
+   },
+   {
+    "a": "Doha",
+    "t": "rare"
+   },
+   {
+    "a": "Muscat",
+    "t": "rare"
+   },
+   {
+    "a": "Kuwait City",
+    "t": "rare"
+   },
+   {
+    "a": "Phnom Penh",
+    "t": "rare"
+   },
+   {
+    "a": "Vientiane",
+    "t": "rare"
+   },
+   {
+    "a": "Bishkek",
+    "t": "rare"
+   },
+   {
+    "a": "Dushanbe",
+    "t": "rare"
+   },
+   {
+    "a": "Ashgabat",
+    "t": "rare"
+   },
+   {
+    "a": "Sanaa",
+    "t": "rare",
+    "alias": [
+     "Sana'a"
+    ]
+   },
+   {
+    "a": "Nicosia",
+    "t": "rare"
+   },
+   {
+    "a": "Thimphu",
+    "t": "deepcut"
+   },
+   {
+    "a": "Male",
+    "t": "deepcut"
+   },
+   {
+    "a": "Manama",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bandar Seri Begawan",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dili",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sri Jayawardenepura Kotte",
+    "t": "deepcut",
+    "alias": [
+     "Kotte"
+    ]
+   },
+   {
+    "a": "Naypyidaw",
+    "t": "krillion",
+    "alias": [
+     "Naypyitaw",
+     "Nay Pyi Taw"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "us-national-park",
+  "text": "Name a US national park",
+  "answers": [
+   {
+    "a": "Yellowstone",
+    "t": "plankton",
+    "alias": [
+     "Yellowstone National Park"
+    ]
+   },
+   {
+    "a": "Yosemite",
+    "t": "plankton",
+    "alias": [
+     "Yosemite National Park"
+    ]
+   },
+   {
+    "a": "Grand Canyon",
+    "t": "plankton",
+    "alias": [
+     "Grand Canyon National Park"
+    ]
+   },
+   {
+    "a": "Zion",
+    "t": "plankton",
+    "alias": [
+     "Zion National Park"
+    ]
+   },
+   {
+    "a": "Great Smoky Mountains",
+    "t": "plankton",
+    "alias": [
+     "Great Smoky Mountains National Park"
+    ]
+   },
+   {
+    "a": "Acadia",
+    "t": "tooclever",
+    "alias": [
+     "Acadia National Park"
+    ]
+   },
+   {
+    "a": "Arches",
+    "t": "schooler",
+    "alias": [
+     "Arches National Park"
+    ]
+   },
+   {
+    "a": "Glacier",
+    "t": "schooler",
+    "alias": [
+     "Glacier National Park"
+    ]
+   },
+   {
+    "a": "Rocky Mountain",
+    "t": "schooler",
+    "alias": [
+     "Rocky Mountain National Park"
+    ]
+   },
+   {
+    "a": "Olympic",
+    "t": "schooler",
+    "alias": [
+     "Olympic National Park"
+    ]
+   },
+   {
+    "a": "Denali",
+    "t": "schooler",
+    "alias": [
+     "Denali National Park"
+    ]
+   },
+   {
+    "a": "Everglades",
+    "t": "schooler",
+    "alias": [
+     "Everglades National Park"
+    ]
+   },
+   {
+    "a": "Joshua Tree",
+    "t": "schooler",
+    "alias": [
+     "Joshua Tree National Park"
+    ]
+   },
+   {
+    "a": "Sequoia",
+    "t": "schooler",
+    "alias": [
+     "Sequoia National Park"
+    ]
+   },
+   {
+    "a": "Bryce Canyon",
+    "t": "schooler",
+    "alias": [
+     "Bryce Canyon National Park"
+    ]
+   },
+   {
+    "a": "Grand Teton",
+    "t": "schooler",
+    "alias": [
+     "Grand Teton National Park"
+    ]
+   },
+   {
+    "a": "Death Valley",
+    "t": "schooler",
+    "alias": [
+     "Death Valley National Park"
+    ]
+   },
+   {
+    "a": "Badlands",
+    "t": "schooler",
+    "alias": [
+     "Badlands National Park"
+    ]
+   },
+   {
+    "a": "Canyonlands",
+    "t": "rare",
+    "alias": [
+     "Canyonlands National Park"
+    ]
+   },
+   {
+    "a": "Capitol Reef",
+    "t": "rare",
+    "alias": [
+     "Capitol Reef National Park"
+    ]
+   },
+   {
+    "a": "Mesa Verde",
+    "t": "rare",
+    "alias": [
+     "Mesa Verde National Park"
+    ]
+   },
+   {
+    "a": "Shenandoah",
+    "t": "rare",
+    "alias": [
+     "Shenandoah National Park"
+    ]
+   },
+   {
+    "a": "Redwood",
+    "t": "rare",
+    "alias": [
+     "Redwood National Park"
+    ]
+   },
+   {
+    "a": "Crater Lake",
+    "t": "rare",
+    "alias": [
+     "Crater Lake National Park"
+    ]
+   },
+   {
+    "a": "Mount Rainier",
+    "t": "rare",
+    "alias": [
+     "Mount Rainier National Park"
+    ]
+   },
+   {
+    "a": "North Cascades",
+    "t": "rare",
+    "alias": [
+     "North Cascades National Park"
+    ]
+   },
+   {
+    "a": "Carlsbad Caverns",
+    "t": "rare",
+    "alias": [
+     "Carlsbad Caverns National Park"
+    ]
+   },
+   {
+    "a": "Big Bend",
+    "t": "rare",
+    "alias": [
+     "Big Bend National Park"
+    ]
+   },
+   {
+    "a": "Saguaro",
+    "t": "rare",
+    "alias": [
+     "Saguaro National Park"
+    ]
+   },
+   {
+    "a": "Petrified Forest",
+    "t": "rare",
+    "alias": [
+     "Petrified Forest National Park"
+    ]
+   },
+   {
+    "a": "Hawaii Volcanoes",
+    "t": "rare",
+    "alias": [
+     "Hawaii Volcanoes National Park"
+    ]
+   },
+   {
+    "a": "Haleakala",
+    "t": "rare",
+    "alias": [
+     "Haleakala National Park"
+    ]
+   },
+   {
+    "a": "Channel Islands",
+    "t": "rare",
+    "alias": [
+     "Channel Islands National Park"
+    ]
+   },
+   {
+    "a": "Kings Canyon",
+    "t": "rare",
+    "alias": [
+     "Kings Canyon National Park"
+    ]
+   },
+   {
+    "a": "Lassen Volcanic",
+    "t": "rare",
+    "alias": [
+     "Lassen Volcanic National Park"
+    ]
+   },
+   {
+    "a": "Great Basin",
+    "t": "rare",
+    "alias": [
+     "Great Basin National Park"
+    ]
+   },
+   {
+    "a": "Great Sand Dunes",
+    "t": "rare",
+    "alias": [
+     "Great Sand Dunes National Park"
+    ]
+   },
+   {
+    "a": "Mammoth Cave",
+    "t": "rare",
+    "alias": [
+     "Mammoth Cave National Park"
+    ]
+   },
+   {
+    "a": "Glacier Bay",
+    "t": "rare",
+    "alias": [
+     "Glacier Bay National Park"
+    ]
+   },
+   {
+    "a": "Katmai",
+    "t": "rare",
+    "alias": [
+     "Katmai National Park"
+    ]
+   },
+   {
+    "a": "Black Canyon of the Gunnison",
+    "t": "deepcut",
+    "alias": [
+     "Black Canyon of the Gunnison National Park"
+    ]
+   },
+   {
+    "a": "Congaree",
+    "t": "deepcut",
+    "alias": [
+     "Congaree National Park"
+    ]
+   },
+   {
+    "a": "Biscayne",
+    "t": "deepcut",
+    "alias": [
+     "Biscayne National Park"
+    ]
+   },
+   {
+    "a": "Isle Royale",
+    "t": "deepcut",
+    "alias": [
+     "Isle Royale National Park"
+    ]
+   },
+   {
+    "a": "Voyageurs",
+    "t": "deepcut",
+    "alias": [
+     "Voyageurs National Park"
+    ]
+   },
+   {
+    "a": "Theodore Roosevelt",
+    "t": "deepcut",
+    "alias": [
+     "Theodore Roosevelt National Park"
+    ]
+   },
+   {
+    "a": "Wind Cave",
+    "t": "deepcut",
+    "alias": [
+     "Wind Cave National Park"
+    ]
+   },
+   {
+    "a": "Guadalupe Mountains",
+    "t": "deepcut",
+    "alias": [
+     "Guadalupe Mountains National Park"
+    ]
+   },
+   {
+    "a": "Hot Springs",
+    "t": "deepcut",
+    "alias": [
+     "Hot Springs National Park"
+    ]
+   },
+   {
+    "a": "Cuyahoga Valley",
+    "t": "deepcut",
+    "alias": [
+     "Cuyahoga Valley National Park"
+    ]
+   },
+   {
+    "a": "Indiana Dunes",
+    "t": "deepcut",
+    "alias": [
+     "Indiana Dunes National Park"
+    ]
+   },
+   {
+    "a": "Gateway Arch",
+    "t": "deepcut",
+    "alias": [
+     "Gateway Arch National Park"
+    ]
+   },
+   {
+    "a": "New River Gorge",
+    "t": "deepcut",
+    "alias": [
+     "New River Gorge National Park"
+    ]
+   },
+   {
+    "a": "White Sands",
+    "t": "deepcut",
+    "alias": [
+     "White Sands National Park"
+    ]
+   },
+   {
+    "a": "Pinnacles",
+    "t": "deepcut",
+    "alias": [
+     "Pinnacles National Park"
+    ]
+   },
+   {
+    "a": "Kenai Fjords",
+    "t": "deepcut",
+    "alias": [
+     "Kenai Fjords National Park"
+    ]
+   },
+   {
+    "a": "Wrangell-St. Elias",
+    "t": "deepcut",
+    "alias": [
+     "Wrangell-St. Elias National Park"
+    ]
+   },
+   {
+    "a": "Gates of the Arctic",
+    "t": "deepcut",
+    "alias": [
+     "Gates of the Arctic National Park"
+    ]
+   },
+   {
+    "a": "Kobuk Valley",
+    "t": "deepcut",
+    "alias": [
+     "Kobuk Valley National Park"
+    ]
+   },
+   {
+    "a": "Lake Clark",
+    "t": "deepcut",
+    "alias": [
+     "Lake Clark National Park"
+    ]
+   },
+   {
+    "a": "National Park of American Samoa",
+    "t": "deepcut",
+    "alias": [
+     "American Samoa",
+     "National Park of American Samoa National Park"
+    ]
+   },
+   {
+    "a": "Virgin Islands",
+    "t": "deepcut",
+    "alias": [
+     "Virgin Islands National Park"
+    ]
+   },
+   {
+    "a": "Dry Tortugas",
+    "t": "krillion",
+    "alias": [
+     "Dry Tortugas National Park"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "official-language-india",
+  "text": "Name an official language of India",
+  "answers": [
+   {
+    "a": "Hindi",
+    "t": "plankton"
+   },
+   {
+    "a": "English",
+    "t": "plankton"
+   },
+   {
+    "a": "Bengali",
+    "t": "plankton"
+   },
+   {
+    "a": "Tamil",
+    "t": "plankton"
+   },
+   {
+    "a": "Telugu",
+    "t": "plankton"
+   },
+   {
+    "a": "Marathi",
+    "t": "schooler"
+   },
+   {
+    "a": "Urdu",
+    "t": "schooler"
+   },
+   {
+    "a": "Gujarati",
+    "t": "schooler"
+   },
+   {
+    "a": "Punjabi",
+    "t": "schooler"
+   },
+   {
+    "a": "Kannada",
+    "t": "schooler"
+   },
+   {
+    "a": "Malayalam",
+    "t": "schooler"
+   },
+   {
+    "a": "Odia",
+    "t": "rare",
+    "alias": [
+     "Oriya"
+    ]
+   },
+   {
+    "a": "Assamese",
+    "t": "rare"
+   },
+   {
+    "a": "Sanskrit",
+    "t": "rare"
+   },
+   {
+    "a": "Nepali",
+    "t": "rare"
+   },
+   {
+    "a": "Kashmiri",
+    "t": "rare"
+   },
+   {
+    "a": "Sindhi",
+    "t": "rare"
+   },
+   {
+    "a": "Maithili",
+    "t": "rare"
+   },
+   {
+    "a": "Konkani",
+    "t": "deepcut"
+   },
+   {
+    "a": "Manipuri",
+    "t": "deepcut",
+    "alias": [
+     "Meitei",
+     "Meiteilon"
+    ]
+   },
+   {
+    "a": "Bodo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dogri",
+    "t": "deepcut"
+   },
+   {
+    "a": "Santali",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "countries-bordering-china",
+  "text": "Name a country that borders China",
+  "answers": [
+   {
+    "a": "Russia",
+    "t": "plankton"
+   },
+   {
+    "a": "India",
+    "t": "plankton"
+   },
+   {
+    "a": "Mongolia",
+    "t": "plankton"
+   },
+   {
+    "a": "North Korea",
+    "t": "plankton"
+   },
+   {
+    "a": "Vietnam",
+    "t": "plankton"
+   },
+   {
+    "a": "Nepal",
+    "t": "schooler"
+   },
+   {
+    "a": "Pakistan",
+    "t": "schooler"
+   },
+   {
+    "a": "Kazakhstan",
+    "t": "schooler"
+   },
+   {
+    "a": "Myanmar",
+    "t": "schooler",
+    "alias": [
+     "Burma"
+    ]
+   },
+   {
+    "a": "Laos",
+    "t": "rare"
+   },
+   {
+    "a": "Bhutan",
+    "t": "rare"
+   },
+   {
+    "a": "Afghanistan",
+    "t": "rare"
+   },
+   {
+    "a": "Kyrgyzstan",
+    "t": "rare"
+   },
+   {
+    "a": "Tajikistan",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "south-american-country",
+  "text": "Name a country in South America",
+  "answers": [
+   {
+    "a": "Brazil",
+    "t": "plankton"
+   },
+   {
+    "a": "Argentina",
+    "t": "plankton"
+   },
+   {
+    "a": "Peru",
+    "t": "plankton"
+   },
+   {
+    "a": "Chile",
+    "t": "plankton"
+   },
+   {
+    "a": "Colombia",
+    "t": "plankton"
+   },
+   {
+    "a": "Venezuela",
+    "t": "schooler"
+   },
+   {
+    "a": "Ecuador",
+    "t": "schooler"
+   },
+   {
+    "a": "Bolivia",
+    "t": "schooler"
+   },
+   {
+    "a": "Uruguay",
+    "t": "schooler"
+   },
+   {
+    "a": "Paraguay",
+    "t": "rare"
+   },
+   {
+    "a": "Guyana",
+    "t": "rare"
+   },
+   {
+    "a": "Suriname",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "sea",
+  "text": "Name a sea",
+  "answers": [
+   {
+    "a": "Mediterranean Sea",
+    "t": "plankton",
+    "alias": [
+     "Mediterranean"
+    ]
+   },
+   {
+    "a": "Caribbean Sea",
+    "t": "plankton",
+    "alias": [
+     "Caribbean"
+    ]
+   },
+   {
+    "a": "Red Sea",
+    "t": "plankton"
+   },
+   {
+    "a": "Black Sea",
+    "t": "plankton"
+   },
+   {
+    "a": "North Sea",
+    "t": "plankton"
+   },
+   {
+    "a": "Dead Sea",
+    "t": "tooclever"
+   },
+   {
+    "a": "Baltic Sea",
+    "t": "schooler",
+    "alias": [
+     "Baltic"
+    ]
+   },
+   {
+    "a": "Caspian Sea",
+    "t": "schooler",
+    "alias": [
+     "Caspian"
+    ]
+   },
+   {
+    "a": "Arabian Sea",
+    "t": "schooler"
+   },
+   {
+    "a": "South China Sea",
+    "t": "schooler"
+   },
+   {
+    "a": "Sea of Japan",
+    "t": "schooler",
+    "alias": [
+     "East Sea"
+    ]
+   },
+   {
+    "a": "Bering Sea",
+    "t": "schooler"
+   },
+   {
+    "a": "Adriatic Sea",
+    "t": "schooler",
+    "alias": [
+     "Adriatic"
+    ]
+   },
+   {
+    "a": "Aegean Sea",
+    "t": "schooler",
+    "alias": [
+     "Aegean"
+    ]
+   },
+   {
+    "a": "Irish Sea",
+    "t": "schooler"
+   },
+   {
+    "a": "Coral Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Tasman Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Barents Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Norwegian Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Ionian Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Tyrrhenian Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Yellow Sea",
+    "t": "rare"
+   },
+   {
+    "a": "East China Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Sea of Azov",
+    "t": "rare",
+    "alias": [
+     "Azov Sea"
+    ]
+   },
+   {
+    "a": "Aral Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Sea of Marmara",
+    "t": "rare",
+    "alias": [
+     "Marmara Sea"
+    ]
+   },
+   {
+    "a": "Philippine Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Andaman Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Java Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Celtic Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Beaufort Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Labrador Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Greenland Sea",
+    "t": "rare"
+   },
+   {
+    "a": "White Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Timor Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Arafura Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Weddell Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Ross Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Sea of Okhotsk",
+    "t": "rare",
+    "alias": [
+     "Okhotsk Sea"
+    ]
+   },
+   {
+    "a": "Sulu Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Celebes Sea",
+    "t": "rare",
+    "alias": [
+     "Sulawesi Sea"
+    ]
+   },
+   {
+    "a": "Banda Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Kara Sea",
+    "t": "rare"
+   },
+   {
+    "a": "Laptev Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "East Siberian Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Chukchi Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Ligurian Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Alboran Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Balearic Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wadden Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bismarck Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Solomon Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Flores Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Savu Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Molucca Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Amundsen Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bellingshausen Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Scotia Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Salish Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea of Cortez",
+    "t": "deepcut",
+    "alias": [
+     "Gulf of California"
+    ]
+   },
+   {
+    "a": "Seto Inland Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lincoln Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea of the Hebrides",
+    "t": "deepcut",
+    "alias": [
+     "Hebrides Sea"
+    ]
+   },
+   {
+    "a": "Thracian Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cretan Sea",
+    "t": "deepcut",
+    "alias": [
+     "Sea of Crete"
+    ]
+   },
+   {
+    "a": "Libyan Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Levantine Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Pechora Sea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sea of Galilee",
+    "t": "deepcut"
+   },
+   {
+    "a": "Sargasso Sea",
+    "t": "krillion",
+    "alias": [
+     "Sargasso"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "australian-city",
+  "text": "Name a city or town in Australia",
+  "answers": [
+   {
+    "a": "Sydney",
+    "t": "plankton"
+   },
+   {
+    "a": "Melbourne",
+    "t": "plankton"
+   },
+   {
+    "a": "Brisbane",
+    "t": "plankton"
+   },
+   {
+    "a": "Perth",
+    "t": "plankton"
+   },
+   {
+    "a": "Adelaide",
+    "t": "plankton"
+   },
+   {
+    "a": "Canberra",
+    "t": "tooclever"
+   },
+   {
+    "a": "Hobart",
+    "t": "schooler"
+   },
+   {
+    "a": "Darwin",
+    "t": "schooler"
+   },
+   {
+    "a": "Gold Coast",
+    "t": "schooler"
+   },
+   {
+    "a": "Newcastle",
+    "t": "schooler"
+   },
+   {
+    "a": "Cairns",
+    "t": "schooler"
+   },
+   {
+    "a": "Alice Springs",
+    "t": "schooler"
+   },
+   {
+    "a": "Geelong",
+    "t": "schooler"
+   },
+   {
+    "a": "Wollongong",
+    "t": "schooler"
+   },
+   {
+    "a": "Townsville",
+    "t": "rare"
+   },
+   {
+    "a": "Launceston",
+    "t": "rare"
+   },
+   {
+    "a": "Ballarat",
+    "t": "rare"
+   },
+   {
+    "a": "Bendigo",
+    "t": "rare"
+   },
+   {
+    "a": "Toowoomba",
+    "t": "rare"
+   },
+   {
+    "a": "Fremantle",
+    "t": "rare"
+   },
+   {
+    "a": "Broome",
+    "t": "rare"
+   },
+   {
+    "a": "Kalgoorlie",
+    "t": "rare"
+   },
+   {
+    "a": "Byron Bay",
+    "t": "rare"
+   },
+   {
+    "a": "Mount Isa",
+    "t": "rare"
+   },
+   {
+    "a": "Albury",
+    "t": "rare"
+   },
+   {
+    "a": "Wagga Wagga",
+    "t": "rare"
+   },
+   {
+    "a": "Coffs Harbour",
+    "t": "rare"
+   },
+   {
+    "a": "Port Macquarie",
+    "t": "rare"
+   },
+   {
+    "a": "Broken Hill",
+    "t": "rare"
+   },
+   {
+    "a": "Mildura",
+    "t": "rare"
+   },
+   {
+    "a": "Bunbury",
+    "t": "rare"
+   },
+   {
+    "a": "Katherine",
+    "t": "rare"
+   },
+   {
+    "a": "Rockhampton",
+    "t": "rare"
+   },
+   {
+    "a": "Mackay",
+    "t": "rare"
+   },
+   {
+    "a": "Tamworth",
+    "t": "deepcut"
+   },
+   {
+    "a": "Dubbo",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bathurst",
+    "t": "deepcut"
+   },
+   {
+    "a": "Armidale",
+    "t": "deepcut"
+   },
+   {
+    "a": "Lismore",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gladstone",
+    "t": "deepcut"
+   },
+   {
+    "a": "Hervey Bay",
+    "t": "deepcut"
+   },
+   {
+    "a": "Bundaberg",
+    "t": "deepcut"
+   },
+   {
+    "a": "Gympie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Shepparton",
+    "t": "deepcut"
+   },
+   {
+    "a": "Warrnambool",
+    "t": "deepcut"
+   },
+   {
+    "a": "Port Augusta",
+    "t": "deepcut"
+   },
+   {
+    "a": "Whyalla",
+    "t": "deepcut"
+   },
+   {
+    "a": "Port Lincoln",
+    "t": "deepcut"
+   },
+   {
+    "a": "Port Hedland",
+    "t": "deepcut"
+   },
+   {
+    "a": "Karratha",
+    "t": "deepcut"
+   },
+   {
+    "a": "Esperance",
+    "t": "deepcut"
+   },
+   {
+    "a": "Busselton",
+    "t": "deepcut"
+   },
+   {
+    "a": "Tennant Creek",
+    "t": "deepcut"
+   },
+   {
+    "a": "Nowra",
+    "t": "deepcut"
+   },
+   {
+    "a": "Goulburn",
+    "t": "deepcut"
+   },
+   {
+    "a": "Mount Gambier",
+    "t": "deepcut"
+   },
+   {
+    "a": "Horsham",
+    "t": "deepcut"
+   },
+   {
+    "a": "Echuca",
+    "t": "deepcut"
+   },
+   {
+    "a": "Wodonga",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cooktown",
+    "t": "deepcut"
+   },
+   {
+    "a": "Geraldton",
+    "t": "deepcut"
+   },
+   {
+    "a": "Devonport",
+    "t": "deepcut"
+   },
+   {
+    "a": "Burnie",
+    "t": "deepcut"
+   },
+   {
+    "a": "Orange",
+    "t": "deepcut"
+   },
+   {
+    "a": "Maryborough",
+    "t": "deepcut"
+   },
+   {
+    "a": "Albany",
+    "t": "deepcut"
+   },
+   {
+    "a": "Coober Pedy",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "african-country",
+  "text": "Name a country in Africa",
+  "answers": [
+   {
+    "a": "Nigeria",
+    "t": "plankton"
+   },
+   {
+    "a": "Egypt",
+    "t": "plankton"
+   },
+   {
+    "a": "Kenya",
+    "t": "plankton"
+   },
+   {
+    "a": "South Africa",
+    "t": "plankton"
+   },
+   {
+    "a": "Morocco",
+    "t": "plankton"
+   },
+   {
+    "a": "Lesotho",
+    "t": "tooclever"
+   },
+   {
+    "a": "Ethiopia",
+    "t": "schooler"
+   },
+   {
+    "a": "Ghana",
+    "t": "schooler"
+   },
+   {
+    "a": "Tanzania",
+    "t": "schooler"
+   },
+   {
+    "a": "Algeria",
+    "t": "schooler"
+   },
+   {
+    "a": "Libya",
+    "t": "schooler"
+   },
+   {
+    "a": "Tunisia",
+    "t": "schooler"
+   },
+   {
+    "a": "Uganda",
+    "t": "schooler"
+   },
+   {
+    "a": "Senegal",
+    "t": "schooler"
+   },
+   {
+    "a": "Madagascar",
+    "t": "schooler"
+   },
+   {
+    "a": "Zimbabwe",
+    "t": "schooler"
+   },
+   {
+    "a": "Sudan",
+    "t": "schooler"
+   },
+   {
+    "a": "Somalia",
+    "t": "schooler"
+   },
+   {
+    "a": "Angola",
+    "t": "schooler"
+   },
+   {
+    "a": "Mozambique",
+    "t": "schooler"
+   },
+   {
+    "a": "Ivory Coast",
+    "t": "schooler",
+    "alias": [
+     "Cote d'Ivoire",
+     "Côte d'Ivoire"
+    ]
+   },
+   {
+    "a": "Zambia",
+    "t": "rare"
+   },
+   {
+    "a": "Namibia",
+    "t": "rare"
+   },
+   {
+    "a": "Botswana",
+    "t": "rare"
+   },
+   {
+    "a": "Cameroon",
+    "t": "rare"
+   },
+   {
+    "a": "Mali",
+    "t": "rare"
+   },
+   {
+    "a": "Niger",
+    "t": "rare"
+   },
+   {
+    "a": "Chad",
+    "t": "rare"
+   },
+   {
+    "a": "Rwanda",
+    "t": "rare"
+   },
+   {
+    "a": "Malawi",
+    "t": "rare"
+   },
+   {
+    "a": "Mauritania",
+    "t": "rare"
+   },
+   {
+    "a": "Gabon",
+    "t": "rare"
+   },
+   {
+    "a": "Eritrea",
+    "t": "rare"
+   },
+   {
+    "a": "Djibouti",
+    "t": "rare"
+   },
+   {
+    "a": "Liberia",
+    "t": "rare"
+   },
+   {
+    "a": "Sierra Leone",
+    "t": "rare"
+   },
+   {
+    "a": "Burundi",
+    "t": "rare"
+   },
+   {
+    "a": "South Sudan",
+    "t": "rare"
+   },
+   {
+    "a": "Democratic Republic of the Congo",
+    "t": "rare",
+    "alias": [
+     "DR Congo",
+     "DRC",
+     "Congo-Kinshasa"
+    ]
+   },
+   {
+    "a": "Republic of the Congo",
+    "t": "rare",
+    "alias": [
+     "Congo",
+     "Congo-Brazzaville"
+    ]
+   },
+   {
+    "a": "Burkina Faso",
+    "t": "rare"
+   },
+   {
+    "a": "Benin",
+    "t": "rare"
+   },
+   {
+    "a": "Togo",
+    "t": "rare"
+   },
+   {
+    "a": "Gambia",
+    "t": "rare",
+    "alias": [
+     "The Gambia"
+    ]
+   },
+   {
+    "a": "Guinea",
+    "t": "rare"
+   },
+   {
+    "a": "Central African Republic",
+    "t": "rare",
+    "alias": [
+     "CAR"
+    ]
+   },
+   {
+    "a": "Mauritius",
+    "t": "rare"
+   },
+   {
+    "a": "Seychelles",
+    "t": "rare"
+   },
+   {
+    "a": "Eswatini",
+    "t": "deepcut",
+    "alias": [
+     "Swaziland"
+    ]
+   },
+   {
+    "a": "Comoros",
+    "t": "deepcut"
+   },
+   {
+    "a": "Cape Verde",
+    "t": "deepcut",
+    "alias": [
+     "Cabo Verde"
+    ]
+   },
+   {
+    "a": "Sao Tome and Principe",
+    "t": "deepcut",
+    "alias": [
+     "São Tomé and Príncipe"
+    ]
+   },
+   {
+    "a": "Equatorial Guinea",
+    "t": "deepcut"
+   },
+   {
+    "a": "Guinea-Bissau",
+    "t": "krillion"
+   }
+  ]
+ },
+ {
+  "id": "canadian-province-territory",
+  "text": "Name a Canadian province or territory",
+  "answers": [
+   {
+    "a": "Ontario",
+    "t": "plankton"
+   },
+   {
+    "a": "Quebec",
+    "t": "plankton"
+   },
+   {
+    "a": "British Columbia",
+    "t": "plankton"
+   },
+   {
+    "a": "Alberta",
+    "t": "plankton"
+   },
+   {
+    "a": "Manitoba",
+    "t": "schooler"
+   },
+   {
+    "a": "Saskatchewan",
+    "t": "schooler"
+   },
+   {
+    "a": "Nova Scotia",
+    "t": "schooler"
+   },
+   {
+    "a": "New Brunswick",
+    "t": "schooler"
+   },
+   {
+    "a": "Newfoundland and Labrador",
+    "t": "rare",
+    "alias": [
+     "Newfoundland",
+     "Labrador"
+    ]
+   },
+   {
+    "a": "Yukon",
+    "t": "rare"
+   },
+   {
+    "a": "Northwest Territories",
+    "t": "rare"
+   },
+   {
+    "a": "Prince Edward Island",
+    "t": "deepcut",
+    "alias": [
+     "PEI"
+    ]
+   },
+   {
+    "a": "Nunavut",
+    "t": "krillion"
+   }
+  ]
+ }
+]
