@@ -637,6 +637,27 @@
   display: flex;
 }
 .ds-intro-actions { display: flex; flex-direction: column; gap: 12px; }
+.ds-pack-promo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 18px 10px;
+  text-decoration: none;
+  background: #101d33f0;
+  box-shadow: inset 0 0 0 3px #4de3ff;
+  color: #e8f1ff;
+}
+.ds-pack-promo:hover { box-shadow: inset 0 0 0 3px #ff5d8f; }
+.ds-pack-promo-tag {
+  align-self: flex-start;
+  background: #ff5d8f;
+  color: #050a14;
+  letter-spacing: 0.14em;
+  font-size: 13px;
+  padding: 2px 8px 0;
+}
+.ds-pack-promo-title { letter-spacing: 0.18em; font-size: 24px; }
+.ds-pack-promo-sub { color: #7d93b8; letter-spacing: 0.06em; font-size: 15px; }
 .ds-cats { display: flex; flex-wrap: wrap; gap: 8px; }
 .ds-cat {
   letter-spacing: 0.12em;

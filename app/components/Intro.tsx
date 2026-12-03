@@ -50,6 +50,13 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
           </div>
         )}
         <div className="ds-intro-actions">
+          {mode === "daily" && (
+            <Link href="/packs" prefetch={false} className="ds-pack-promo ds-px">
+              <span className="ds-pack-promo-tag">NEW · THEMED PACK</span>
+              <span className="ds-pack-promo-title">SPORTS PACK</span>
+              <span className="ds-pack-promo-sub">5 dives · leagues, legends, the long tail ▸</span>
+            </Link>
+          )}
           <button className="ds-begin-btn" onClick={onBegin}>
             ▼ BEGIN DESCENT ▼
           </button>
