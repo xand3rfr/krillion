@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { DescentEngine, Plunge, Restored } from "@/lib/client/engine";
 import { sfx } from "@/lib/client/audio";
 import { getPrefs } from "@/lib/client/prefs";
+import { isEndless } from "@/lib/game/packs";
 import {
   clearGame,
   getPlayerId,
@@ -531,14 +532,11 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
           mode={mode}
           dayNumber={set.dayNumber}
           streak={mode === "daily" && stats.gamesPlayed > 0 ? stats.currentStreak : undefined}
-          category={mode === "unlimited" ? loadCategory() : undefined}
+          category={isEndless(packId) ? loadCategory() : undefined}
           onCategory={(id) => {
             saveCategory(id);
-            clearGame("unlimited");
-            gameRef.current = null;
-            setGameState(null);
-            setSet(null);
-            setReloadKey((k) => k + 1);
+            clearGame("pack");
+            location.reload();
           }}
           onBegin={() => {
             sfx().play("begin");

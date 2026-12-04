@@ -14,9 +14,23 @@ export const PACKS: PackInfo[] = [
   },
 ];
 
-export function packInfo(id: string) {
+const CATEGORY_LABEL: Record<string, string> = {
+  mixed: "",
+  geography: " · GEOGRAPHY",
+  everyday: " · EVERYDAY",
+  popculture: " · POP CULTURE",
+  nature: " · NATURE",
+};
+
+export function packInfo(id: string): PackInfo | undefined {
+  const m = /^endless-(\w+)$/.exec(id);
+  if (m && m[1] in CATEGORY_LABEL) {
+    return { id, title: "Endless", tagline: `THE ENDLESS DIVE${CATEGORY_LABEL[m[1]]}`, blurb: "dive after dive" };
+  }
   return PACKS.find((p) => p.id === id);
 }
+
+export const isEndless = (id: string | undefined) => !!id && id.startsWith("endless-");
 
 /** A pack dive is identified by "<pack>:<n>" wherever a date would go. */
 export function packGameKey(pack: string, dive: number) {

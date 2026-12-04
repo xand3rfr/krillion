@@ -1,0 +1,725 @@
+[
+ {
+  "id": "x-noodle-dishes",
+  "category": "everyday",
+  "text": "Name a noodle dish",
+  "tiers": {
+   "plankton": [
+    "Ramen",
+    "Pad Thai",
+    "Spaghetti|Spaghetti bolognese",
+    "Lo mein",
+    "Chow mein"
+   ],
+   "tooclever": [
+    "Pho"
+   ],
+   "schooler": [
+    "Udon",
+    "Soba",
+    "Lasagna|Lasagne",
+    "Mac and cheese|Macaroni and cheese",
+    "Fettuccine Alfredo|Alfredo",
+    "Dan dan noodles|Dan dan",
+    "Pad see ew",
+    "Yakisoba",
+    "Japchae"
+   ],
+   "rare": [
+    "Laksa",
+    "Bun cha",
+    "Char kway teow",
+    "Mee goreng",
+    "Pancit",
+    "Lagman",
+    "Zhajiangmian",
+    "Naengmyeon",
+    "Khao soi",
+    "Kugel",
+    "Spaetzle|Spätzle",
+    "Bami goreng",
+    "Chow fun",
+    "Hokkien mee"
+   ],
+   "deepcut": [
+    "Cao lau",
+    "Mohinga",
+    "Kalguksu",
+    "Biangbiang noodles|Biang biang",
+    "Mi quang",
+    "Rice vermicelli|Vermicelli",
+    "Haluski",
+    "Kasespatzle|Käsespätzle",
+    "Ash reshteh",
+    "Shirataki",
+    "Mee siam",
+    "Bun bo hue"
+   ],
+   "krillion": [
+    "Hiyashi chuka"
+   ]
+  }
+ },
+ {
+  "id": "x-great-apes",
+  "category": "nature",
+  "text": "Name a species of great ape (humans count)",
+  "tiers": {
+   "plankton": [
+    "Gorilla",
+    "Chimpanzee|Chimp",
+    "Orangutan",
+    "Human|Homo sapiens"
+   ],
+   "tooclever": [
+    "Bonobo"
+   ],
+   "schooler": [
+    "Western gorilla",
+    "Eastern gorilla",
+    "Bornean orangutan",
+    "Sumatran orangutan",
+    "Mountain gorilla"
+   ],
+   "rare": [
+    "Western lowland gorilla",
+    "Eastern lowland gorilla|Grauer's gorilla",
+    "Common chimpanzee"
+   ],
+   "deepcut": [
+    "Cross River gorilla",
+    "Pygmy chimpanzee"
+   ],
+   "krillion": [
+    "Tapanuli orangutan"
+   ]
+  }
+ },
+ {
+  "id": "x-hot-drinks",
+  "category": "everyday",
+  "text": "Name a hot drink",
+  "tiers": {
+   "plankton": [
+    "Coffee",
+    "Tea",
+    "Hot chocolate|Hot cocoa|Cocoa"
+   ],
+   "tooclever": [
+    "Mulled wine",
+    "Hot toddy"
+   ],
+   "schooler": [
+    "Latte",
+    "Cappuccino",
+    "Espresso",
+    "Green tea",
+    "Chai|Chai latte",
+    "Americano",
+    "Mocha",
+    "Apple cider|Hot cider",
+    "Herbal tea",
+    "Matcha|Matcha latte",
+    "Flat white"
+   ],
+   "rare": [
+    "Irish coffee",
+    "Glühwein|Gluhwein",
+    "Eggnog",
+    "Golden milk|Turmeric latte",
+    "Bovril",
+    "Ovaltine",
+    "Horlicks",
+    "Masala chai",
+    "Butter tea",
+    "Yerba mate|Mate",
+    "Rooibos",
+    "Cortado",
+    "Macchiato",
+    "Hot buttered rum",
+    "Wassail"
+   ],
+   "deepcut": [
+    "Atole",
+    "Champurrado",
+    "Salep|Sahlep",
+    "Glogg|Glögg",
+    "Sujeonggwa",
+    "Teh tarik",
+    "Ginger tea",
+    "Yuzu tea|Yuja-cha",
+    "Café de olla",
+    "Bouillon",
+    "Postum",
+    "Barley tea"
+   ],
+   "krillion": [
+    "Bicerin"
+   ]
+  }
+ },
+ {
+  "id": "x-wine-varieties",
+  "category": "everyday",
+  "text": "Name a grape variety used for wine",
+  "tiers": {
+   "plankton": [
+    "Merlot",
+    "Cabernet Sauvignon|Cabernet",
+    "Chardonnay",
+    "Pinot Noir",
+    "Sauvignon Blanc"
+   ],
+   "tooclever": [
+    "Malbec"
+   ],
+   "schooler": [
+    "Pinot Grigio|Pinot Gris",
+    "Riesling",
+    "Shiraz|Syrah",
+    "Zinfandel",
+    "Moscato|Muscat",
+    "Sangiovese",
+    "Tempranillo",
+    "Grenache|Garnacha"
+   ],
+   "rare": [
+    "Chenin Blanc",
+    "Gewürztraminer|Gewurztraminer",
+    "Viognier",
+    "Nebbiolo",
+    "Barbera",
+    "Cabernet Franc",
+    "Carmenere|Carménère",
+    "Pinotage",
+    "Grüner Veltliner|Gruner Veltliner",
+    "Albariño|Albarino",
+    "Semillon|Sémillon",
+    "Primitivo",
+    "Petit Verdot",
+    "Mourvèdre|Mourvedre|Monastrell"
+   ],
+   "deepcut": [
+    "Aglianico",
+    "Touriga Nacional",
+    "Furmint",
+    "Assyrtiko",
+    "Xinomavro",
+    "Saperavi",
+    "Nero d'Avola",
+    "Vermentino",
+    "Marsanne",
+    "Roussanne",
+    "Tannat",
+    "Dolcetto",
+    "Corvina",
+    "Trebbiano",
+    "Torrontés|Torrontes",
+    "Muscadet|Melon de Bourgogne"
+   ],
+   "krillion": [
+    "Rkatsiteli"
+   ]
+  }
+ },
+ {
+  "id": "x-interjections",
+  "category": "nature",
+  "text": "Name an interjection or exclamation",
+  "tiers": {
+   "plankton": [
+    "Wow",
+    "Oh",
+    "Ouch",
+    "Hey",
+    "Oops"
+   ],
+   "tooclever": [
+    "Huzzah"
+   ],
+   "schooler": [
+    "Yay",
+    "Yikes",
+    "Ugh",
+    "Hooray",
+    "Whoa",
+    "Uh-oh",
+    "Aha",
+    "Hmm",
+    "Phew",
+    "Ahh",
+    "Eek",
+    "Ew",
+    "Hello",
+    "Oh no",
+    "Bravo",
+    "Hurray"
+   ],
+   "rare": [
+    "Gadzooks",
+    "Zounds",
+    "Egad",
+    "Golly",
+    "Gosh",
+    "Shucks",
+    "Yippee",
+    "Bingo",
+    "Voila",
+    "Alas",
+    "Woohoo",
+    "Bah",
+    "Jeez",
+    "Whoops",
+    "Darn",
+    "Crikey",
+    "Blimey",
+    "Hallelujah",
+    "Eureka",
+    "Ahoy",
+    "Pshaw"
+   ],
+   "deepcut": [
+    "Fiddlesticks",
+    "Jiminy Cricket",
+    "Great Scott",
+    "Heavens to Betsy",
+    "Odds bodkins",
+    "Tally-ho",
+    "Cowabunga",
+    "Jinkies",
+    "Zoinks",
+    "Yowza",
+    "Hubba hubba",
+    "Gesundheit",
+    "Welp",
+    "Meh",
+    "Bazinga",
+    "Booyah",
+    "Huzza",
+    "Lawks"
+   ],
+   "krillion": [
+    "Gramercy"
+   ]
+  }
+ },
+ {
+  "id": "x-drive-left",
+  "category": "geography",
+  "text": "Name a country that drives on the left",
+  "tiers": {
+   "plankton": [
+    "United Kingdom|UK|Britain|England",
+    "Australia",
+    "Japan",
+    "India",
+    "Ireland"
+   ],
+   "tooclever": [
+    "New Zealand"
+   ],
+   "schooler": [
+    "South Africa",
+    "Thailand",
+    "Indonesia",
+    "Malaysia",
+    "Singapore",
+    "Hong Kong",
+    "Pakistan",
+    "Kenya",
+    "Jamaica",
+    "Bangladesh"
+   ],
+   "rare": [
+    "Sri Lanka",
+    "Nepal",
+    "Bhutan",
+    "Zimbabwe",
+    "Zambia",
+    "Uganda",
+    "Tanzania",
+    "Mozambique",
+    "Botswana",
+    "Namibia",
+    "Malta",
+    "Cyprus",
+    "Barbados",
+    "Trinidad and Tobago",
+    "Bahamas",
+    "Fiji",
+    "Guyana",
+    "Mauritius",
+    "Brunei",
+    "Macau",
+    "Malawi"
+   ],
+   "deepcut": [
+    "Suriname",
+    "Lesotho",
+    "Eswatini|Swaziland",
+    "Seychelles",
+    "Maldives",
+    "East Timor|Timor-Leste",
+    "Papua New Guinea",
+    "Solomon Islands",
+    "Tonga",
+    "Samoa",
+    "Kiribati",
+    "Tuvalu",
+    "Nauru",
+    "Dominica",
+    "Grenada",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "Antigua and Barbuda",
+    "Saint Kitts and Nevis"
+   ],
+   "krillion": [
+    "Isle of Man"
+   ]
+  }
+ },
+ {
+  "id": "x-shakespeare-plays",
+  "category": "popculture",
+  "text": "Name a play by William Shakespeare",
+  "tiers": {
+   "plankton": [
+    "Romeo and Juliet",
+    "Hamlet",
+    "Macbeth",
+    "Othello",
+    "King Lear"
+   ],
+   "tooclever": [
+    "Titus Andronicus"
+   ],
+   "schooler": [
+    "A Midsummer Night's Dream|Midsummer Night's Dream",
+    "Julius Caesar",
+    "The Tempest|Tempest",
+    "Much Ado About Nothing",
+    "Twelfth Night",
+    "The Merchant of Venice|Merchant of Venice",
+    "The Taming of the Shrew|Taming of the Shrew"
+   ],
+   "rare": [
+    "As You Like It",
+    "Richard III",
+    "Henry V",
+    "Antony and Cleopatra",
+    "The Winter's Tale|Winter's Tale",
+    "Coriolanus",
+    "Measure for Measure",
+    "The Comedy of Errors|Comedy of Errors",
+    "Henry IV",
+    "Richard II",
+    "The Merry Wives of Windsor|Merry Wives of Windsor",
+    "Love's Labour's Lost|Loves Labours Lost"
+   ],
+   "deepcut": [
+    "Cymbeline",
+    "Pericles",
+    "Troilus and Cressida",
+    "Timon of Athens",
+    "All's Well That Ends Well",
+    "The Two Gentlemen of Verona|Two Gentlemen of Verona",
+    "King John",
+    "Henry VI",
+    "Henry VIII",
+    "The Two Noble Kinsmen|Two Noble Kinsmen"
+   ],
+   "krillion": [
+    "Edward III"
+   ]
+  }
+ },
+ {
+  "id": "x-chess-terms",
+  "category": "popculture",
+  "text": "Name a chess piece or chess term",
+  "tiers": {
+   "plankton": [
+    "Checkmate",
+    "King",
+    "Queen",
+    "Pawn",
+    "Knight"
+   ],
+   "tooclever": [
+    "En passant"
+   ],
+   "schooler": [
+    "Bishop",
+    "Rook|Castle",
+    "Check",
+    "Castling",
+    "Stalemate",
+    "Gambit",
+    "Opening",
+    "Endgame",
+    "Promotion",
+    "Fork"
+   ],
+   "rare": [
+    "Pin",
+    "Skewer",
+    "Zugzwang",
+    "Sicilian Defense|Sicilian",
+    "Queen's Gambit",
+    "Fianchetto",
+    "Grandmaster",
+    "Discovered check",
+    "Draw",
+    "Blunder",
+    "Resign",
+    "Rank",
+    "File",
+    "Tempo",
+    "Smothered mate"
+   ],
+   "deepcut": [
+    "Zwischenzug",
+    "Underpromotion",
+    "Perpetual check",
+    "Opposition",
+    "Outpost",
+    "Isolated pawn",
+    "Passed pawn",
+    "Ruy Lopez",
+    "Caro-Kann",
+    "Elo",
+    "Back rank mate",
+    "Desperado",
+    "Sacrifice"
+   ],
+   "krillion": [
+    "Fool's mate"
+   ]
+  }
+ },
+ {
+  "id": "x-percussion",
+  "category": "nature",
+  "text": "Name a percussion instrument",
+  "tiers": {
+   "plankton": [
+    "Drum|Drums",
+    "Cymbal",
+    "Tambourine",
+    "Xylophone",
+    "Triangle"
+   ],
+   "tooclever": [
+    "Cowbell"
+   ],
+   "schooler": [
+    "Snare drum|Snare",
+    "Bass drum",
+    "Bongo|Bongos",
+    "Maracas",
+    "Timpani|Kettle drum",
+    "Glockenspiel",
+    "Marimba",
+    "Congas|Conga",
+    "Castanets",
+    "Gong",
+    "Tom-tom",
+    "Hi-hat",
+    "Vibraphone",
+    "Steel drum|Steelpan"
+   ],
+   "rare": [
+    "Djembe",
+    "Tabla",
+    "Cajón|Cajon",
+    "Woodblock",
+    "Claves",
+    "Guiro|Güiro",
+    "Cabasa",
+    "Washboard",
+    "Chimes|Tubular bells",
+    "Celesta",
+    "Taiko",
+    "Bodhrán|Bodhran",
+    "Shaker",
+    "Rainstick"
+   ],
+   "deepcut": [
+    "Darbuka|Doumbek",
+    "Udu",
+    "Kalimba|Thumb piano",
+    "Hang|Handpan",
+    "Agogô|Agogo",
+    "Tingsha",
+    "Flexatone",
+    "Vibraslap",
+    "Tabor",
+    "Dhol",
+    "Mridangam",
+    "Spoons",
+    "Crotales",
+    "Bones"
+   ],
+   "krillion": [
+    "Waterphone"
+   ]
+  }
+ },
+ {
+  "id": "x-italy-cities",
+  "category": "geography",
+  "text": "Name a city in Italy",
+  "tiers": {
+   "plankton": [
+    "Rome|Roma",
+    "Venice|Venezia",
+    "Milan|Milano",
+    "Florence|Firenze",
+    "Naples|Napoli"
+   ],
+   "tooclever": [
+    "Pisa"
+   ],
+   "schooler": [
+    "Turin|Torino",
+    "Verona",
+    "Bologna",
+    "Genoa|Genova",
+    "Palermo",
+    "Siena",
+    "Sorrento",
+    "Bari"
+   ],
+   "rare": [
+    "Padua|Padova",
+    "Trieste",
+    "Catania",
+    "Parma",
+    "Modena",
+    "Lucca",
+    "Perugia",
+    "Bergamo",
+    "Brescia",
+    "Cagliari",
+    "Messina",
+    "Ravenna",
+    "Amalfi",
+    "Como",
+    "Assisi",
+    "Positano"
+   ],
+   "deepcut": [
+    "Matera",
+    "Lecce",
+    "Ferrara",
+    "Mantua|Mantova",
+    "Urbino",
+    "Trento",
+    "Bolzano",
+    "Ancona",
+    "Pescara",
+    "Reggio Calabria",
+    "Taranto",
+    "Siracusa|Syracuse",
+    "Cremona",
+    "Vicenza",
+    "Livorno",
+    "Orvieto"
+   ],
+   "krillion": [
+    "Alberobello"
+   ]
+  }
+ },
+ {
+  "id": "x-looney-tunes",
+  "category": "popculture",
+  "text": "Name a Looney Tunes character",
+  "tiers": {
+   "plankton": [
+    "Bugs Bunny",
+    "Daffy Duck",
+    "Porky Pig",
+    "Tweety|Tweety Bird",
+    "Road Runner"
+   ],
+   "tooclever": [
+    "Marvin the Martian"
+   ],
+   "schooler": [
+    "Wile E. Coyote|Wile E Coyote",
+    "Sylvester",
+    "Elmer Fudd",
+    "Yosemite Sam",
+    "Taz|Tasmanian Devil",
+    "Speedy Gonzales",
+    "Pepé Le Pew|Pepe Le Pew",
+    "Foghorn Leghorn",
+    "Lola Bunny"
+   ],
+   "rare": [
+    "Granny",
+    "Michigan J. Frog|Michigan J Frog",
+    "Gossamer",
+    "Hector the Bulldog|Hector",
+    "Sam Sheepdog",
+    "Ralph Wolf",
+    "Petunia Pig",
+    "Henery Hawk",
+    "Barnyard Dawg",
+    "Gremlin"
+   ],
+   "deepcut": [
+    "Beaky Buzzard",
+    "Hubie and Bertie",
+    "Claude Cat",
+    "Witch Hazel",
+    "Pete Puma",
+    "Cecil Turtle",
+    "Charlie Dog",
+    "Babbit and Catstello",
+    "Toro the Bull"
+   ],
+   "krillion": [
+    "Count Bloodcount"
+   ]
+  }
+ },
+ {
+  "id": "x-planets",
+  "category": "nature",
+  "text": "Name a planet or dwarf planet (candidates count)",
+  "tiers": {
+   "plankton": [
+    "Mars",
+    "Earth",
+    "Jupiter",
+    "Saturn",
+    "Venus"
+   ],
+   "tooclever": [
+    "Pluto"
+   ],
+   "schooler": [
+    "Mercury",
+    "Neptune",
+    "Uranus"
+   ],
+   "rare": [
+    "Ceres",
+    "Eris",
+    "Makemake",
+    "Haumea"
+   ],
+   "deepcut": [
+    "Gonggong",
+    "Quaoar",
+    "Sedna"
+   ],
+   "krillion": [
+    "Orcus"
+   ]
+  }
+ }
+]

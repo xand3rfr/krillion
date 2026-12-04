@@ -19,7 +19,7 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
         <details className="ds-howto">
           <summary>how to play</summary>
           <ul>
-            <li>{mode === "daily" ? "7 prompts a day. same for everyone." : mode === "pack" ? "7 themed prompts a dive. replay any dive." : "7 prompts a dive."}</li>
+            <li>{mode === "daily" ? "7 prompts a day. same for everyone." : mode === "pack" ? "7 prompts a dive. new dives keep coming." : "7 prompts a dive."}</li>
             <li>25 seconds to name one thing.</li>
             <li>rare answers score big. obvious ones float.</li>
             <li>the pick that feels clever? the school thought of it too.</li>
@@ -28,7 +28,7 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
               {mode === "unlimited"
                 ? "dive as often as you like. no repeats until you've seen them all."
                 : mode === "pack"
-                  ? "packs don't touch your daily streak."
+                  ? "each dive plays once. packs don't touch your daily streak."
                   : "one dive per day. no second chances."}
             </li>
           </ul>
@@ -63,7 +63,7 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
         </div>
         <div className="ds-intro-meta" style={{ flexWrap: "wrap" }}>
           <span>
-            {mode === "unlimited" ? "unlimited ∞" : mode === "pack" ? `pack dive #${dayNumber}` : `dive #${dayNumber}`}
+            {mode === "unlimited" ? "unlimited ∞" : mode === "pack" && category !== undefined ? `endless dive #${dayNumber}` : mode === "pack" ? `pack dive #${dayNumber}` : `dive #${dayNumber}`}
             {streak !== undefined && <> · streak {streak}</>}
           </span>
           <div className="ds-intro-links">

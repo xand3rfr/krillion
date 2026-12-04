@@ -159,7 +159,11 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           </button>
         ) : mode === "pack" && set.pack ? (
           set.dayNumber < set.pack.dives ? (
-            <Link href={`/packs/play?pack=${set.pack.id}&dive=${set.dayNumber + 1}`} prefetch={false} className="keep-diving">
+            <Link
+              href={set.pack.id.startsWith("endless-") ? "/unlimited/classic" : `/packs/play?pack=${set.pack.id}&dive=${set.dayNumber + 1}`}
+              prefetch={false}
+              className="keep-diving"
+            >
               NEXT DIVE #{set.dayNumber + 1} ▼
             </Link>
           ) : (

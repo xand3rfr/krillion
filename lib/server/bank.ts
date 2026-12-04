@@ -7,6 +7,7 @@ import geography2 from "../../data/prompts/geography-2.json";
 import everyday2 from "../../data/prompts/everyday-2.json";
 import popculture2 from "../../data/prompts/popculture-2.json";
 import nature2 from "../../data/prompts/nature-2.json";
+import extra from "../../data/prompts/extra.json";
 import sportsPack from "../../data/packs/sports.json";
 import type { CategoryId } from "../game/categories";
 import { ROUNDS_PER_DAY, isTierId, type TierId } from "../game/tiers";
@@ -14,6 +15,18 @@ import { editDistance, looseKey, normalize, typoBudget } from "./match";
 
 type RawAnswer = { a: string; t: string; alias?: string[] };
 type RawPrompt = { id: string; text: string; answers: RawAnswer[] };
+/** Compact form: answers listed per tier, aliases joined with "|". */
+type CompactPrompt = { id: string; text: string; category: string; tiers: Record<string, string[]> };
+
+function expand(c: CompactPrompt): RawPrompt {
+  const answers: RawAnswer[] = [];
+  for (const [t, list] of Object.entries(c.tiers))
+    for (const entry of list) {
+      const [a, ...alias] = entry.split("|");
+      answers.push({ a, t, alias });
+    }
+  return { id: c.id, text: c.text, answers };
+}
 
 export type BankAnswer = { answer: string; tier: TierId };
 export type BankPrompt = {
@@ -59,6 +72,7 @@ const SOURCES: [BankPrompt["category"], unknown][] = [
   ["everyday", everyday2],
   ["popculture", popculture2],
   ["nature", nature2],
+  ...(extra as CompactPrompt[]).map((c) => [c.category as BankPrompt["category"], [expand(c)]] as [BankPrompt["category"], unknown]),
 ];
 
 const ALL: BankPrompt[] = [];
@@ -85,13 +99,26 @@ const PACK_PROMPTS: Record<string, BankPrompt[]> = {
 
 const BY_ID = new Map([...ALL, ...Object.values(PACK_PROMPTS).flat()].map((p) => [p.id, p]));
 
+// The Endless Dive: every bank prompt (or one category's) in a fixed seeded order,
+// cut into numbered games of 7. Played like a pack: each game once.
+function endlessPrompts(pack: string): BankPrompt[] | null {
+  const m = /^endless-(mixed|geography|everyday|popculture|nature)$/.exec(pack);
+  if (!m) return null;
+  const pool = ALL.filter((p) => m[1] === "mixed" || p.category === m[1]);
+  return shuffled(pool, 0x656e646c);
+}
+
+function packPrompts(pack: string): BankPrompt[] {
+  return PACK_PROMPTS[pack] ?? endlessPrompts(pack) ?? [];
+}
+
 export function packDiveCount(pack: string): number {
-  return Math.floor((PACK_PROMPTS[pack]?.length ?? 0) / ROUNDS_PER_DAY);
+  return Math.floor(packPrompts(pack).length / ROUNDS_PER_DAY);
 }
 
 export function packDivePrompts(pack: string, dive: number): BankPrompt[] | null {
   if (dive < 1 || dive > packDiveCount(pack)) return null;
-  return PACK_PROMPTS[pack].slice((dive - 1) * ROUNDS_PER_DAY, dive * ROUNDS_PER_DAY);
+  return packPrompts(pack).slice((dive - 1) * ROUNDS_PER_DAY, dive * ROUNDS_PER_DAY);
 }
 
 export function promptById(id: string) {

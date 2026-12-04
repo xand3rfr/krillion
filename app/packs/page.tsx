@@ -62,7 +62,7 @@ export default function Packs() {
                 ))}
               </ul>
               <Link href={`/packs/play?pack=${p.id}&dive=${next}`} prefetch={false} className="pack-cta">
-                {done === p.dives ? "REPLAY GAME #1 →" : `TAKE THE FIELD · GAME #${next} →`}
+                {done === p.dives ? "ALL GAMES PLAYED · SEE RESULTS →" : `TAKE THE FIELD · GAME #${next} →`}
               </Link>
               </div>
             </section>
