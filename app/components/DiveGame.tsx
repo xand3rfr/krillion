@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { DescentEngine, Plunge, Restored } from "@/lib/client/engine";
 import { sfx } from "@/lib/client/audio";
+import { getPrefs } from "@/lib/client/prefs";
 import {
   clearGame,
   getPlayerId,
@@ -253,7 +254,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
             token: set.token,
             promptId: prompt.id,
             answer,
-            previewCorrection: !final,
+            previewCorrection: !final && getPrefs().answerCorrections,
             playerId: playerId.current,
             runId: g.runId,
           }),
@@ -295,6 +296,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
           if ("checkSpelling" in data) setRejected("Check your spelling.");
           else {
             setRejected("rejectionReason" in data && data.rejectionReason ? `${data.rejectionReason} Try again.` : `"${answer}": no echo. try again`);
+            if (getPrefs().clearRejected) setInput("");
           }
           inputRef.current?.focus();
           setRejectKey((k) => k + 1);

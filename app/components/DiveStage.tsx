@@ -2,6 +2,8 @@
 
 import { forwardRef, useEffect, useImperativeHandle, useRef, type ReactNode } from "react";
 import { createDescentEngine, type DescentEngine, type EngineOptions } from "@/lib/client/engine";
+import { OPEN_SETTINGS, OPEN_WARDROBE } from "@/lib/client/prefs";
+import { ICONS } from "./SiteMenu";
 
 type Props = {
   phase: string;
@@ -46,6 +48,12 @@ const DiveStage = forwardRef<DescentEngine | null, Props>(function DiveStage(
   return (
     <div className="ds-root" data-phase={phase} data-world="ocean">
       <div ref={host} style={{ position: "absolute", inset: 0 }} />
+      <button type="button" className="ds-side-btn gear" aria-label="Open settings" onClick={() => dispatchEvent(new Event(OPEN_SETTINGS))}>
+        {ICONS.settings}
+      </button>
+      <button type="button" className="ds-side-btn shirt" aria-label="Open wardrobe" onClick={() => dispatchEvent(new Event(OPEN_WARDROBE))}>
+        {ICONS.wardrobe}
+      </button>
       {children}
     </div>
   );

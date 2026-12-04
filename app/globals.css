@@ -25,6 +25,23 @@
   --ds-ease-io: cubic-bezier(0.65, 0, 0.35, 1);
 }
 
+:root.colorblind {
+  --color-drift: #dbe5f5;
+  --tier-plankton: #d7e1f2;
+  --tier-tooclever: #ffb35c;
+  --tier-schooler: #7deaff;
+  --tier-rare: #ff7bac;
+  --tier-deepcut: #bfa7ff;
+  --tier-krillion: #ffe08a;
+  --tier-miss: #a3b6d6;
+  --hairline: #c6d5ec80;
+}
+:root.colorblind .ds-crt { opacity: 0.15; }
+:root.colorblind .ds-vignette { opacity: 0.1 !important; }
+:root.colorblind :is(.ds-subline, .ds-amb, .ds-card .hint, .ds-landed .tsub, .ds-pod .label, .ds-prompt-count, .ds-preview-pill, .ds-intro-meta, .ds-intro-meta a, .ds-howto summary, .ds-howto ul, .ds-mute) {
+  color: var(--color-drift);
+}
+
 html {
   background-color: #050a14;
   background-image: linear-gradient(#0d1e38 0%, #0a1729 21%, #0c1a2f 25%, #071223 33%, #050c18 55%, #030710 78%, #020409 100%);

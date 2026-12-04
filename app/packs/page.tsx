@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { loadHistory } from "@/lib/client/storage";
 import { packGameKey, type PackInfo } from "@/lib/game/packs";
 import SiteMenu from "../components/SiteMenu";
-import TierIcon from "../components/TierIcon";
+import PackArt from "../components/PackArt";
 
 type Pack = PackInfo & { dives: number };
 
@@ -30,8 +30,7 @@ export default function Packs() {
       <SiteMenu />
       <div className="page-inner">
         <p className="ds-done-krill">KRILLION</p>
-        <h1 className="page-title">Themed packs</h1>
-        <p className="page-sub">Fixed sets of seven prompts on one theme. Replay any dive; packs don&apos;t touch your daily streak.</p>
+        <p className="page-kicker">THEMED PACKS · DIVES WITH A THEME</p>
         {error && <p className="page-sub">The packs are lost at sea. Try again in a moment.</p>}
         {!packs && !error && <p className="ds-boot-label">surfacing the packs…</p>}
         {packs?.map((p) => {
@@ -39,16 +38,18 @@ export default function Packs() {
           const next = played.findIndex((s) => s === undefined) + 1 || 1;
           const done = played.filter((s) => s !== undefined).length;
           return (
-            <section key={p.id} className="pack-card ds-px">
-              <div className="pack-head">
-                <TierIcon tier="schooler" size={34} />
-                <div>
-                  <h2>{p.title.toUpperCase()}</h2>
-                  <p>{p.blurb}</p>
-                </div>
+            <section key={p.id} className="pack-card">
+              <div className="pack-hero">
+                <PackArt pack={p.id} />
+                <span className="pack-badge">KICK-OFF</span>
               </div>
+              <div className="pack-body">
+              <h2>{p.title.toUpperCase()}</h2>
+              <p className="pack-meta">
+                {p.dives} games · {p.blurb.toLowerCase()}
+              </p>
               <p className="pack-progress">
-                {done} of {p.dives} dives charted
+                {done} of {p.dives} games played
               </p>
               <ul className="pack-dives">
                 {played.map((s, i) => (
@@ -60,12 +61,14 @@ export default function Packs() {
                   </li>
                 ))}
               </ul>
-              <Link href={`/packs/play?pack=${p.id}&dive=${next}`} prefetch={false} className="keep-diving">
-                {done === p.dives ? "REPLAY DIVE #1" : `DIVE #${next} ▼`}
+              <Link href={`/packs/play?pack=${p.id}&dive=${next}`} prefetch={false} className="pack-cta">
+                {done === p.dives ? "REPLAY GAME #1 →" : `TAKE THE FIELD · GAME #${next} →`}
               </Link>
+              </div>
             </section>
           );
         })}
+        <p className="pack-more">MORE PACKS ARE BEING CHARTED…</p>
         <p className="page-links">
           <Link href="/" className="btn-quiet">
             DAILY DIVE

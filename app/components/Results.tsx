@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { getPrefs } from "@/lib/client/prefs";
 import { getPlayerId, setReveal, type HistoryEntry, type Stats } from "@/lib/client/storage";
 import { buildArchiveShareText, buildPackShareText, buildShareText, buildUnlimitedShareText, withShareLink } from "@/lib/game/share";
 import { SCORE_BANDS, TIERS, TIER_IDS, bandFor, type TierId } from "@/lib/game/tiers";
@@ -92,7 +93,7 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
           : mode === "pack"
             ? `/packs/play?pack=${set.pack?.id}&dive=${set.dayNumber}`
             : "";
-    return withShareLink(text, location.origin, path);
+    return getPrefs().shareLink ? withShareLink(text, location.origin, path) : text;
   };
   const copy = async () => {
     try {

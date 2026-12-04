@@ -35,8 +35,8 @@ export default function Archive() {
       <SiteMenu />
       <div className="page-inner">
         <p className="ds-done-krill">KRILLION</p>
-        <h1 className="page-title">The archive ⟲</h1>
-        <p className="page-sub">Every past daily dive. Archive dives don&apos;t touch your streak.</p>
+        <p className="page-kicker">THE ARCHIVE · EVERY DIVE THAT&apos;S AIRED</p>
+        <p className="page-sub archive-sub">Replay any past daily. Archive dives don&apos;t touch your streak.</p>
         {list === null ? (
           <p className="ds-boot-label">surfacing the logbook…</p>
         ) : list.length === 0 ? (

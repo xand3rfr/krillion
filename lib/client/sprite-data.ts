@@ -193,6 +193,26 @@ const GOLD: Palette = { o: "#5c3f05", D: "#c2901f", P: "#ffd166", L: "#ffe08a", 
 
 export const SHEETS: Record<string, Sheet> = {
   krill: { grid: KRILL, palette: PINK },
+  "evil-krill": {
+    grid: KRILL,
+    palette: { o: "#2a2f3a", D: "#a9b2bf", P: "#e8ecf0", L: "#f7f9fb", H: "#ffffff", E: "#ff303b", W: "#2a2f3a", R: "#ff303b" },
+  },
+  hackmanite: {
+    grid: KRILL,
+    palette: { o: "#3e5f6a", D: "#9fc7c4", P: "#dfefee", L: "#f4fbfb", H: "#ffffff", E: "#8a4fff", W: "#ffffff", R: "#b9a3ff" },
+  },
+  "fossil-krill": {
+    grid: KRILL,
+    palette: { o: "#4a3a22", D: "#a88a5c", P: "#e8cfa4", L: "#f6e6c8", H: "#fffaf0", E: "#1a140a", W: "#f6e6c8", R: "#a88a5c" },
+  },
+  "mantis-shrimp": {
+    grid: KRILL,
+    palette: { o: "#3a1a0a", D: "#3b3f46", P: "#ed9359", L: "#f7b685", H: "#ffe2c8", E: "#050a14", W: "#4de3c8", R: "#2fd1b8" },
+  },
+  leviathan: {
+    grid: KRILL,
+    palette: { o: "#0a2f2b", D: "#1d7a72", P: "#2fb5a5", L: "#6fe0cf", H: "#c8fff4", E: "#0a2f2b", W: "#b4f542", R: "#b4f542" },
+  },
   "krill-gold": { grid: KRILL, palette: GOLD },
   krillion: { grid: KRILL, palette: GOLD },
   plankton: {

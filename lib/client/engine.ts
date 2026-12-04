@@ -3,7 +3,9 @@
 // methods returned by createDescentEngine.
 
 import { TIERS, TIER_IDS, type TierId } from "@/lib/game/tiers";
+import { character } from "@/lib/game/characters";
 import { sfx } from "./audio";
+import { getPrefs, subscribePrefs } from "./prefs";
 import { makeBand, makeFloor, makeSky } from "./scenery";
 import { sprite } from "./sprites";
 
@@ -163,7 +165,28 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
   const floor = q<HTMLCanvasElement>(".ds-floor");
   const muteBtn = q<HTMLButtonElement>(".ds-mute");
 
-  mascotImg.src = sprite("krill");
+  let buddy = character(getPrefs().character);
+  let lowPower = getPrefs().lowPower;
+  const hexA = (hex: string, a: number) => {
+    const n = parseInt(hex.slice(1, 7), 16);
+    return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+  };
+  function dressMascot() {
+    mascotImg.src = sprite(buddy.sprite, gold);
+    mascot.style.setProperty("--dsm-color", buddy.color);
+    mascot.style.setProperty("--dsm-glow", hexA(buddy.color, 0.7));
+    mascot.style.setProperty("--dsm-shadow", hexA(buddy.color, 0.45));
+    blub.textContent = buddy.blub;
+  }
+  const unsubPrefs = subscribePrefs(() => {
+    const p = getPrefs();
+    lowPower = p.lowPower;
+    needsResize = true;
+    if (p.character !== buddy.id) {
+      buddy = character(p.character);
+      dressMascot();
+    }
+  });
 
   // ---------- surface title ----------
   const title = q<HTMLDivElement>(".ds-title");
@@ -248,7 +271,7 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
     sea.imageSmoothingEnabled = false;
     fore.imageSmoothingEnabled = false;
     buildBackdrops();
-    const area = Math.min((W * H) / 304500, 2.4);
+    const area = Math.min((W * H) / 304500, 2.4) * (lowPower ? 0.4 : 1);
     const back = Math.round(70 * area);
     const front = Math.round(26 * area);
     motes.length = Math.min(motes.length, back);
@@ -445,7 +468,7 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
   }
   function setGold(on: boolean, quiet = true) {
     gold = on;
-    mascotImg.src = sprite(on ? "krill-gold" : "krill");
+    mascotImg.src = sprite(buddy.sprite, on);
     mascot.classList.toggle("gold", on);
     if (on && !quiet) {
       mascot.classList.remove("gilding");
@@ -465,12 +488,12 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
   }
   const onPoke = () => {
     audio.play("blub");
-    pose("roll", 950);
+    pose(buddy.poke, buddy.pokeMs);
     blub.classList.remove("show");
     void blub.offsetWidth;
     blub.classList.add("show");
     for (let i = 0; i < 6; i++) bubble(mascotX + rand(-16, 26), mascotY - 16, 1 + Math.random() * 3);
-    burst(mascotX, mascotY, gold ? "#ffd166" : "#ff5d8f", 10, 0.5);
+    burst(mascotX, mascotY, gold ? "#ffd166" : buddy.color, 10, 0.5);
   };
   mascot.addEventListener("click", onPoke);
 
@@ -504,7 +527,7 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
     }
   }
   const onPointer = (ev: PointerEvent) => {
-    if (reducedMotion || cam <= 550 || sparks.length >= 250) return;
+    if (reducedMotion || lowPower || cam <= 550 || sparks.length >= 250) return;
     const rect = host.getBoundingClientRect();
     sparks.push({ x: ev.clientX - rect.left + rand(-6, 6), d: depthAt(ev.clientY - rect.top) + rand(-4, 4), vx: rand(-14, 14), vd: rand(-10, 10) / 2, r: 1.6, life: 0.9, t: 0, color: "#4de3ff" });
   };
@@ -584,6 +607,27 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
       drawBand(bands.top, 40, 470, 0.45);
       drawBand(bands.mid, 480, 2620, 0.5);
       drawBand(bands.trench, 2950, 7060, 0.55);
+    }
+
+    // shafts of sunlight fanning down from the surface
+    const rayTop = screenY(0);
+    const rayBottom = screenY(380);
+    if (rayBottom > 0 && rayTop < H) {
+      for (let i = 0; i < 6; i++) {
+        const x = ((i + 0.5) / 6) * W + Math.sin(time * 0.25 + i * 1.7) * 30;
+        const a = (0.05 + 0.03 * Math.sin(time * 0.6 + i)) * (lowPower ? 0.6 : 1);
+        const g2 = sea.createLinearGradient(0, rayTop, 0, rayBottom);
+        g2.addColorStop(0, `rgba(190,235,255,${a})`);
+        g2.addColorStop(1, "rgba(190,235,255,0)");
+        sea.fillStyle = g2;
+        sea.beginPath();
+        sea.moveTo(x - 14, rayTop);
+        sea.lineTo(x + 14, rayTop);
+        sea.lineTo(x + 70 + i * 6, rayBottom);
+        sea.lineTo(x - 20 + i * 6, rayBottom);
+        sea.closePath();
+        sea.fill();
+      }
     }
 
     const surf = screenY(0);
@@ -953,6 +997,7 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
   }
 
   resize();
+  dressMascot();
   jumpTo(-45);
   syncHud();
   raf = requestAnimationFrame(frame);
@@ -1373,6 +1418,7 @@ export function createDescentEngine(host: HTMLElement, opts: EngineOptions = {})
       mascot.removeEventListener("click", onPoke);
       muteBtn.removeEventListener("click", onMute);
       unsubMute();
+      unsubPrefs();
       timers.forEach((t) => {
         clearTimeout(t);
         clearInterval(t);

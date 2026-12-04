@@ -135,6 +135,33 @@ function kelp(ctx: CanvasRenderingContext2D, x: number, h: number, r: () => numb
   }
 }
 
+/** Branching pixel coral growing upward from (x, y). */
+function coral(ctx: CanvasRenderingContext2D, x: number, y: number, size: number, col: string, tip: string, r: () => number) {
+  const branch = (bx: number, by: number, len: number, dir: number, depth: number) => {
+    let cx = bx;
+    let cy = by;
+    for (let i = 0; i < len; i++) {
+      cy -= PX;
+      if (r() < 0.35) cx += dir * PX;
+      ctx.fillStyle = i === len - 1 ? tip : col;
+      ctx.fillRect(Math.round(cx / PX) * PX, Math.round(cy / PX) * PX, PX * (depth === 0 ? 2 : 1), PX);
+      if (depth < 2 && i > 1 && r() < 0.22) branch(cx, cy, Math.max(2, len - i - 1), r() < 0.5 ? -1 : 1, depth + 1);
+    }
+  };
+  for (let k = 0; k < 3; k++) branch(x + (k - 1) * PX * 2, y, size, k - 1 || (r() < 0.5 ? -1 : 1), 0);
+}
+
+/** Round sponge / brain coral mound. */
+function mound(ctx: CanvasRenderingContext2D, x: number, y: number, rad: number, col: string, spot: string) {
+  for (let yy = 0; yy < rad; yy += PX) {
+    const half = Math.sqrt(rad * rad - yy * yy);
+    ctx.fillStyle = col;
+    ctx.fillRect(Math.round((x - half) / PX) * PX, Math.round((y - yy) / PX) * PX, Math.round((half * 2) / PX) * PX, PX);
+    ctx.fillStyle = spot;
+    if ((yy / PX) % 2 === 1) ctx.fillRect(Math.round((x - half / 2) / PX) * PX, Math.round((y - yy) / PX) * PX, PX, PX);
+  }
+}
+
 function rockWall(ctx: CanvasRenderingContext2D, w: number, h: number, side: 1 | -1, r: () => number, col: string, reach: number) {
   ctx.fillStyle = col;
   const p1 = r() * 6;
@@ -163,6 +190,12 @@ export function makeBand(kind: "top" | "mid" | "trench", w: number) {
   } else if (kind === "mid") {
     rockWall(ctx, w, h, 1, r, col, w * 0.14);
     rockWall(ctx, w, h, -1, r, col, w * 0.14);
+    // dim coral clinging to the walls
+    for (let i = 0; i < 4; i++) {
+      const left = i % 2 === 0;
+      const x = left ? w * (0.06 + r() * 0.06) : w * (0.88 - r() * 0.06);
+      coral(ctx, x, (i + 0.5) * (h / 4), 6 + Math.floor(r() * 5), "rgba(80,30,60,0.9)", "rgba(150,60,100,0.9)", r);
+    }
     for (let i = 0; i < 3; i++) kelp(ctx, r() * w * 0.12, h, r, "rgba(8,18,34,0.9)");
     for (let i = 0; i < 3; i++) kelp(ctx, w - r() * w * 0.12, h, r, "rgba(8,18,34,0.9)");
   } else {
@@ -205,5 +238,26 @@ export function makeFloor(w: number) {
     }
   }
   for (let i = 0; i < Math.round(w / 90); i++) kelp(ctx, r() * w, 260, r, "rgba(10,22,40,0.9)");
+  // deep-sea coral and sponges along the seabed
+  for (let i = 0; i < Math.round(w / 70); i++) {
+    const x = r() * w;
+    const y = 262 + Math.sin(x / 90) * 18;
+    if (r() < 0.55) coral(ctx, x, y, 5 + Math.floor(r() * 6), "#3a1830", ["#ff5d8f", "#9d7bff", "#ff9f43"][i % 3], r);
+    else mound(ctx, x, y, 10 + r() * 10, "#16304a", "#2a5a78");
+  }
+  // a hydrothermal vent with a warm glow
+  const vx = w * 0.7;
+  const glow = ctx.createRadialGradient(vx, 200, 4, vx, 200, 120);
+  glow.addColorStop(0, "rgba(255,140,80,0.35)");
+  glow.addColorStop(1, "rgba(255,140,80,0)");
+  ctx.fillStyle = glow;
+  ctx.fillRect(vx - 120, 80, 240, 240);
+  ctx.fillStyle = "#0a1424";
+  for (let yy = 0; yy < 70; yy += PX) {
+    const half = 6 + (yy / 70) * 14;
+    ctx.fillRect(Math.round((vx - half) / PX) * PX, 262 - yy, Math.round((half * 2) / PX) * PX, PX);
+  }
+  ctx.fillStyle = "#ff9f43";
+  ctx.fillRect(Math.round(vx / PX) * PX - PX, 262 - 72, PX * 2, PX);
   return c;
 }
