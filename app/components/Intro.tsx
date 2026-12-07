@@ -84,6 +84,9 @@ export default function Intro({ mode, dayNumber, streak, category, onCategory, o
                 <Link href="/packs" prefetch={false}>
                   THEMED PACKS
                 </Link>
+                <Link href="/room" prefetch={false}>
+                  MULTIPLAYER
+                </Link>
               </>
             )}
             {mode !== "unlimited" && (

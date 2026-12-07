@@ -64,3 +64,7 @@ Add an entry to any file in `data/prompts/`:
 ```
 
 Each prompt needs exactly one `krillion` answer. New files must also be imported in `lib/server/bank.ts`. Adding prompts reshuffles the daily schedule (including archive dives). Tiers: `plankton`, `tooclever`, `schooler`, `rare`, `deepcut`, `krillion`.
+
+## Multiplayer
+
+`/room` runs head-to-head dives (2–8 players, same 7 prompts, live progress, best score wins). It needs a Cloudflare D1 database bound to the Pages project as `DB`; tables are created automatically. Locally: `npx wrangler pages dev out --d1 DB=krillion-rooms`.

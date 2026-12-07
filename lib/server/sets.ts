@@ -77,6 +77,14 @@ export async function resolvePrompt(
     return { prompt, scope: "unlimited", game: String(body.token).split(".")[1], round: `r${idx + 1}` };
   }
 
+  if (mode === "room") {
+    const t = await verify<{ kind: string; code: string; ids: string[] }>(body.token, secret);
+    const m = /^p([1-7])$/.exec(promptId);
+    const prompt = t && t.kind === "room" && m ? promptById(t.ids[Number(m[1]) - 1]) : undefined;
+    if (!t || !m || !prompt) return { status: 400, error: "bad room" };
+    return { prompt, scope: "room", game: `room:${t.code}`, round: `r${m[1]}` };
+  }
+
   if (mode === "pack") {
     const key = parsePackGameKey(body.date);
     const m = /^p([1-7])$/.exec(promptId);

@@ -21,6 +21,7 @@ export const ICONS: Record<string, ReactNode> = {
   archive: px([[5, 2, 6, 2], [3, 4, 2, 2], [11, 4, 2, 2], [1, 6, 2, 4], [13, 6, 2, 4], [3, 10, 2, 2], [11, 10, 2, 2], [5, 12, 6, 2], [1, 2, 2, 4], [3, 6, 2, 2], [7, 5, 2, 4], [9, 8, 2, 2]]),
   packs: px([[2, 2, 5, 5], [9, 2, 5, 5], [2, 9, 5, 5], [9, 9, 5, 5]]),
   settings: px([[6, 1, 4, 2], [6, 13, 4, 2], [1, 6, 2, 4], [13, 6, 2, 4], [3, 3, 10, 10], [2, 2, 2, 2], [12, 2, 2, 2], [2, 12, 2, 2], [12, 12, 2, 2]]),
+  room: px([[1, 3, 5, 5], [10, 3, 5, 5], [0, 9, 7, 6], [9, 9, 7, 6]]),
   faq: px([[4, 1, 8, 2], [2, 3, 2, 3], [12, 3, 2, 4], [9, 7, 3, 2], [7, 9, 2, 2], [7, 13, 2, 2]]),
   wardrobe: px([[1, 3, 4, 2], [11, 3, 4, 2], [0, 5, 4, 4], [12, 5, 4, 4], [4, 1, 3, 2], [9, 1, 3, 2], [4, 3, 8, 12]]),
 };
@@ -30,6 +31,7 @@ const TILES = [
   { href: "/unlimited/classic", label: "UNLIMITED", icon: "unlimited" },
   { href: "/archive", label: "ARCHIVE", icon: "archive" },
   { href: "/packs", label: "THEMED PACKS", icon: "packs" },
+  { href: "/room", label: "MULTIPLAYER", icon: "room" },
 ];
 
 export default function SiteMenu() {

@@ -47,7 +47,7 @@ export async function verify<T>(token: unknown, secret: string): Promise<T | nul
 
 export type Receipt = {
   v: 1;
-  scope: "daily" | "archive" | "unlimited" | "pack";
+  scope: "daily" | "archive" | "unlimited" | "pack" | "room";
   game: string;
   round: string;
   playerId: string;
@@ -62,7 +62,7 @@ export type SetToken = { v: 1; kind: "unlimited"; ids: string[]; issuedAt: numbe
 export type RevealToken = {
   v: 1;
   kind: "reveal";
-  scope: "daily" | "archive" | "unlimited" | "pack";
+  scope: "daily" | "archive" | "unlimited" | "pack" | "room";
   game: string;
   playerId: string;
 };

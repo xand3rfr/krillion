@@ -82,12 +82,12 @@ export type HistoryEntry = {
   reveal?: string;
 };
 
-export type HistoryMode = "daily" | "archive" | "pack";
+export type HistoryMode = "daily" | "archive" | "pack" | "room";
 type History = Record<HistoryMode, Record<string, HistoryEntry>>;
 
 export function loadHistory(): History {
   const h = read<History>(HISTORY_KEY);
-  return { daily: h?.daily ?? {}, archive: h?.archive ?? {}, pack: h?.pack ?? {} };
+  return { daily: h?.daily ?? {}, archive: h?.archive ?? {}, pack: h?.pack ?? {}, room: h?.room ?? {} };
 }
 
 export function recordFinished(mode: HistoryMode, date: string, entry: HistoryEntry) {

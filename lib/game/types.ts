@@ -1,6 +1,6 @@
 import type { TierId } from "./tiers";
 
-export type Mode = "daily" | "archive" | "unlimited" | "pack";
+export type Mode = "daily" | "archive" | "unlimited" | "pack" | "room";
 
 export type PublicPrompt = { id: string; text: string };
 

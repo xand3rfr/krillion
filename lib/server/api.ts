@@ -9,7 +9,9 @@ import { packDiveCount } from "./bank";
 import { dailySet, isError, packSet, resolvePrompt, unlimitedSet } from "./sets";
 import { sign, verify, type Receipt, type RevealToken } from "./sign";
 
-export type Env = { KRILLION_SECRET?: string };
+import type { D1 } from "./rooms";
+
+export type Env = { KRILLION_SECRET?: string; DB?: D1 };
 
 const json = (data: unknown, status = 200) =>
   Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
@@ -22,13 +24,13 @@ async function body(req: Request): Promise<Record<string, unknown> | null> {
 }
 
 /** Wraps a handler so a missing secret is a clear 500 instead of a crash. */
-export function handler(fn: (req: Request, secret: string, params: Record<string, string>) => Promise<Response>) {
+export function handler(fn: (req: Request, secret: string, params: Record<string, string>, env: Env) => Promise<Response>) {
   return async (ctx: { request: Request; env: Env; params?: Record<string, string | string[]> }) => {
     const secret = ctx.env.KRILLION_SECRET;
     if (!secret) return json({ error: "Server is missing KRILLION_SECRET." }, 500);
     const params: Record<string, string> = {};
     for (const [k, v] of Object.entries(ctx.params ?? {})) params[k] = Array.isArray(v) ? v.join("/") : v;
-    return fn(ctx.request, secret, params);
+    return fn(ctx.request, secret, params, ctx.env);
   };
 }
 
@@ -116,6 +118,7 @@ export async function complete(req: Request, secret: string) {
   if (mode === "unlimited" && typeof setToken === "string") game = setToken.split(".")[1];
   else if ((mode === "daily" || mode === "archive") && isValidDateString(date)) game = date;
   else if (mode === "pack" && parsePackGameKey(date)) game = date as string;
+  else if (mode === "room" && typeof date === "string" && /^room:[A-Z]{4}$/.test(date)) game = date;
   else return json({ error: "bad request" }, 400);
 
   const best = new Map<string, number>();

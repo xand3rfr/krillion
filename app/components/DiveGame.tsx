@@ -72,9 +72,19 @@ function resume(g: GameState, set: DiveSet, now: number): GameState {
   return out;
 }
 
-type Props = { mode: Mode; archiveDay?: number; packId?: string; packDive?: number };
+type Props = {
+  mode: Mode;
+  archiveDay?: number;
+  packId?: string;
+  packDive?: number;
+  /** room mode: the room's prompt set, already loaded by the lobby */
+  roomSet?: DiveSet;
+  /** drawn over the dive (e.g. the rivals panel) */
+  overlay?: React.ReactNode;
+  onResults?: (results: RoundResult[]) => void;
+};
 
-export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) {
+export default function DiveGame({ mode, archiveDay, packId, packDive, roomSet, overlay, onResults }: Props) {
   const [set, setSet] = useState<DiveSet | null>(null);
   const [game, setGameState] = useState<GameState | null>(null);
   const [history, setHistory] = useState<ReturnType<typeof loadHistory> | null>(null);
@@ -118,7 +128,10 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
         const hist = loadHistory();
         let s: DiveSet;
         let saved: GameState | null = null;
-        if (mode === "unlimited") {
+        if (mode === "room" && roomSet) {
+          s = roomSet;
+          saved = loadGame("room", s.date);
+        } else if (mode === "unlimited") {
           saved = loadGame("unlimited", "unlimited");
           if (saved?.set && saved.phase !== "done") s = saved.set;
           else {
@@ -190,9 +203,15 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
     return () => {
       cancelled = true;
     };
-  }, [mode, archiveDay, packId, packDive, reloadKey, setGame]);
+  }, [mode, archiveDay, packId, packDive, roomSet, reloadKey, setGame]);
 
   const phase = game?.phase;
+  const reported = useRef(-1);
+  useEffect(() => {
+    if (!game || !onResults || game.results.length === reported.current) return;
+    reported.current = game.results.length;
+    onResults(game.results);
+  }, [game, onResults]);
 
   // clock
   useEffect(() => {
@@ -496,6 +515,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
     return (
       <DiveStage key="done" ref={engine} phase="done" onReady={onEngineReady} opts={opts}>
         <SiteMenu />
+        {overlay}
         <div className="ds-done">
           <div className="ds-done-inner">
             <Results
@@ -527,6 +547,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive }: Props) 
   return (
     <DiveStage key="dive" ref={engine} phase={game.phase} onReady={onEngineReady} opts={opts}>
       <SiteMenu />
+      {overlay}
       {game.phase === "intro" && (
         <Intro
           mode={mode}

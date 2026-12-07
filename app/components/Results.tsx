@@ -108,7 +108,7 @@ export default function Results({ mode, set, entry, stats, onReplay }: Props) {
     } catch {}
   };
   const avg = stats.gamesPlayed ? Math.round(stats.totalScore / stats.gamesPlayed) : 0;
-  const heading = mode === "pack" ? `${set.pack?.title} pack · dive #${set.dayNumber}` : mode === "unlimited" ? `Unlimited #${set.dayNumber}` : mode === "archive" ? `Archive dive #${set.dayNumber}` : `Dive #${set.dayNumber} complete`;
+  const heading = mode === "room" ? `Room ${set.date.slice(5)} · dive complete` : mode === "pack" ? `${set.pack?.title} pack · dive #${set.dayNumber}` : mode === "unlimited" ? `Unlimited #${set.dayNumber}` : mode === "archive" ? `Archive dive #${set.dayNumber}` : `Dive #${set.dayNumber} complete`;
 
   return (
     <div className="results">
