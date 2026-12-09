@@ -5,7 +5,7 @@ import { setPref, usePrefs, type Prefs } from "@/lib/client/prefs";
 const ROWS: { key: Exclude<keyof Prefs, "character">; title: string; desc: string }[] = [
   { key: "lowPower", title: "LOW-POWER MODE", desc: "Fewer drifting particles and paused background loops. Easier on old phones." },
   { key: "colorblind", title: "COLORBLIND MODE", desc: "Brighter labels and tier colours that are easier to tell apart." },
-  { key: "answerCorrections", title: "ANSWER CORRECTIONS", desc: "Show a likely spelling fix before it scores. Off scores it straight away." },
+  { key: "autoCorrect", title: "AUTO-CORRECT", desc: "Fix typos and score them straight away. Off shows the fix first so you can confirm." },
   { key: "clearRejected", title: "CLEAR REJECTED ENTRIES", desc: "Empty the answer box when an answer bounces." },
   { key: "shareLink", title: "SHARE LINK", desc: "Add a link to the game under copied results." },
 ];

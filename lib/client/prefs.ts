@@ -5,7 +5,7 @@ export type Prefs = {
   character: string;
   lowPower: boolean;
   colorblind: boolean;
-  answerCorrections: boolean;
+  autoCorrect: boolean;
   clearRejected: boolean;
   shareLink: boolean;
 };
@@ -15,7 +15,7 @@ const DEFAULTS: Prefs = {
   character: "krill",
   lowPower: false,
   colorblind: false,
-  answerCorrections: true,
+  autoCorrect: true,
   clearRejected: false,
   shareLink: false,
 };

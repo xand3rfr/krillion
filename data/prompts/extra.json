@@ -721,5 +721,802 @@
     "Orcus"
    ]
   }
+ },
+ {
+  "id": "x-sandwiches",
+  "category": "everyday",
+  "text": "Name a type of sandwich",
+  "tiers": {
+   "plankton": [
+    "BLT",
+    "Grilled cheese",
+    "Peanut butter and jelly|PB&J",
+    "Club sandwich|Club",
+    "Ham and cheese"
+   ],
+   "tooclever": [
+    "Croque monsieur"
+   ],
+   "schooler": [
+    "Reuben",
+    "Cuban|Cubano",
+    "Philly cheesesteak|Cheesesteak",
+    "Panini",
+    "Sub|Submarine",
+    "Hoagie",
+    "Po' boy|Po boy",
+    "Tuna melt",
+    "Banh mi",
+    "Meatball sub",
+    "French dip",
+    "Egg salad sandwich",
+    "Gyro"
+   ],
+   "rare": [
+    "Muffuletta",
+    "Monte Cristo",
+    "Patty melt",
+    "Sloppy joe",
+    "Torta",
+    "Katsu sando",
+    "Chip butty",
+    "Bocadillo",
+    "Pastrami on rye|Pastrami",
+    "Lobster roll",
+    "Shawarma",
+    "Croque madame",
+    "Smørrebrød|Smorrebrod",
+    "Tea sandwich|Finger sandwich"
+   ],
+   "deepcut": [
+    "Francesinha",
+    "Chivito",
+    "Bauru",
+    "Zapiekanka",
+    "Mitraillette",
+    "Pambazo",
+    "Vada pav",
+    "Chacarero",
+    "Spiedie",
+    "Beef on weck",
+    "Hot brown",
+    "Horseshoe",
+    "Fluffernutter"
+   ],
+   "krillion": [
+    "Gatsby"
+   ]
+  }
+ },
+ {
+  "id": "x-kitchen-appliances",
+  "category": "everyday",
+  "text": "Name a kitchen appliance",
+  "tiers": {
+   "plankton": [
+    "Microwave",
+    "Toaster",
+    "Refrigerator|Fridge",
+    "Oven",
+    "Blender"
+   ],
+   "tooclever": [
+    "Air fryer"
+   ],
+   "schooler": [
+    "Dishwasher",
+    "Kettle",
+    "Coffee maker|Coffee machine",
+    "Stove",
+    "Freezer",
+    "Slow cooker|Crockpot",
+    "Food processor",
+    "Mixer|Stand mixer",
+    "Rice cooker",
+    "Toaster oven",
+    "Instant Pot|Pressure cooker"
+   ],
+   "rare": [
+    "Waffle iron|Waffle maker",
+    "Juicer",
+    "Bread maker|Breadmaker",
+    "Espresso machine",
+    "Deep fryer",
+    "Ice cream maker",
+    "Hand mixer",
+    "Range hood",
+    "Garbage disposal",
+    "Sandwich maker",
+    "Dehydrator",
+    "Immersion blender|Stick blender",
+    "Griddle"
+   ],
+   "deepcut": [
+    "Soda maker|SodaStream",
+    "Yogurt maker",
+    "Popcorn maker",
+    "Egg cooker",
+    "Milk frother",
+    "Salamander",
+    "Warming drawer",
+    "Trash compactor",
+    "Chest freezer",
+    "Panini press",
+    "Wine cooler"
+   ],
+   "krillion": [
+    "Sous vide|Sous vide circulator|Immersion circulator"
+   ]
+  }
+ },
+ {
+  "id": "x-greek-gods",
+  "category": "popculture",
+  "text": "Name a god or goddess from Greek mythology",
+  "tiers": {
+   "plankton": [
+    "Zeus",
+    "Poseidon",
+    "Hades",
+    "Athena",
+    "Aphrodite"
+   ],
+   "tooclever": [
+    "Nyx"
+   ],
+   "schooler": [
+    "Apollo",
+    "Ares",
+    "Hera",
+    "Hermes",
+    "Artemis",
+    "Dionysus",
+    "Hephaestus",
+    "Demeter",
+    "Persephone",
+    "Eros",
+    "Gaia"
+   ],
+   "rare": [
+    "Hestia",
+    "Nike",
+    "Pan",
+    "Hecate",
+    "Kronos|Cronus",
+    "Rhea",
+    "Helios",
+    "Selene",
+    "Eos",
+    "Uranus|Ouranos",
+    "Tyche",
+    "Nemesis",
+    "Iris",
+    "Thanatos",
+    "Hypnos",
+    "Morpheus"
+   ],
+   "deepcut": [
+    "Hebe",
+    "Eileithyia",
+    "Asclepius",
+    "Themis",
+    "Mnemosyne",
+    "Tethys",
+    "Oceanus",
+    "Hyperion",
+    "Phoebe",
+    "Theia",
+    "Erebus",
+    "Chaos",
+    "Pontus",
+    "Boreas",
+    "Zephyrus",
+    "Priapus",
+    "Eris",
+    "Metis"
+   ],
+   "krillion": [
+    "Harpocrates"
+   ]
+  }
+ },
+ {
+  "id": "x-us-presidents",
+  "category": "popculture",
+  "text": "Name a US president",
+  "tiers": {
+   "plankton": [
+    "George Washington|Washington",
+    "Abraham Lincoln|Lincoln",
+    "Donald Trump|Trump",
+    "Barack Obama|Obama",
+    "Joe Biden|Biden"
+   ],
+   "tooclever": [
+    "Millard Fillmore|Fillmore"
+   ],
+   "schooler": [
+    "John F. Kennedy|JFK|Kennedy",
+    "Ronald Reagan|Reagan",
+    "Thomas Jefferson|Jefferson",
+    "Franklin D. Roosevelt|FDR",
+    "Theodore Roosevelt|Teddy Roosevelt",
+    "Bill Clinton|Clinton",
+    "George W. Bush",
+    "George H. W. Bush",
+    "Richard Nixon|Nixon",
+    "Jimmy Carter|Carter"
+   ],
+   "rare": [
+    "John Adams",
+    "Andrew Jackson|Jackson",
+    "James Madison|Madison",
+    "James Monroe|Monroe",
+    "Ulysses S. Grant|Grant",
+    "Dwight D. Eisenhower|Eisenhower|Ike",
+    "Harry S. Truman|Truman",
+    "Lyndon B. Johnson|LBJ",
+    "Gerald Ford|Ford",
+    "Woodrow Wilson|Wilson",
+    "John Quincy Adams"
+   ],
+   "deepcut": [
+    "Martin Van Buren|Van Buren",
+    "William Henry Harrison",
+    "John Tyler|Tyler",
+    "James K. Polk|Polk",
+    "Zachary Taylor",
+    "Franklin Pierce|Pierce",
+    "James Buchanan|Buchanan",
+    "Andrew Johnson",
+    "Rutherford B. Hayes|Hayes",
+    "James A. Garfield|Garfield",
+    "Grover Cleveland|Cleveland",
+    "Benjamin Harrison",
+    "William McKinley|McKinley",
+    "William Howard Taft|Taft",
+    "Warren G. Harding|Harding",
+    "Calvin Coolidge|Coolidge",
+    "Herbert Hoover|Hoover"
+   ],
+   "krillion": [
+    "Chester A. Arthur|Chester Arthur"
+   ]
+  }
+ },
+ {
+  "id": "x-african-capitals",
+  "category": "geography",
+  "text": "Name a capital city in Africa",
+  "tiers": {
+   "plankton": [
+    "Cairo",
+    "Nairobi",
+    "Pretoria",
+    "Abuja",
+    "Addis Ababa"
+   ],
+   "tooclever": [
+    "Timbuktu"
+   ],
+   "schooler": [
+    "Lagos",
+    "Cape Town",
+    "Accra",
+    "Kinshasa",
+    "Dakar",
+    "Rabat",
+    "Algiers",
+    "Tunis",
+    "Tripoli",
+    "Khartoum",
+    "Kampala",
+    "Luanda"
+   ],
+   "rare": [
+    "Harare",
+    "Lusaka",
+    "Dodoma",
+    "Kigali",
+    "Maputo",
+    "Antananarivo",
+    "Windhoek",
+    "Gaborone",
+    "Bamako",
+    "Niamey",
+    "Mogadishu",
+    "Asmara",
+    "Djibouti",
+    "Lilongwe",
+    "Yaoundé|Yaounde",
+    "Abidjan",
+    "Yamoussoukro",
+    "Freetown",
+    "Monrovia",
+    "Conakry"
+   ],
+   "deepcut": [
+    "Ouagadougou",
+    "Bangui",
+    "N'Djamena|Ndjamena",
+    "Libreville",
+    "Malabo",
+    "Brazzaville",
+    "Bujumbura",
+    "Gitega",
+    "Juba",
+    "Nouakchott",
+    "Banjul",
+    "Bissau",
+    "Porto-Novo",
+    "Lomé|Lome",
+    "Maseru",
+    "Mbabane",
+    "Lobamba",
+    "Moroni",
+    "Victoria",
+    "Port Louis",
+    "Praia",
+    "São Tomé|Sao Tome"
+   ],
+   "krillion": [
+    "Mamoudzou"
+   ]
+  }
+ },
+ {
+  "id": "x-caribbean-islands",
+  "category": "geography",
+  "text": "Name an island in the Caribbean",
+  "tiers": {
+   "plankton": [
+    "Jamaica",
+    "Cuba",
+    "Puerto Rico",
+    "Bahamas",
+    "Barbados"
+   ],
+   "tooclever": [
+    "Aruba"
+   ],
+   "schooler": [
+    "Hispaniola",
+    "Trinidad",
+    "Tobago",
+    "Saint Lucia|St Lucia",
+    "Curaçao|Curacao",
+    "Antigua",
+    "Grenada",
+    "Bermuda",
+    "Martinique",
+    "Guadeloupe",
+    "Saint Martin|Sint Maarten|St Martin"
+   ],
+   "rare": [
+    "Dominica",
+    "Bonaire",
+    "Barbuda",
+    "Montserrat",
+    "Anguilla",
+    "Saint Kitts|St Kitts",
+    "Nevis",
+    "Saint Vincent|St Vincent",
+    "Saint Barthélemy|St Barts|St Barths",
+    "Grand Cayman",
+    "Turks and Caicos",
+    "Virgin Gorda",
+    "Tortola",
+    "Saint Thomas|St Thomas",
+    "Saint Croix|St Croix",
+    "Saint John|St John"
+   ],
+   "deepcut": [
+    "Saba",
+    "Sint Eustatius|Statia",
+    "Bequia",
+    "Mustique",
+    "Carriacou",
+    "Cayman Brac",
+    "Little Cayman",
+    "Isla de la Juventud",
+    "Vieques",
+    "Culebra",
+    "Margarita",
+    "Marie-Galante",
+    "Jost Van Dyke",
+    "Anegada",
+    "Andros",
+    "Eleuthera",
+    "Exuma"
+   ],
+   "krillion": [
+    "Redonda"
+   ]
+  }
+ },
+ {
+  "id": "x-garden-birds",
+  "category": "nature",
+  "text": "Name a bird you might see in a garden",
+  "tiers": {
+   "plankton": [
+    "Robin",
+    "Sparrow",
+    "Blue jay",
+    "Pigeon",
+    "Crow"
+   ],
+   "tooclever": [
+    "Hummingbird"
+   ],
+   "schooler": [
+    "Cardinal",
+    "Blackbird",
+    "Starling",
+    "Wren",
+    "Finch",
+    "Blue tit",
+    "Great tit",
+    "Magpie",
+    "Dove",
+    "Woodpecker",
+    "Goldfinch",
+    "Chickadee"
+   ],
+   "rare": [
+    "Nuthatch",
+    "Thrush",
+    "Song thrush",
+    "Chaffinch",
+    "Greenfinch",
+    "Dunnock",
+    "Jackdaw",
+    "Mockingbird",
+    "Catbird",
+    "Junco",
+    "Titmouse",
+    "Bullfinch",
+    "Collared dove",
+    "Wood pigeon",
+    "House finch",
+    "Mourning dove"
+   ],
+   "deepcut": [
+    "Goldcrest",
+    "Long-tailed tit",
+    "Coal tit",
+    "Siskin",
+    "Brambling",
+    "Redpoll",
+    "Treecreeper",
+    "Grackle",
+    "Towhee",
+    "Phoebe",
+    "Waxwing",
+    "Fieldfare",
+    "Redwing",
+    "Pied wagtail"
+   ],
+   "krillion": [
+    "Firecrest"
+   ]
+  }
+ },
+ {
+  "id": "x-body-muscles",
+  "category": "nature",
+  "text": "Name a muscle in the human body",
+  "tiers": {
+   "plankton": [
+    "Biceps",
+    "Triceps",
+    "Abs|Abdominals",
+    "Quadriceps|Quads",
+    "Hamstrings|Hamstring"
+   ],
+   "tooclever": [
+    "Gluteus maximus|Glutes"
+   ],
+   "schooler": [
+    "Calf|Calves",
+    "Pectorals|Pecs",
+    "Deltoid|Delts",
+    "Heart",
+    "Diaphragm",
+    "Latissimus dorsi|Lats",
+    "Trapezius|Traps",
+    "Obliques"
+   ],
+   "rare": [
+    "Gastrocnemius",
+    "Soleus",
+    "Rectus abdominis",
+    "Sartorius",
+    "Masseter",
+    "Hip flexor",
+    "Rotator cuff",
+    "Tongue",
+    "Forearm|Forearm muscles",
+    "Adductor|Adductors",
+    "Rhomboid|Rhomboids",
+    "Iliopsoas|Psoas"
+   ],
+   "deepcut": [
+    "Platysma",
+    "Buccinator",
+    "Orbicularis oris",
+    "Sternocleidomastoid",
+    "Serratus anterior",
+    "Tibialis anterior",
+    "Brachioradialis",
+    "Supraspinatus",
+    "Infraspinatus",
+    "Teres major",
+    "Pectineus",
+    "Gracilis",
+    "Piriformis",
+    "Stapedius",
+    "Temporalis"
+   ],
+   "krillion": [
+    "Risorius"
+   ]
+  }
+ },
+ {
+  "id": "x-cloud-types",
+  "category": "nature",
+  "text": "Name a type of cloud",
+  "tiers": {
+   "plankton": [
+    "Cumulus",
+    "Cirrus",
+    "Stratus",
+    "Cumulonimbus|Thundercloud",
+    "Rain cloud|Nimbus"
+   ],
+   "tooclever": [
+    "Mammatus"
+   ],
+   "schooler": [
+    "Nimbostratus",
+    "Altocumulus",
+    "Altostratus",
+    "Cirrostratus",
+    "Cirrocumulus",
+    "Stratocumulus",
+    "Fog"
+   ],
+   "rare": [
+    "Lenticular",
+    "Contrail",
+    "Shelf cloud",
+    "Wall cloud",
+    "Noctilucent",
+    "Pileus",
+    "Funnel cloud",
+    "Anvil cloud|Incus",
+    "Arcus",
+    "Pyrocumulus"
+   ],
+   "deepcut": [
+    "Kelvin-Helmholtz",
+    "Nacreous|Polar stratospheric",
+    "Fallstreak|Hole punch cloud",
+    "Virga",
+    "Undulatus",
+    "Castellanus",
+    "Floccus",
+    "Asperitas",
+    "Fractus",
+    "Morning Glory",
+    "Roll cloud|Volutus"
+   ],
+   "krillion": [
+    "Cauda"
+   ]
+  }
+ },
+ {
+  "id": "x-musicals",
+  "category": "popculture",
+  "text": "Name a Broadway musical",
+  "tiers": {
+   "plankton": [
+    "Hamilton",
+    "The Lion King|Lion King",
+    "Wicked",
+    "The Phantom of the Opera|Phantom of the Opera",
+    "Chicago"
+   ],
+   "tooclever": [
+    "Cats"
+   ],
+   "schooler": [
+    "Les Misérables|Les Mis|Les Miserables",
+    "Rent",
+    "Grease",
+    "Mamma Mia!|Mamma Mia",
+    "The Book of Mormon|Book of Mormon",
+    "Hairspray",
+    "West Side Story",
+    "Dear Evan Hansen",
+    "Annie",
+    "Mary Poppins"
+   ],
+   "rare": [
+    "Cabaret",
+    "Oklahoma!|Oklahoma",
+    "Hadestown",
+    "Six",
+    "Matilda",
+    "Into the Woods",
+    "Sweeney Todd",
+    "Jersey Boys",
+    "Evita",
+    "A Chorus Line|Chorus Line",
+    "Fiddler on the Roof",
+    "Aladdin",
+    "Frozen",
+    "Beetlejuice",
+    "Kinky Boots",
+    "Mean Girls",
+    "Waitress",
+    "Avenue Q"
+   ],
+   "deepcut": [
+    "Sunday in the Park with George",
+    "Company",
+    "Follies",
+    "Pippin",
+    "Spring Awakening",
+    "Next to Normal",
+    "Fun Home",
+    "Come From Away",
+    "The Band's Visit",
+    "Natasha, Pierre & The Great Comet of 1812|Great Comet",
+    "A Strange Loop",
+    "Kimberly Akimbo",
+    "Once",
+    "Bye Bye Birdie",
+    "Guys and Dolls",
+    "Hello, Dolly!|Hello Dolly"
+   ],
+   "krillion": [
+    "Urinetown"
+   ]
+  }
+ },
+ {
+  "id": "x-currencies",
+  "category": "geography",
+  "text": "Name a currency",
+  "tiers": {
+   "plankton": [
+    "Dollar|US dollar",
+    "Euro",
+    "Pound|Pound sterling",
+    "Yen",
+    "Peso"
+   ],
+   "tooclever": [
+    "Bitcoin"
+   ],
+   "schooler": [
+    "Rupee",
+    "Yuan|Renminbi",
+    "Franc|Swiss franc",
+    "Ruble|Rouble",
+    "Won",
+    "Real",
+    "Rand",
+    "Krona",
+    "Krone",
+    "Lira"
+   ],
+   "rare": [
+    "Dirham",
+    "Riyal",
+    "Dinar",
+    "Baht",
+    "Shekel",
+    "Zloty",
+    "Forint",
+    "Ringgit",
+    "Rupiah",
+    "Naira",
+    "Shilling",
+    "Peso argentino",
+    "Dong",
+    "Lev",
+    "Leu",
+    "Hryvnia"
+   ],
+   "deepcut": [
+    "Kwacha",
+    "Kwanza",
+    "Cedi",
+    "Birr",
+    "Taka",
+    "Kyat",
+    "Ngultrum",
+    "Pula",
+    "Loti",
+    "Lilangeni",
+    "Tenge",
+    "Som",
+    "Somoni",
+    "Manat",
+    "Lari",
+    "Dram",
+    "Afghani",
+    "Tugrik|Tögrög",
+    "Pa'anga|Paanga",
+    "Vatu",
+    "Kina"
+   ],
+   "krillion": [
+    "Ouguiya"
+   ]
+  }
+ },
+ {
+  "id": "x-tools-garden",
+  "category": "everyday",
+  "text": "Name a garden tool",
+  "tiers": {
+   "plankton": [
+    "Shovel|Spade",
+    "Rake",
+    "Hoe",
+    "Lawn mower|Mower",
+    "Wheelbarrow"
+   ],
+   "tooclever": [
+    "Trowel"
+   ],
+   "schooler": [
+    "Pruners|Secateurs|Pruning shears",
+    "Hose|Garden hose",
+    "Watering can",
+    "Shears|Hedge shears",
+    "Leaf blower",
+    "Pitchfork|Garden fork",
+    "Hedge trimmer",
+    "Sprinkler"
+   ],
+   "rare": [
+    "Loppers",
+    "Edger",
+    "Strimmer|String trimmer|Weed whacker",
+    "Dibber",
+    "Cultivator",
+    "Tiller|Rototiller",
+    "Pruning saw",
+    "Bulb planter",
+    "Kneeler",
+    "Aerator",
+    "Sickle",
+    "Scythe",
+    "Leaf rake"
+   ],
+   "deepcut": [
+    "Mattock",
+    "Daisy grubber",
+    "Billhook",
+    "Dutch hoe",
+    "Hand fork",
+    "Soil sieve|Riddle",
+    "Cobrahead",
+    "Broadfork",
+    "Spreader",
+    "Post hole digger",
+    "Weed puller",
+    "Bow saw"
+   ],
+   "krillion": [
+    "Hori hori|Hori hori knife"
+   ]
+  }
  }
 ]
