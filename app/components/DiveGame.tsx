@@ -233,7 +233,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive, roomSet, 
         setSubmitting(false);
         setRejected("signal lost. resend");
       }
-    }, 6500);
+    }, 13000);
     return () => clearTimeout(t);
   }, [submitting]);
 
@@ -262,7 +262,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive, roomSet, 
       setRejected(null);
       if (inputRef.current) engine.current?.submitFx(inputRef.current.getBoundingClientRect());
       const ac = new AbortController();
-      const timeout = setTimeout(() => ac.abort(), 5000);
+      const timeout = setTimeout(() => ac.abort(), 12000);
       try {
         const res = await fetch("/api/submit", {
           method: "POST",
@@ -306,6 +306,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive, roomSet, 
             tier: data.tier,
             score: data.score,
             receipt: data.receipt,
+            ...(data.quip ? { quip: data.quip } : {}),
           });
           return;
         }
@@ -343,7 +344,7 @@ export default function DiveGame({ mode, archiveDay, packId, packDive, roomSet, 
     }
     if (game.phase === "answering" && game.answerEndsAt !== null && now >= game.answerEndsAt) {
       if (submittingRef.current) {
-        if (now >= Math.max(game.answerEndsAt, submittedAt.current) + 4000 && prompt) {
+        if (now >= Math.max(game.answerEndsAt, submittedAt.current) + 12000 && prompt) {
           const id = requestAnimationFrame(() => {
             submittingRef.current = false;
             setSubmitting(false);

@@ -10,8 +10,9 @@ import { dailySet, isError, packSet, resolvePrompt, unlimitedSet } from "./sets"
 import { sign, verify, type Receipt, type RevealToken } from "./sign";
 
 import type { D1 } from "./rooms";
+import { verifyAnswer, type AI } from "./verify";
 
-export type Env = { KRILLION_SECRET?: string; DB?: D1 };
+export type Env = { KRILLION_SECRET?: string; DB?: D1; AI?: AI };
 
 const json = (data: unknown, status = 200) =>
   Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
@@ -63,7 +64,7 @@ export async function unlimited(req: Request, secret: string) {
   return json(await unlimitedSet(category, seen, secret));
 }
 
-export async function submit(req: Request, secret: string) {
+export async function submit(req: Request, secret: string, env: Env = {}) {
   const b = await body(req);
   if (!b) return json({ error: "bad request" }, 400);
   const { answer, playerId, runId, previewCorrection } = b;
@@ -85,6 +86,7 @@ export async function submit(req: Request, secret: string) {
     sign({ v: 1, scope, game, round, playerId, runId, answer: a, score, issuedAt: Date.now() } satisfies Receipt, secret);
 
   const result = matchAnswer(prompt, answer);
+  const verified = result.kind === "none" ? await verifyAnswer(prompt, answer, env.AI, env.DB) : null;
   let res: SubmitResponse;
   if (result.kind === "fuzzy" && previewCorrection === true) {
     res = { accepted: false, correction: result.answer.answer };
@@ -94,6 +96,11 @@ export async function submit(req: Request, secret: string) {
     res = { accepted: true, answer: canonical, tier, score, receipt: await receipt(canonical, score) };
   } else if (result.kind === "ambiguous" && previewCorrection === true) {
     res = { accepted: false, checkSpelling: true };
+  } else if (verified) {
+    // Not on the list, but checked against Wikipedia and judged a real answer.
+    const v = verified;
+    const score = TIERS[v.tier].score;
+    res = { accepted: true, answer: v.answer, tier: v.tier, score, receipt: await receipt(v.answer, score), quip: "off the charts — verified at sea." };
   } else {
     res = { accepted: false, receipt: await receipt(null, 0) };
   }

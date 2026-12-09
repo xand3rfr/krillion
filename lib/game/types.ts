@@ -33,7 +33,7 @@ export type RoundResult = {
 };
 
 export type SubmitResponse =
-  | { accepted: true; answer: string; tier: TierId; score: number; receipt: string }
+  | { accepted: true; answer: string; tier: TierId; score: number; receipt: string; quip?: string }
   | { accepted: false; correction: string }
   | { accepted: false; checkSpelling: true }
   | { accepted: false; receipt?: string; rejectionReason?: string };

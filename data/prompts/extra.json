@@ -1518,5 +1518,524 @@
     "Hori hori|Hori hori knife"
    ]
   }
+ },
+ {
+  "id": "x-breakfast-foods",
+  "category": "everyday",
+  "text": "Name a breakfast food",
+  "tiers": {
+   "plankton": [
+    "Eggs",
+    "Pancakes",
+    "Bacon",
+    "Cereal",
+    "Toast"
+   ],
+   "tooclever": [
+    "Shakshuka"
+   ],
+   "schooler": [
+    "Waffles",
+    "Oatmeal|Porridge",
+    "French toast",
+    "Bagel",
+    "Croissant",
+    "Omelette|Omelet",
+    "Sausage",
+    "Yogurt|Yoghurt",
+    "Hash browns",
+    "Granola",
+    "Muffin",
+    "Smoothie bowl",
+    "Avocado toast",
+    "Grits"
+   ],
+   "rare": [
+    "Eggs Benedict",
+    "Huevos rancheros",
+    "Breakfast burrito",
+    "Biscuits and gravy",
+    "Kippers",
+    "Black pudding",
+    "Congee",
+    "Chilaquiles",
+    "Crumpets",
+    "Muesli",
+    "Frittata",
+    "Quiche",
+    "Danish|Danish pastry",
+    "Scrambled eggs",
+    "Bircher muesli"
+   ],
+   "deepcut": [
+    "Kedgeree",
+    "Full English",
+    "Ful medames",
+    "Poha",
+    "Idli",
+    "Dosa",
+    "Natto",
+    "Tamagoyaki",
+    "Pão de queijo|Pao de queijo",
+    "Menemen",
+    "Gallo pinto",
+    "Arepa",
+    "Chakchouka",
+    "Laverbread",
+    "Bubble and squeak"
+   ],
+   "krillion": [
+    "Scrapple"
+   ]
+  }
+ },
+ {
+  "id": "x-olympic-hosts",
+  "category": "geography",
+  "text": "Name a city that has hosted the Summer Olympics",
+  "tiers": {
+   "plankton": [
+    "London",
+    "Paris",
+    "Los Angeles|LA",
+    "Tokyo",
+    "Beijing"
+   ],
+   "tooclever": [
+    "Athens"
+   ],
+   "schooler": [
+    "Sydney",
+    "Rio de Janeiro|Rio",
+    "Atlanta",
+    "Barcelona",
+    "Seoul",
+    "Moscow",
+    "Berlin",
+    "Montreal"
+   ],
+   "rare": [
+    "Munich",
+    "Mexico City",
+    "Rome",
+    "Melbourne",
+    "Helsinki",
+    "Amsterdam",
+    "Stockholm",
+    "St. Louis|St Louis"
+   ],
+   "deepcut": [],
+   "krillion": [
+    "Antwerp"
+   ]
+  }
+ },
+ {
+  "id": "x-rivers-world",
+  "category": "geography",
+  "text": "Name a river in Asia",
+  "tiers": {
+   "plankton": [
+    "Yangtze",
+    "Ganges",
+    "Mekong",
+    "Yellow River|Huang He",
+    "Indus"
+   ],
+   "tooclever": [
+    "Euphrates"
+   ],
+   "schooler": [
+    "Tigris",
+    "Brahmaputra",
+    "Amur",
+    "Ob",
+    "Lena",
+    "Yenisei",
+    "Irrawaddy|Ayeyarwady",
+    "Jordan"
+   ],
+   "rare": [
+    "Salween",
+    "Chao Phraya",
+    "Pearl River",
+    "Yamuna",
+    "Godavari",
+    "Krishna",
+    "Narmada",
+    "Amu Darya",
+    "Syr Darya",
+    "Irtysh",
+    "Kolyma",
+    "Red River",
+    "Han River",
+    "Sutlej",
+    "Jhelum"
+   ],
+   "deepcut": [
+    "Kaveri|Cauvery",
+    "Mahanadi",
+    "Tarim",
+    "Ili",
+    "Selenga",
+    "Songhua",
+    "Liao",
+    "Mahakam",
+    "Kapuas",
+    "Rajang",
+    "Pasig",
+    "Cagayan",
+    "Karun",
+    "Helmand",
+    "Kura",
+    "Araks|Aras"
+   ],
+   "krillion": [
+    "Indigirka"
+   ]
+  }
+ },
+ {
+  "id": "x-fish-food",
+  "category": "nature",
+  "text": "Name a fish people eat",
+  "tiers": {
+   "plankton": [
+    "Salmon",
+    "Tuna",
+    "Cod",
+    "Trout",
+    "Tilapia"
+   ],
+   "tooclever": [
+    "Monkfish"
+   ],
+   "schooler": [
+    "Haddock",
+    "Halibut",
+    "Sardine|Sardines",
+    "Mackerel",
+    "Catfish",
+    "Bass|Sea bass",
+    "Snapper",
+    "Swordfish",
+    "Anchovy|Anchovies",
+    "Herring",
+    "Mahi-mahi|Mahi mahi",
+    "Sole",
+    "Pollock"
+   ],
+   "rare": [
+    "Flounder",
+    "Plaice",
+    "Hake",
+    "Grouper",
+    "Perch",
+    "Pike",
+    "Carp",
+    "Turbot",
+    "Sturgeon",
+    "Eel",
+    "Barramundi",
+    "Branzino",
+    "Kingfish",
+    "Pike-perch|Zander",
+    "Whiting",
+    "Bream"
+   ],
+   "deepcut": [
+    "John Dory",
+    "Orange roughy",
+    "Wahoo",
+    "Pompano",
+    "Hilsa",
+    "Milkfish",
+    "Pangasius|Basa",
+    "Arctic char",
+    "Skate",
+    "Dab",
+    "Gurnard",
+    "Shad",
+    "Smelt",
+    "Lingcod",
+    "Opah",
+    "Sablefish|Black cod"
+   ],
+   "krillion": [
+    "Surströmming|Surstromming"
+   ]
+  }
+ },
+ {
+  "id": "x-famous-painters",
+  "category": "popculture",
+  "text": "Name a famous painter",
+  "tiers": {
+   "plankton": [
+    "Leonardo da Vinci|Da Vinci|Leonardo",
+    "Pablo Picasso|Picasso",
+    "Vincent van Gogh|Van Gogh",
+    "Michelangelo",
+    "Claude Monet|Monet"
+   ],
+   "tooclever": [
+    "Frida Kahlo|Kahlo"
+   ],
+   "schooler": [
+    "Rembrandt",
+    "Salvador Dalí|Dali|Salvador Dali",
+    "Andy Warhol|Warhol",
+    "Raphael",
+    "Henri Matisse|Matisse",
+    "Jackson Pollock|Pollock",
+    "Edvard Munch|Munch",
+    "Johannes Vermeer|Vermeer",
+    "Georgia O'Keeffe|O'Keeffe",
+    "Bob Ross"
+   ],
+   "rare": [
+    "Caravaggio",
+    "Paul Cézanne|Cezanne",
+    "Pierre-Auguste Renoir|Renoir",
+    "Edgar Degas|Degas",
+    "Gustav Klimt|Klimt",
+    "Wassily Kandinsky|Kandinsky",
+    "Mark Rothko|Rothko",
+    "Francisco Goya|Goya",
+    "Diego Velázquez|Velazquez",
+    "J. M. W. Turner|Turner",
+    "Botticelli",
+    "Titian",
+    "Jean-Michel Basquiat|Basquiat",
+    "René Magritte|Magritte",
+    "Edward Hopper|Hopper",
+    "Piet Mondrian|Mondrian",
+    "Hieronymus Bosch|Bosch",
+    "Paul Gauguin|Gauguin"
+   ],
+   "deepcut": [
+    "Artemisia Gentileschi",
+    "Hilma af Klint",
+    "Caspar David Friedrich",
+    "Egon Schiele",
+    "Amedeo Modigliani|Modigliani",
+    "Pieter Bruegel|Bruegel",
+    "Albrecht Dürer|Durer",
+    "Giotto",
+    "El Greco",
+    "John Singer Sargent|Sargent",
+    "Mary Cassatt",
+    "Berthe Morisot",
+    "Henri Rousseau",
+    "Tamara de Lempicka",
+    "Paula Rego",
+    "Lucian Freud",
+    "Francis Bacon",
+    "David Hockney|Hockney"
+   ],
+   "krillion": [
+    "Agnes Martin"
+   ]
+  }
+ },
+ {
+  "id": "x-game-characters",
+  "category": "popculture",
+  "text": "Name a video game character",
+  "tiers": {
+   "plankton": [
+    "Mario",
+    "Sonic",
+    "Pikachu",
+    "Link",
+    "Pac-Man"
+   ],
+   "tooclever": [
+    "Kirby"
+   ],
+   "schooler": [
+    "Luigi",
+    "Princess Peach|Peach",
+    "Bowser",
+    "Donkey Kong",
+    "Zelda",
+    "Master Chief",
+    "Lara Croft",
+    "Steve",
+    "Yoshi",
+    "Samus|Samus Aran",
+    "Mega Man",
+    "Crash Bandicoot|Crash",
+    "Spyro",
+    "Kratos"
+   ],
+   "rare": [
+    "Cloud Strife|Cloud",
+    "Solid Snake|Snake",
+    "Ganondorf|Ganon",
+    "Wario",
+    "Tails",
+    "Knuckles",
+    "Geralt",
+    "Ezio",
+    "Ryu",
+    "Chun-Li",
+    "Sackboy",
+    "Ratchet",
+    "Banjo",
+    "Fox McCloud",
+    "Captain Falcon",
+    "Isabelle",
+    "Tom Nook",
+    "Inkling",
+    "Shovel Knight",
+    "Agent 47"
+   ],
+   "deepcut": [
+    "Rayman",
+    "Earthworm Jim",
+    "Conker",
+    "Glover",
+    "Gex",
+    "Bubsy",
+    "Sly Cooper",
+    "Jak",
+    "Daxter",
+    "Toad",
+    "Waluigi",
+    "Ness",
+    "Olimar",
+    "Marth",
+    "Ike",
+    "Madeline",
+    "The Knight",
+    "Shantae",
+    "Sora"
+   ],
+   "krillion": [
+    "Captain Toad"
+   ]
+  }
+ },
+ {
+  "id": "x-shades-blue",
+  "category": "nature",
+  "text": "Name a shade of blue",
+  "tiers": {
+   "plankton": [
+    "Navy",
+    "Sky blue",
+    "Royal blue",
+    "Light blue",
+    "Baby blue"
+   ],
+   "tooclever": [
+    "Cerulean"
+   ],
+   "schooler": [
+    "Turquoise",
+    "Teal",
+    "Cyan",
+    "Aqua",
+    "Cobalt",
+    "Azure",
+    "Indigo",
+    "Sapphire",
+    "Denim",
+    "Midnight blue",
+    "Powder blue"
+   ],
+   "rare": [
+    "Ultramarine",
+    "Periwinkle",
+    "Prussian blue",
+    "Steel blue",
+    "Electric blue",
+    "Cornflower",
+    "Egyptian blue",
+    "Persian blue",
+    "Tiffany blue",
+    "Ice blue",
+    "Aquamarine",
+    "Oxford blue",
+    "Duck egg"
+   ],
+   "deepcut": [
+    "Zaffre",
+    "Smalt",
+    "Phthalo blue",
+    "YInMn blue",
+    "Klein blue|International Klein Blue",
+    "Lapis lazuli",
+    "Glaucous",
+    "Liberty",
+    "Maya blue",
+    "Bleu de France",
+    "Celeste",
+    "Air Force blue",
+    "Han blue"
+   ],
+   "krillion": [
+    "Woad"
+   ]
+  }
+ },
+ {
+  "id": "x-dog-commands",
+  "category": "everyday",
+  "text": "Name a dog command or trick",
+  "tiers": {
+   "plankton": [
+    "Sit",
+    "Stay",
+    "Roll over",
+    "Fetch",
+    "Shake|Paw"
+   ],
+   "tooclever": [
+    "Play dead"
+   ],
+   "schooler": [
+    "Down|Lie down",
+    "Come",
+    "Heel",
+    "Speak",
+    "Beg",
+    "Leave it",
+    "Drop it",
+    "High five",
+    "Spin"
+   ],
+   "rare": [
+    "Wait",
+    "Off",
+    "Jump",
+    "Sit pretty",
+    "Bow",
+    "Crawl",
+    "Touch",
+    "Find it",
+    "Go to bed|Bed",
+    "Back up",
+    "Wave",
+    "Kennel"
+   ],
+   "deepcut": [
+    "Settle",
+    "Watch me",
+    "Place",
+    "Bang",
+    "Take it",
+    "Gentle",
+    "Hold",
+    "Leg weave",
+    "Through",
+    "Middle",
+    "Sneeze"
+   ],
+   "krillion": [
+    "Peekaboo"
+   ]
+  }
  }
 ]

@@ -6,3 +6,6 @@ compatibility_date = "2026-12-01"
 binding = "DB"
 database_name = "krillion-rooms"
 database_id = "5736eecc-b8ce-4346-8e2e-2e5400cd4b63"
+
+[ai]
+binding = "AI"
