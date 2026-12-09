@@ -16,6 +16,7 @@ let tableReady = false;
 async function table(db: D1) {
   if (tableReady) return;
   await db.exec("CREATE TABLE IF NOT EXISTS verified (key TEXT PRIMARY KEY, tier TEXT, answer TEXT, created INTEGER NOT NULL);");
+  await db.exec("CREATE TABLE IF NOT EXISTS verify_errors (key TEXT, msg TEXT, created INTEGER);");
   tableReady = true;
 }
 
@@ -104,8 +105,10 @@ export async function verifyAnswer(prompt: BankPrompt, answer: string, ai: AI | 
         verdict = { tier: tierForViews(await monthlyViews(page.title)), answer: display };
       }
     }
-  } catch {
-    return null; // a network hiccup isn't a verdict; don't cache it
+  } catch (e) {
+    // a network hiccup isn't a verdict; don't cache it, but note why
+    if (db) await db.prepare("INSERT INTO verify_errors (key, msg, created) VALUES (?, ?, ?)").bind(key, String(e).slice(0, 500), Date.now()).run().catch(() => {});
+    return null;
   }
   if (db) {
     await db
