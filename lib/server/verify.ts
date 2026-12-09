@@ -10,7 +10,7 @@ export type AI = { run(model: string, input: unknown): Promise<{ response?: stri
 export type Verdict = { tier: TierId; answer: string } | null;
 
 const UA = { "User-Agent": "KrillionGame/1.0 (word game answer check)" };
-const MODEL = "@cf/meta/llama-3.1-8b-instruct";
+const MODEL = "@cf/meta/llama-4-scout-17b-16e-instruct";
 
 let tableReady = false;
 async function table(db: D1) {
